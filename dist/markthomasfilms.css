@@ -598,9 +598,10 @@ form.react-form-contents {
    ========================================================= */
 
 html.mtf-film-detail-page
-article:has(.blog-item-top-wrapper) {
-  padding-top: 0;
-}
+   .cdk-section[data-definition-name="website.components.blogItem"]
+   article.h-entry {
+     padding-top: 0;
+   }
 
 
 /* =========================================================

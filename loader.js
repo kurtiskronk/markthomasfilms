@@ -13,7 +13,7 @@
 				'https://markthomasfilms.mark-a7f.workers.dev';
 
 		const assetVersion =
-				'2026-12-04-seo-completion-r019';
+				'2026-12-04-seo-completion-r020';
 
 		const jsFiles = [
 				'js/films-tag-context.js',

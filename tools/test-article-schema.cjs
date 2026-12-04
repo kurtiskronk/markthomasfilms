@@ -18,7 +18,10 @@ const a = {'@type':'Article', url, author:'Mark Thomas Films', image:'http://sta
 test('enriches only the matching article authored by Mark Thomas Films', () => {
   const r = m.updateArticle(a, url);
   assert.equal(r.value.author['@type'], 'Organization');
-  assert.equal(r.value.author['@id'], 'https://www.markthomasfilms.com/#organization');
+  assert.equal(r.value.author['@id'], undefined);
+  const linked = m.updateArticle(a, url, true).value.author;
+  assert.equal(linked['@id'], 'https://www.markthomasfilms.com/#organization');
+  assert.equal(Object.keys(linked).length, 1);
   assert.equal(r.value.author.url, 'https://www.markthomasfilms.com/');
   assert.equal(r.value.headline, a.headline);
   assert.equal(r.image, 'https://static1.squarespace.com/image.jpg');
@@ -40,4 +43,14 @@ test('adds missing microdata without changing the article body', () => {
   root.querySelectorAll = () => [{parentElement:{closest:() => root}}];
   m.supplementBlogPosting(root, 'https://example.com/film.jpg', true);
   assert.equal(root.children.length, 2);
+});
+
+test('microdata refers to the shared entity without repeating its URL', () => {
+  const root = element('article');
+  root.querySelectorAll = () => [];
+  root.querySelector = () => ({textContent:'Mark Thomas Films'});
+  m.supplementBlogPosting(root, 'https://example.com/film.jpg', true, true);
+  assert.equal(root.children[0].attrs.itemid, 'https://www.markthomasfilms.com/#organization');
+  assert.equal(root.children[0].children.length, 0);
+  assert.equal(root.children[1].attrs.itemprop, 'image');
 });

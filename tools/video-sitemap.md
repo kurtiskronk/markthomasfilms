@@ -31,3 +31,5 @@ Vimeo's embedded player independently exposes a valid VideoObject, as confirmed 
 ## Optional structured-data completion
 
 The site article module enriches the existing native Article author and matching BlogPosting microdata from the verified native author and article image. It does not replace article content, add another top-level Article, or alter unrelated authors. Business logo is filled only when the native image matches the previously verified publisher logo. Optional priceRange is left unset without authoritative pricing. Existing VideoObject and breadcrumbs are unchanged. Verify rendered rich results after deployment; optional warnings do not invalidate otherwise valid items.
+
+Confirmed starting price: $3,500+. Added to the consolidated LocalBusiness when no priceRange already exists. The Article and BlogPosting author reference the shared organization by ID where available, rather than duplicating its URL. No street address is supplied without confirmed public business address information. Google rendered-page validation remains necessary.

@@ -36,20 +36,21 @@
     }
     return '';
   }
-  function author(value) {
+  function author(value, sharedEntity = false) {
     if (!ownAuthor(value)) return value;
     if (typeof value === 'object' && (value.url || value['@id'] || (value['@type'] && !['Thing','Organization'].includes(value['@type'])))) {
       return value;
     }
+    if (sharedEntity) return {'@id': organizationId};
     return {...(typeof value === 'object' ? value : {}), '@type': 'Organization',
-      '@id': organizationId, name: businessName, url: home};
+      name: businessName, url: home};
   }
-  function updateArticle(value, canonical) {
+  function updateArticle(value, canonical, sharedEntity = false) {
     if (!value || typeof value !== 'object' || Array.isArray(value) || value['@graph'] ||
         !articleType(value['@type']) || !canonical ||
         canonicalPage(value.url || value.mainEntityOfPage?.['@id'] || value.mainEntityOfPage) !== canonical ||
         !ownAuthor(value.author)) return null;
-    const corrected = author(value.author);
+    const corrected = author(value.author, sharedEntity);
     const image = httpsImage(value.image);
     return {value: {...value, author: corrected}, image,
       changed: corrected !== value.author};
@@ -58,7 +59,7 @@
     return Array.from(root.querySelectorAll('[itemprop~="' + prop + '"]')).some(node =>
       node.parentElement?.closest('[itemscope]') === root);
   }
-  function supplementBlogPosting(root, image, verifiedAuthor) {
+  function supplementBlogPosting(root, image, verifiedAuthor, sharedEntity = false) {
     if (verifiedAuthor && !scopedProperty(root, 'author')) {
       const visible = root.querySelector('.blog-item-top-wrapper .blog-author-name');
       // Never replace or infer a different byline.
@@ -68,14 +69,19 @@
         span.setAttribute('itemprop', 'author');
         span.setAttribute('itemscope', '');
         span.setAttribute('itemtype', 'https://schema.org/Organization');
-        span.setAttribute('itemid', organizationId);
-        const name = document.createElement('meta');
-        name.setAttribute('itemprop', 'name');
-        name.setAttribute('content', businessName);
-        const url = document.createElement('link');
-        url.setAttribute('itemprop', 'url');
-        url.href = home;
-        span.append(name, url);
+        if (sharedEntity) {
+          // The referenced organization already supplies name and URL.
+          // Repeating its URL in microdata creates Google's duplicate warning.
+          span.setAttribute('itemid', organizationId);
+        } else {
+          const name = document.createElement('meta');
+          name.setAttribute('itemprop', 'name');
+          name.setAttribute('content', businessName);
+          const url = document.createElement('link');
+          url.setAttribute('itemprop', 'url');
+          url.href = home;
+          span.append(name, url);
+        }
         root.appendChild(span);
       }
     }
@@ -91,10 +97,16 @@
       document.querySelector('meta[property="og:url"]')?.content || '');
     if (!canonical || canonical !== canonicalPage(window.location.href) &&
         canonical !== canonicalPage(window.location.origin + window.location.pathname)) return;
+    const sharedEntity = Array.from(document.querySelectorAll('script[type="application/ld+json"]')).some(node => {
+      try {
+        const v = JSON.parse(node.textContent);
+        return v['@id'] === organizationId && ownAuthor(v) && v.url === home;
+      } catch (_) { return false; }
+    });
     const articles = [];
     for (const node of document.querySelectorAll('script[type="application/ld+json"]')) {
       try {
-        const result = updateArticle(JSON.parse(node.textContent), canonical);
+        const result = updateArticle(JSON.parse(node.textContent), canonical, sharedEntity);
         if (!result) continue;
         articles.push(result);
         if (result.changed) node.textContent = JSON.stringify(result.value).replace(/</g, '\\u003c');
@@ -107,7 +119,7 @@
     if (roots.length !== 1) return;
     const root = roots[0];
     if (!root.querySelector('.blog-item-content')) return;
-    supplementBlogPosting(root, articles[0].image, true);
+    supplementBlogPosting(root, articles[0].image, true, sharedEntity);
   }
   window.MTF = window.MTF || {};
   window.MTF.articleSchema = {init, updateArticle, httpsImage, supplementBlogPosting};

@@ -31,7 +31,10 @@
             (out[key] == null || out[key] === '')) out[key] = value;
       }
     }
-    if (local) out['@type'] = 'LocalBusiness';
+    if (local) {
+      out['@type'] = 'LocalBusiness';
+      if (!out.priceRange) out.priceRange = '$3,500+'; // Confirmed starting price.
+    }
     // This exact native business image was also declared by Squarespace as
     // the Article publisher logo in Google's tested film HTML. Reuse it
     // as a logo only when it matches the verified asset, not arbitrary images.

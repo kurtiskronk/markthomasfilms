@@ -22,6 +22,8 @@ test('merges only the known business declarations and preserves authoritative ID
   assert.equal(out.address.postalCode, '78155');
   assert.equal(out.image, l.image);
   assert.equal(out.telephone, o.telephone);
+  assert.equal(out.priceRange, '$3,500+');
+  assert.equal(m.merge({...c, priceRange:'Custom'},o,l).priceRange, 'Custom');
   assert.equal(out.foundingDate, '2002');
   assert.equal(out.sameAs[0], 'https://instagram.com/markthomasfilms');
   assert.equal(m.merge(c,o,null), null);

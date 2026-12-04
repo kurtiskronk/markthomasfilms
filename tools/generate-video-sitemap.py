@@ -2,6 +2,7 @@
 """Generate the supplemental Mark Thomas Films video sitemap from published pages."""
 import argparse
 import concurrent.futures
+from datetime import datetime
 import html
 from html.parser import HTMLParser
 import json
@@ -21,6 +22,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def clean(value):
     return " ".join((value or "").split())
+
+def text_metadata(value):
+    """Normalize double-encoded Squarespace text without changing URL metadata."""
+    value = html.unescape(html.unescape(value or ""))
+    value = re.sub(r"<(?:/?[A-Za-z][A-Za-z0-9]*\b[^>]*|!--[\s\S]*?--)>", " ", value)
+    return clean(value)
 
 def fetch(url):
     for attempt in range(3):
@@ -72,6 +79,8 @@ class Metadata(HTMLParser):
             for key in ("name", "property", "itemprop"):
                 if a.get(key) and a.get("content"):
                     self.meta.setdefault(a[key].lower(), clean(a["content"]))
+                    if key == "name" and a[key].lower() == "description":
+                        self.meta["named-description"] = a["content"]
         elif tag == "link" and "canonical" in (a.get("rel") or "").lower().split():
             self.canonical = a.get("href") or ""
 
@@ -79,7 +88,7 @@ def extract(raw, url, retired):
     p = Metadata()
     p.feed(raw)
     m = p.meta
-    headline = m.get("headline", "")
+    headline = text_metadata(m.get("headline", ""))
     if not headline:
         raise ValueError("Missing headline; cannot check retirement list")
     if clean(headline).lower() in retired:
@@ -107,14 +116,41 @@ def extract(raw, url, retired):
     if len(hashes) > 1:
         raise ValueError("Conflicting Vimeo privacy hashes")
     player = urlunsplit(("https", "player.vimeo.com", path, urlencode({"h": next(iter(hashes))}) if hashes else "", ""))
-    title = re.sub(r"\s*[—–|]\s*Mark Thomas Films\s*$", "", m.get("og:title") or headline, flags=re.I)
-    description = m.get("description") or m.get("og:description", "")
+    title = re.sub(r"\s*[—–|]\s*Mark Thomas Films\s*$", "", text_metadata(m.get("og:title")) or headline, flags=re.I)
+    description = text_metadata(m.get("named-description") or m.get("description") or m.get("og:description", ""))
     thumb = urlsplit(m.get("og:image") or m.get("thumbnailurl", ""))
     if not title or not description or thumb.scheme not in ("http", "https") or not thumb.netloc:
         raise ValueError("Missing required video metadata")
     return "candidate", dict(url=canonical, title=title, description=description[:2048],
                              thumbnail=urlunsplit(("https", thumb.netloc, thumb.path, thumb.query, "")),
                              player=player)
+
+def vimeo_metadata(record):
+    """Fetch only the date/runtime from Vimeo's documented oEmbed API."""
+    player = urlsplit(record["player"])
+    video_id = player.path.rsplit("/", 1)[-1]
+    privacy_hash = parse_qs(player.query).get("h", [""])[0]
+    video_url = "https://vimeo.com/" + video_id + ("/" + privacy_hash if privacy_hash else "")
+    endpoint = "https://vimeo.com/api/oembed.json?" + urlencode({"url": video_url})
+    request = Request(endpoint, headers={"User-Agent": "MTF-VideoSitemap/1.0",
+                                         "Referer": BASE + "/"})
+    with urlopen(request, timeout=10) as response:
+        data = json.load(response)
+    if str(data.get("video_id")) != video_id:
+        raise ValueError("Vimeo returned a different video ID")
+    result = {}
+    date = data.get("upload_date")
+    if isinstance(date, str):
+        try:
+            parsed = datetime.fromisoformat(date.replace("Z", "+00:00"))
+            if "T" in date or " " in date:
+                result["uploadDate"] = parsed.isoformat()
+        except ValueError:
+            pass
+    duration = data.get("duration")
+    if isinstance(duration, int) and not isinstance(duration, bool) and 0 < duration <= 28800:
+        result["duration"] = duration
+    return result
 
 def render(records):
     root = ET.Element(f"{{{SM}}}urlset")
@@ -127,12 +163,15 @@ def render(records):
         for tag, key in (("thumbnail_loc", "thumbnail"), ("title", "title"),
                          ("description", "description"), ("player_loc", "player")):
             ET.SubElement(v, f"{{{VID}}}{tag}").text = r[key]
+        if r.get("duration"):
+            ET.SubElement(v, f"{{{VID}}}duration").text = str(r["duration"])
     ET.indent(root, space="  ")
     return ET.tostring(root, encoding="utf-8", xml_declaration=True) + b"\n"
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--output", type=Path, default=ROOT / "dist/video-sitemap.xml")
+    ap.add_argument("--metadata", type=Path, default=ROOT / "dist/video-metadata.json")
     ap.add_argument("--report", type=Path, default=Path("/tmp/mtf-video-sitemap.report.json"))
     args = ap.parse_args()
     retired = retired_titles((ROOT / "js/films-retired.js").read_text(encoding="utf-8"))
@@ -173,12 +212,41 @@ def main():
         previous = len(ET.parse(args.output).getroot().findall(f"{{{SM}}}url"))
         if len(records) < previous * 0.9:
             raise SystemExit("Entry count fell by more than 10%; review before replacing sitemap.")
+    # Reuse previously retrieved dates/durations only for the identical player.
+    # This avoids daily API traffic and preserves known metadata during outages.
+    previous_metadata = {}
+    if args.metadata.exists():
+        previous_metadata = json.loads(args.metadata.read_text(encoding="utf-8"))
+    def enrich(record):
+        previous = previous_metadata.get(record["url"], {})
+        if previous.get("player") == record["player"] and previous.get("uploadDate") and previous.get("duration"):
+            return {"uploadDate": previous["uploadDate"], "duration": previous["duration"]}, None
+        try:
+            details = vimeo_metadata(record)
+            return details, None if details.get("uploadDate") else "No upload date returned"
+        except Exception as exc:
+            return {}, str(exc)
+    warnings = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        for record, (details, warning) in zip(records, pool.map(enrich, records)):
+            record.update(details)
+            if warning:
+                warnings.append({"url": record["url"], "reason": warning})
+    report["vimeo_metadata_warnings"] = warnings
+    report["with_upload_date"] = sum(bool(r.get("uploadDate")) for r in records)
+    report["with_duration"] = sum(bool(r.get("duration")) for r in records)
+    args.report.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    print(f'Vimeo metadata: {report["with_upload_date"]} upload dates; {report["with_duration"]} durations; {len(warnings)} warnings')
     xml = render(records)
     ET.fromstring(xml)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     tmp = args.output.with_suffix(".xml.tmp")
     tmp.write_bytes(xml)
     tmp.replace(args.output)
+    args.metadata.parent.mkdir(parents=True, exist_ok=True)
+    metadata_tmp = args.metadata.with_suffix(".json.tmp")
+    metadata_tmp.write_text(json.dumps({r["url"]: r for r in records}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    metadata_tmp.replace(args.metadata)
     print(f"Generated {args.output}")
 
 if __name__ == "__main__":

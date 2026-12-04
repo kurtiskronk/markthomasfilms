@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - tools/generate-video-sitemap.py
+      - tools/test_video_sitemap.py
       - js/films-retired.js
       - .github/workflows/video-sitemap.yml
 
@@ -21,12 +22,14 @@ jobs:
   generate:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Test metadata extraction
+        run: python3 -m unittest discover -s tools -p 'test_video_sitemap.py'
       - name: Generate video sitemap
         run: python3 tools/generate-video-sitemap.py
       - name: Save diagnostic report
@@ -39,7 +42,7 @@ jobs:
           retention-days: 14
       - name: Commit changed sitemap
         run: |
-          git add dist/video-sitemap.xml
+          git add dist/video-sitemap.xml dist/video-metadata.json
           if git diff --cached --quiet; then
             echo "Video sitemap unchanged."
             exit 0

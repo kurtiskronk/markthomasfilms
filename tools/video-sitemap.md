@@ -15,3 +15,7 @@ Expected asset URL after deployment:
 Verify the HTTP response and search-engine acceptance before submission. A separately verified sitemap hostname may be necessary. Do not alter Squarespace DNS merely for this feature. If automatic Cloudflare deployment does not run for bot commits, configure a deployment trigger separately. No frontend assets or Squarespace code injection changes are necessary.
 
 A failed run retains the last successful XML. Review the workflow logs and report before addressing missing or ambiguous video metadata.
+
+## Metadata enrichment
+
+The generator normalizes encoded HTML in titles/descriptions, prefers the named SEO description, and retrieves Vimeo upload dates and durations through oEmbed when available. Known dates and durations are reused for the identical player URL. The generated dist/video-metadata.json contains the same film records for subsequent structured-data work. Missing Vimeo metadata is reported, not fabricated; it does not block XML publication. Vimeo upload date is not necessarily first public publication date. Playback remains unverified.

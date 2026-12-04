@@ -129,6 +129,22 @@ def extract(raw, url, retired):
                              thumbnail=urlunsplit(("https", thumb.netloc, thumb.path, thumb.query, "")),
                              player=player)
 
+def oembed_player(markup, original):
+    u = urlsplit(original)
+    decoded = html.unescape(html.unescape(markup or "")).replace("\\/", "/").replace("\\u0026", "&")
+    candidates = re.findall(r'https://player\.vimeo\.com/video/\d+(?:\?[^\s"\'<>\\]+)?', decoded)
+    for candidate in candidates:
+        p = urlsplit(candidate)
+        if p.path != u.path:
+            continue
+        h = parse_qs(p.query).get("h", [""])[0]
+        if re.fullmatch(r"[A-Za-z0-9_-]+", h):
+            existing = parse_qs(u.query).get("h", [""])[0]
+            if existing and existing != h:
+                continue
+            return {"player": urlunsplit(("https", "player.vimeo.com", u.path, urlencode({"h": h}), ""))}
+    return {}
+
 def vimeo_metadata(record):
     """Fetch only the date/runtime from Vimeo's documented oEmbed API."""
     player = urlsplit(record["player"])
@@ -142,7 +158,10 @@ def vimeo_metadata(record):
         data = json.load(response)
     if str(data.get("video_id")) != video_id:
         raise ValueError("Vimeo returned a different video ID")
-    result = {}
+    result = {"oembed_player_checked": True}
+    # The source page may omit a privacy hash that Vimeo supplies in its
+    # own oEmbed HTML. Only adopt a hash for the same verified video ID.
+    result.update(oembed_player(data.get("html", ""), record["player"]))
     date = data.get("upload_date")
     if isinstance(date, str):
         try:
@@ -224,13 +243,18 @@ def main():
         previous_metadata = json.loads(args.metadata.read_text(encoding="utf-8"))
     def enrich(record):
         previous = previous_metadata.get(record["url"], {})
-        if previous.get("player") == record["player"] and previous.get("uploadDate") and previous.get("duration"):
-            return {"uploadDate": previous["uploadDate"], "duration": previous["duration"]}, None
+        same_player = urlsplit(previous.get("player", "")).path == urlsplit(record["player"]).path
+        source_hash = parse_qs(urlsplit(record["player"]).query).get("h", [""])[0]
+        cached_hash = parse_qs(urlsplit(previous.get("player", "")).query).get("h", [""])[0]
+        compatible = same_player and (not source_hash or source_hash == cached_hash)
+        cached = {k: previous[k] for k in ("uploadDate", "duration", "player", "oembed_player_checked") if k in previous} if compatible else {}
+        if cached.get("oembed_player_checked") and cached.get("uploadDate") and cached.get("duration"):
+            return cached, None
         try:
             details = vimeo_metadata(record)
-            return details, None if details.get("uploadDate") else "No upload date returned"
+            return {**cached, **details}, None if details.get("uploadDate") else "No upload date returned"
         except Exception as exc:
-            return {}, str(exc)
+            return cached, str(exc)
     warnings = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for record, (details, warning) in zip(records, pool.map(enrich, records)):

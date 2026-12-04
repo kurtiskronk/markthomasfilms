@@ -29,3 +29,10 @@ class ExtractionTests(unittest.TestCase):
         tree = ET.fromstring(g.render([record]))
         self.assertEqual(tree.findtext(".//{"+g.VID+"}duration"), "91")
         self.assertEqual(tree.findtext(".//{"+g.VID+"}description"), "A and B & family.")
+
+    def test_oembed_hash(self):
+        original = "https://player.vimeo.com/video/123"
+        markup = '<iframe src="https://player.vimeo.com/video/123?h=abc&amp;app_id=7"></iframe>'
+        self.assertEqual(g.oembed_player(markup, original), {"player": original + "?h=abc"})
+        self.assertEqual(g.oembed_player(markup.replace("/123?", "/124?"), original), {})
+        self.assertEqual(g.oembed_player(markup, original + "?h=xyz"), {})

@@ -9,6 +9,8 @@ on:
       - tools/generate-video-sitemap.py
       - tools/test_video_sitemap.py
       - tools/test-video-schema.cjs
+      - tools/test-business-schema.cjs
+      - js/site-business-schema.js
       - js/films-video-schema.js
       - js/films-retired.js
       - .github/workflows/video-sitemap.yml
@@ -33,7 +35,7 @@ jobs:
       - name: Test metadata extraction
         run: python3 -m unittest discover -s tools -p 'test_video_sitemap.py'
       - name: Test VideoObject schema
-        run: node --test tools/test-video-schema.cjs
+        run: node --test tools/test-video-schema.cjs tools/test-business-schema.cjs
       - name: Generate video sitemap
         run: python3 tools/generate-video-sitemap.py
       - name: Save diagnostic report

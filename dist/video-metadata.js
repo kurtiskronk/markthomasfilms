@@ -9,7 +9,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1224598336",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-09-07T07:53:40",
-    "duration": 922
+    "duration": 922,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/ashley-joseph-red-berry-estate-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/ashley-joseph-red-berry-estate-wedding-film",
@@ -19,7 +20,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/788408419",
     "lastmod": "2026-10-05",
     "uploadDate": "2023-01-11T14:39:59",
-    "duration": 1434
+    "duration": 1434,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/cortney-kyle-the-oaks-at-boerne-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/cortney-kyle-the-oaks-at-boerne-wedding-film",
@@ -29,7 +31,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/538734638",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-19T11:30:26",
-    "duration": 926
+    "duration": 926,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/shelbie-marco-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/shelbie-marco-kendall-point-wedding-film",
@@ -39,7 +42,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1138555137",
     "lastmod": "2026-12-03",
     "uploadDate": "2025-11-19T10:44:07",
-    "duration": 1590
+    "duration": 1590,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/julie-jacob-the-preserve-at-canyon-lake-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/julie-jacob-the-preserve-at-canyon-lake-wedding-film",
@@ -49,7 +53,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1175622348",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-03-20T17:25:59",
-    "duration": 1453
+    "duration": 1453,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/jasmine-ryan-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/jasmine-ryan-kendall-point-wedding-film",
@@ -59,7 +64,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/641299514",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-11-01T17:54:20",
-    "duration": 943
+    "duration": 943,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/katelyn-jacob-saint-john-lutheran-church-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/katelyn-jacob-saint-john-lutheran-church-wedding-film",
@@ -69,7 +75,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/563875339",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-06-16T16:41:18",
-    "duration": 706
+    "duration": 706,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/madison-jon-ross-san-fernando-cathedral-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/madison-jon-ross-san-fernando-cathedral-wedding-film",
@@ -79,7 +86,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/907203994",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-01-28T10:58:58",
-    "duration": 849
+    "duration": 849,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/jennifer-john-hotel-emma-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/jennifer-john-hotel-emma-wedding-film",
@@ -89,7 +97,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1137380325",
     "lastmod": "2026-12-03",
     "uploadDate": "2025-11-16T05:40:50",
-    "duration": 1221
+    "duration": 1221,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/maddy-travis-chandelier-of-gruene-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/maddy-travis-chandelier-of-gruene-wedding-film",
@@ -99,7 +108,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/724588215",
     "lastmod": "2026-12-03",
     "uploadDate": "2022-06-27T14:34:53",
-    "duration": 1638
+    "duration": 1638,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/erynn-garrison-panna-maria-catholic-church-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/erynn-garrison-panna-maria-catholic-church-wedding-film",
@@ -109,7 +119,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1034163837",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-11-28T05:33:35",
-    "duration": 1170
+    "duration": 1170,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/sarah-jake-red-berry-estate-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/sarah-jake-red-berry-estate-wedding-film",
@@ -119,7 +130,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/667043526",
     "lastmod": "2026-12-03",
     "uploadDate": "2022-01-17T21:30:19",
-    "duration": 1003
+    "duration": 1003,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/shaw-travis-st-josephs-catholic-church-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/shaw-travis-st-josephs-catholic-church-wedding-film",
@@ -129,7 +141,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1069232661",
     "lastmod": "2026-09-25",
     "uploadDate": "2025-03-25T10:25:02",
-    "duration": 1520
+    "duration": 1520,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/ryann-slade-chandelier-of-gruene-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/ryann-slade-chandelier-of-gruene-wedding-film",
@@ -139,7 +152,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1224598337",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-09-07T07:53:40",
-    "duration": 1126
+    "duration": 1126,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/keely-chris-eagle-dancer-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/keely-chris-eagle-dancer-ranch-wedding-film",
@@ -149,7 +163,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1224591954",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-09-07T07:26:39",
-    "duration": 951
+    "duration": 951,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kendra-trent-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kendra-trent-kendall-point-wedding-film",
@@ -159,7 +174,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1176013122",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-03-22T18:35:07",
-    "duration": 1291
+    "duration": 1291,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/hailee-will-nativity-of-the-blessed-virgin-mary-panna-maria-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hailee-will-nativity-of-the-blessed-virgin-mary-panna-maria-hall-wedding-film",
@@ -169,7 +185,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/679721659",
     "lastmod": "2026-12-03",
     "uploadDate": "2022-02-20T11:20:56",
-    "duration": 1456
+    "duration": 1456,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/hannah-logan-san-antonio-botanical-garden-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hannah-logan-san-antonio-botanical-garden-wedding-film",
@@ -179,7 +196,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539135558",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T08:38:32",
-    "duration": 1075
+    "duration": 1075,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/olivia-andy-stone-crest-venue-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/olivia-andy-stone-crest-venue-wedding-film",
@@ -189,7 +207,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1148439035",
     "lastmod": "2026-09-25",
     "uploadDate": "2025-12-21T09:39:57",
-    "duration": 1378
+    "duration": 1378,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/nikki-bennett-panna-maria-catholic-church-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/nikki-bennett-panna-maria-catholic-church-wedding-film",
@@ -199,7 +218,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1171812465",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-03-09T11:20:40",
-    "duration": 1633
+    "duration": 1633,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/maddi-clay-willow-ridge-weddings-and-events-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/maddi-clay-willow-ridge-weddings-and-events-wedding-film",
@@ -209,7 +229,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1079428780",
     "lastmod": "2026-12-03",
     "uploadDate": "2025-04-28T11:31:44",
-    "duration": 1101
+    "duration": 1101,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/myranda-john-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/myranda-john-kendall-point-wedding-film",
@@ -219,7 +240,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1161562993",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-02-03T15:17:32",
-    "duration": 1831
+    "duration": 1831,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/alyssa-weston-dos-palomas-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/alyssa-weston-dos-palomas-ranch-wedding-film",
@@ -229,7 +251,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1019528643",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-10-14T13:38:28",
-    "duration": 1323
+    "duration": 1323,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/lexi-cib-st-paul-lutheran-church-panna-maria-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/lexi-cib-st-paul-lutheran-church-panna-maria-hall-wedding-film",
@@ -239,7 +262,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/835914980",
     "lastmod": "2026-12-03",
     "uploadDate": "2023-06-13T14:58:44",
-    "duration": 1148
+    "duration": 1148,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/meghan-chris-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/meghan-chris-kendall-point-wedding-film",
@@ -249,7 +273,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1038371077",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-12-11T17:38:45",
-    "duration": 1742
+    "duration": 1742,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/taylor-andrew-holy-trinity-panna-maria-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/taylor-andrew-holy-trinity-panna-maria-hall-wedding-film",
@@ -259,7 +284,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/925816043",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-03-21T08:06:27",
-    "duration": 1396
+    "duration": 1396,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/aileen-colby-st-andrews-lutheran-church-panna-maria-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/aileen-colby-st-andrews-lutheran-church-panna-maria-hall-wedding-film",
@@ -269,7 +295,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/897203105",
     "lastmod": "2026-12-03",
     "uploadDate": "2023-12-22T09:20:45",
-    "duration": 1486
+    "duration": 1486,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/sydney-kolton-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/sydney-kolton-kendall-point-wedding-film",
@@ -279,7 +306,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/898633045",
     "lastmod": "2026-12-03",
     "uploadDate": "2023-12-29T14:58:10",
-    "duration": 1155
+    "duration": 1155,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kendall-collin-immaculate-conception-panna-maria-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kendall-collin-immaculate-conception-panna-maria-hall-wedding-film",
@@ -289,7 +317,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/912105135",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-02-11T20:11:49",
-    "duration": 1420
+    "duration": 1420,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/cassidy-ty-sendera-springs-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/cassidy-ty-sendera-springs-wedding-film",
@@ -299,7 +328,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/869484375",
     "lastmod": "2026-09-25",
     "uploadDate": "2023-09-29T05:35:32",
-    "duration": 1251
+    "duration": 1251,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kari-christian-preserve-at-canyon-lake-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kari-christian-preserve-at-canyon-lake-wedding-film",
@@ -309,7 +339,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/673818260",
     "lastmod": "2026-12-03",
     "uploadDate": "2022-02-04T21:25:32",
-    "duration": 1224
+    "duration": 1224,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/grayson-joshua-chandelier-of-gruene-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/grayson-joshua-chandelier-of-gruene-wedding-film",
@@ -319,7 +350,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/866348931",
     "lastmod": "2026-12-03",
     "uploadDate": "2023-09-20T08:48:14",
-    "duration": 1575
+    "duration": 1575,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/megan-rye-frio-river-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/megan-rye-frio-river-wedding-film",
@@ -329,7 +361,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/556975321",
     "lastmod": "2026-09-25",
     "uploadDate": "2021-05-30T19:06:10",
-    "duration": 678
+    "duration": 678,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/jasmyne-christian-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/jasmyne-christian-kendall-point-wedding-film",
@@ -339,7 +372,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/845356683",
     "lastmod": "2026-12-03",
     "uploadDate": "2023-07-14T13:16:56",
-    "duration": 1398
+    "duration": 1398,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/avery-patrick-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/avery-patrick-kendall-point-wedding-film",
@@ -349,7 +383,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/809021932",
     "lastmod": "2026-12-03",
     "uploadDate": "2023-03-17T07:31:41",
-    "duration": 1124
+    "duration": 1124,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/jacob-xochitl-preserve-at-canyon-lake-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/jacob-xochitl-preserve-at-canyon-lake-wedding-film",
@@ -359,7 +394,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1061222361",
     "lastmod": "2026-12-03",
     "uploadDate": "2025-02-28T06:46:58",
-    "duration": 1897
+    "duration": 1897,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/rebecca-ryan-zedler-mill-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/rebecca-ryan-zedler-mill-wedding-film",
@@ -369,7 +405,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/709194742",
     "lastmod": "2026-09-25",
     "uploadDate": "2022-05-12T13:54:56",
-    "duration": 1405
+    "duration": 1405,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/matthew-secily-preserve-at-canyon-lake-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/matthew-secily-preserve-at-canyon-lake-wedding-film",
@@ -379,7 +416,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/741447787",
     "lastmod": "2026-12-03",
     "uploadDate": "2022-08-20T13:54:40",
-    "duration": 1365
+    "duration": 1365,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/hailie-casey-chandelier-of-gruene-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hailie-casey-chandelier-of-gruene-wedding-film",
@@ -389,7 +427,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1137505404",
     "lastmod": "2026-12-03",
     "uploadDate": "2025-11-16T19:02:20",
-    "duration": 908
+    "duration": 908,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kelsey-ty-nativity-bvm-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kelsey-ty-nativity-bvm-wedding-film",
@@ -399,7 +438,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/651255789",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-11-29T14:20:27",
-    "duration": 954
+    "duration": 954,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/madison-joshua-holy-trinity-panna-maria-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/madison-joshua-holy-trinity-panna-maria-hall-wedding-film",
@@ -409,7 +449,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1042908108",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-12-30T07:43:19",
-    "duration": 1382
+    "duration": 1382,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/alyssa-devon-panna-maria-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/alyssa-devon-panna-maria-hall-wedding-film",
@@ -419,7 +460,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/645775831",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-11-14T12:21:16",
-    "duration": 891
+    "duration": 891,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/john-kendall-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/john-kendall-kendall-point-wedding-film",
@@ -429,7 +471,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/759282688",
     "lastmod": "2026-12-03",
     "uploadDate": "2022-10-11T17:06:48",
-    "duration": 1867
+    "duration": 1867,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kaleigh-wryston-st-paul-lutheran-church-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kaleigh-wryston-st-paul-lutheran-church-wedding-film",
@@ -439,7 +482,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/814775215",
     "lastmod": "2026-09-25",
     "uploadDate": "2023-04-04T17:59:05",
-    "duration": 988
+    "duration": 988,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/caitlin-garrett-st-paul-lutheran-church-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/caitlin-garrett-st-paul-lutheran-church-wedding-film",
@@ -449,7 +493,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/842846395",
     "lastmod": "2026-09-25",
     "uploadDate": "2023-07-06T08:40:11",
-    "duration": 1342
+    "duration": 1342,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/alannah-morgan-willow-ridge-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/alannah-morgan-willow-ridge-wedding-film",
@@ -459,7 +504,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/946698992",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-05-15T14:08:17",
-    "duration": 1251
+    "duration": 1251,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/amber-nick-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/amber-nick-kendall-point-wedding-film",
@@ -469,7 +515,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225670779",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-10T12:29:48",
-    "duration": 920
+    "duration": 920,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/emily-dominic-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/emily-dominic-wedding-film",
@@ -479,7 +526,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/730725818",
     "lastmod": "2026-12-03",
     "uploadDate": "2022-07-17T07:53:21",
-    "duration": 894
+    "duration": 894,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/amanda-matthew-nativity-bvm-kosciusko-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/amanda-matthew-nativity-bvm-kosciusko-hall-wedding-film",
@@ -489,7 +537,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/916889488",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-02-26T17:13:56",
-    "duration": 1017
+    "duration": 1017,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/karen-neal-the-kendall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/karen-neal-the-kendall-wedding-film",
@@ -499,7 +548,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539314436",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T15:19:00",
-    "duration": 661
+    "duration": 661,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/reagan-cameron-concordia-lutheran-church-cestohowa-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/reagan-cameron-concordia-lutheran-church-cestohowa-hall-wedding-film",
@@ -509,7 +559,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539813377",
     "lastmod": "2026-09-25",
     "uploadDate": "2021-04-21T15:23:18",
-    "duration": 632
+    "duration": 632,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/lucy-monte-gallagher-ranch-helotes-wedding": {
     "url": "https://www.markthomasfilms.com/films/lucy-monte-gallagher-ranch-helotes-wedding",
@@ -519,7 +570,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225583242",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-10T07:42:33",
-    "duration": 645
+    "duration": 645,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kelsey-erik-private-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kelsey-erik-private-ranch-wedding-film",
@@ -529,7 +581,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/699000673",
     "lastmod": "2026-09-25",
     "uploadDate": "2022-04-13T08:13:32",
-    "duration": 839
+    "duration": 839,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kate-cory-private-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kate-cory-private-ranch-wedding-film",
@@ -539,7 +592,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539260188",
     "lastmod": "2026-09-25",
     "uploadDate": "2021-04-20T13:12:30",
-    "duration": 689
+    "duration": 689,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/katie-ian-the-allen-farmhaus-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/katie-ian-the-allen-farmhaus-wedding-film",
@@ -549,7 +603,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/662646457",
     "lastmod": "2026-12-03",
     "uploadDate": "2022-01-05T10:07:00",
-    "duration": 969
+    "duration": 969,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/katie-sage-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/katie-sage-kendall-point-wedding-film",
@@ -559,7 +614,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/655479933",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-12-10T15:04:16",
-    "duration": 669
+    "duration": 669,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kailey-jonathan-the-preserve-at-canyon-lake-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kailey-jonathan-the-preserve-at-canyon-lake-wedding-film",
@@ -569,7 +625,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1224598335",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-09-07T07:53:40",
-    "duration": 887
+    "duration": 887,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/lindsey-josh-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/lindsey-josh-kendall-point-wedding-film",
@@ -579,7 +636,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539424335",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T20:59:39",
-    "duration": 1088
+    "duration": 1088,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/amris-gregg-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/amris-gregg-kendall-point-wedding-film",
@@ -589,7 +647,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/661084968",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-12-29T22:24:01",
-    "duration": 1264
+    "duration": 1264,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/madison-curtis-panna-maria-hall-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/madison-curtis-panna-maria-hall-wedding-film",
@@ -599,7 +658,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/934204393",
     "lastmod": "2026-12-03",
     "uploadDate": "2024-04-13T07:30:49",
-    "duration": 1245
+    "duration": 1245,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/katie-josiah-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/katie-josiah-kendall-point-wedding-film",
@@ -609,7 +669,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539290060",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T14:21:52",
-    "duration": 461
+    "duration": 461,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/nick-kendra-rustic-falls-vaughn-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/nick-kendra-rustic-falls-vaughn-ranch-wedding-film",
@@ -619,7 +680,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/547258489",
     "lastmod": "2026-09-25",
     "uploadDate": "2021-05-09T17:56:51",
-    "duration": 708
+    "duration": 708,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/savanah-joseph-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/savanah-joseph-kendall-point-wedding-film",
@@ -629,7 +691,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539815405",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-21T15:28:09",
-    "duration": 682
+    "duration": 682,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/marisa-andy-the-marquardt-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/marisa-andy-the-marquardt-ranch-wedding-film",
@@ -639,7 +702,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539614183",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-21T07:48:03",
-    "duration": 699
+    "duration": 699,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/liz-rolando-hofmann-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/liz-rolando-hofmann-ranch-wedding-film",
@@ -649,7 +713,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539445455",
     "lastmod": "2026-09-25",
     "uploadDate": "2021-04-20T22:21:09",
-    "duration": 633
+    "duration": 633,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/ashley-andrew-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/ashley-andrew-kendall-point-wedding-film",
@@ -659,7 +724,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/538828075",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-19T15:12:03",
-    "duration": 846
+    "duration": 846,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/krystle-joseph-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/krystle-joseph-kendall-point-wedding-film",
@@ -669,7 +735,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539421213",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T20:46:45",
-    "duration": 800
+    "duration": 800,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/jonathan-stephanie-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/jonathan-stephanie-kendall-point-wedding-film",
@@ -679,7 +746,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539135644",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T08:38:47",
-    "duration": 842
+    "duration": 842,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/chelsey-joey-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/chelsey-joey-kendall-point-wedding-film",
@@ -689,7 +757,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/538922218",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-19T19:58:04",
-    "duration": 862
+    "duration": 862,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/juan-kristen-chandelier-of-gruene-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/juan-kristen-chandelier-of-gruene-wedding-film",
@@ -699,7 +768,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539149987",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T09:14:12",
-    "duration": 739
+    "duration": 739,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/grace-cody-panna-maria-catholic-church-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/grace-cody-panna-maria-catholic-church-wedding-film",
@@ -709,7 +779,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539180272",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T10:19:12",
-    "duration": 795
+    "duration": 795,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/samantha-omar-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/samantha-omar-kendall-point-wedding-film",
@@ -719,7 +790,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539815084",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-21T15:27:28",
-    "duration": 647
+    "duration": 647,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/allison-alex-jack-guenther-pavilion-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/allison-alex-jack-guenther-pavilion-wedding-film",
@@ -729,7 +801,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/538773344",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-19T12:57:21",
-    "duration": 641
+    "duration": 641,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/ashleigh-brady-panna-maria-catholic-church-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/ashleigh-brady-panna-maria-catholic-church-wedding-film",
@@ -739,7 +812,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/538817072",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-19T14:44:06",
-    "duration": 791
+    "duration": 791,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/nellie-eleazar-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/nellie-eleazar-kendall-point-wedding-film",
@@ -749,7 +823,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539780177",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-21T14:01:14",
-    "duration": 843
+    "duration": 843,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/lindsey-robert-hotel-emma-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/lindsey-robert-hotel-emma-wedding-film",
@@ -759,7 +834,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539434809",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-20T21:39:54",
-    "duration": 1274
+    "duration": 1274,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/desiree-marcos-park-31-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/desiree-marcos-park-31-wedding-film",
@@ -769,7 +845,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/538925706",
     "lastmod": "2026-09-25",
     "uploadDate": "2021-04-19T20:11:08",
-    "duration": 592
+    "duration": 592,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/maddison-anthony-devils-river-distillery-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/maddison-anthony-devils-river-distillery-wedding-film",
@@ -779,7 +856,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/614856830",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-09-25T21:17:12",
-    "duration": 368
+    "duration": 368,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kirsten-logan-private-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kirsten-logan-private-ranch-wedding-film",
@@ -789,7 +867,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/539314614",
     "lastmod": "2026-09-25",
     "uploadDate": "2021-04-20T15:19:28",
-    "duration": 628
+    "duration": 628,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/armida-randy-hotel-valencia-riverwalk-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/armida-randy-hotel-valencia-riverwalk-wedding-film",
@@ -799,7 +878,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/538816934",
     "lastmod": "2026-12-03",
     "uploadDate": "2021-04-19T14:43:44",
-    "duration": 302
+    "duration": 302,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/lauren-robert-eilan-hotel-boerne-san-antonio-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/lauren-robert-eilan-hotel-boerne-san-antonio-wedding-film",
@@ -809,7 +889,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225565716",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-10T06:26:04",
-    "duration": 881
+    "duration": 881,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/ashley-clayton-panna-maria-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/ashley-clayton-panna-maria-wedding-film",
@@ -819,7 +900,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225390860",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-09T15:46:10",
-    "duration": 616
+    "duration": 616,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kristin-cole-mcnay-art-museum-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kristin-cole-mcnay-art-museum-wedding-film",
@@ -829,7 +911,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225552767",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-10T05:29:57",
-    "duration": 753
+    "duration": 753,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/niko-liliana-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/niko-liliana-kendall-point-wedding-film",
@@ -839,7 +922,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225514755",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-10T02:24:04",
-    "duration": 793
+    "duration": 793,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/lauren-alec-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/lauren-alec-kendall-point-wedding-film",
@@ -849,7 +933,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225569133",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-10T06:41:25",
-    "duration": 678
+    "duration": 678,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kersten-jordan-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kersten-jordan-kendall-point-wedding-film",
@@ -859,7 +944,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225505036",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-10T01:25:13",
-    "duration": 655
+    "duration": 655,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/casey-alec-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/casey-alec-kendall-point-wedding-film",
@@ -869,7 +955,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225812184",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-09-10T22:13:13",
-    "duration": 695
+    "duration": 695,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film",
@@ -879,7 +966,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1226076756",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-11T17:40:48",
-    "duration": 416
+    "duration": 416,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/justin-stephanie-le-san-michele-buda-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/justin-stephanie-le-san-michele-buda-wedding-film",
@@ -889,7 +977,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1226277434",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-12T21:05:42",
-    "duration": 593
+    "duration": 593,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/eva-joshua-bethany-lutheran-hyatt-regency-austin-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/eva-joshua-bethany-lutheran-hyatt-regency-austin-wedding-film",
@@ -899,7 +988,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1226071891",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-11T17:13:08",
-    "duration": 688
+    "duration": 688,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kailey-mike-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kailey-mike-kendall-point-wedding-film",
@@ -909,7 +999,8 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1226285072",
     "lastmod": "2026-12-03",
     "uploadDate": "2026-09-12T22:23:38",
-    "duration": 662
+    "duration": 662,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/edna-joe-the-veranda-san-antonio-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/edna-joe-the-veranda-san-antonio-wedding-film",
@@ -919,6 +1010,7 @@ window.MTF.videoMetadata = {
     "player": "https://player.vimeo.com/video/1225856882",
     "lastmod": "2026-09-25",
     "uploadDate": "2026-09-11T02:57:29",
-    "duration": 515
+    "duration": 515,
+    "oembed_player_checked": true
   }
 };

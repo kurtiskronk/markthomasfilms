@@ -8,6 +8,8 @@ on:
     paths:
       - tools/generate-video-sitemap.py
       - tools/test_video_sitemap.py
+      - tools/test-video-schema.cjs
+      - js/films-video-schema.js
       - js/films-retired.js
       - .github/workflows/video-sitemap.yml
 
@@ -30,6 +32,8 @@ jobs:
           python-version: '3.12'
       - name: Test metadata extraction
         run: python3 -m unittest discover -s tools -p 'test_video_sitemap.py'
+      - name: Test VideoObject schema
+        run: node --test tools/test-video-schema.cjs
       - name: Generate video sitemap
         run: python3 tools/generate-video-sitemap.py
       - name: Save diagnostic report
@@ -42,7 +46,7 @@ jobs:
           retention-days: 14
       - name: Commit changed sitemap
         run: |
-          git add dist/video-sitemap.xml dist/video-metadata.json
+          git add dist/video-sitemap.xml dist/video-metadata.json dist/video-metadata.js
           if git diff --cached --quiet; then
             echo "Video sitemap unchanged."
             exit 0

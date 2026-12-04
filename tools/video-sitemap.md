@@ -19,3 +19,7 @@ A failed run retains the last successful XML. Review the workflow logs and repor
 ## Metadata enrichment
 
 The generator normalizes encoded HTML in titles/descriptions, prefers the named SEO description, and retrieves Vimeo upload dates and durations through oEmbed when available. Known dates and durations are reused for the identical player URL. The generated dist/video-metadata.json contains the same film records for subsequent structured-data work. Missing Vimeo metadata is reported, not fabricated; it does not block XML publication. Vimeo upload date is not necessarily first public publication date. Playback remains unverified.
+
+## Film-page VideoObject
+
+The three suspected removed Vimeo uploads (1225352791, 1225595539, 1225670781) are explicitly excluded by ID, not page URL; replacement uploads with new IDs may qualify. Existing page presentation is unchanged. The generator writes dist/video-metadata.js from the same records as the XML and JSON. loader.js loads this data and js/films-video-schema.js only on individual film pages. The module checks the canonical URL, matching embed, retirement notice and existing video schema before adding JSON-LD. It omits incomplete records. Vimeo upload timestamps are used as the best available publication proxy; no timezone is fabricated. Actual public playback and Google rendered-page eligibility must be checked separately. Both sitemap submissions retain https://seo.markthomasfilms.com/dist/video-sitemap.xml.

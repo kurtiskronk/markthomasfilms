@@ -13,7 +13,7 @@
 				'https://markthomasfilms.mark-a7f.workers.dev';
 
 		const assetVersion =
-				'2026-10-05-film-meta-cleanup-r016';
+				'2026-12-04-video-schema-r017';
 
 		const jsFiles = [
 				'js/films-tag-context.js',
@@ -55,6 +55,10 @@
 				'js/forms.js',
 				'js/site.js'
 		];
+
+		if (/^\/films\/(?!tag\/?$|category\/?$)[^/]+\/?$/i.test(window.location.pathname)) {
+				jsFiles.push('dist/video-metadata.js', 'js/films-video-schema.js');
+		}
 
 		function assetURL(filename) {
 				return (

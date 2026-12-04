@@ -24,6 +24,7 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(record["player"], "https://player.vimeo.com/video/123?h=abc")
         self.assertEqual(record["thumbnail"], "https://example.com/image.jpg")
         self.assertEqual(g.extract(raw, url, {"a & b"})[0], "retired")
+        self.assertEqual(g.extract(raw.replace("/video/123?", "/video/1225352791?"), url, set())[0], "removed-vimeo-upload")
         record["duration"] = 91
         tree = ET.fromstring(g.render([record]))
         self.assertEqual(tree.findtext(".//{"+g.VID+"}duration"), "91")

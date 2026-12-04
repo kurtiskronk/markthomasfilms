@@ -1,0 +1,50 @@
+name: Refresh video sitemap
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 10 * * *'
+  push:
+    branches: [main]
+    paths:
+      - tools/generate-video-sitemap.py
+      - js/films-retired.js
+      - .github/workflows/video-sitemap.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video-sitemap-main
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate video sitemap
+        run: python3 tools/generate-video-sitemap.py
+      - name: Save diagnostic report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-sitemap-report
+          path: /tmp/mtf-video-sitemap.report.json
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Commit changed sitemap
+        run: |
+          git add dist/video-sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Video sitemap unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh video sitemap"
+          git push origin HEAD:main

@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Generate the supplemental Mark Thomas Films video sitemap from published pages."""
+import argparse
+import concurrent.futures
+import html
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import time
+from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
+from urllib.request import Request, urlopen
+import xml.etree.ElementTree as ET
+
+BASE = "https://www.markthomasfilms.com"
+SM = "http://www.sitemaps.org/schemas/sitemap/0.9"
+VID = "http://www.google.com/schemas/sitemap-video/1.1"
+ET.register_namespace("", SM)
+ET.register_namespace("video", VID)
+ROOT = Path(__file__).resolve().parents[1]
+
+def clean(value):
+    return " ".join((value or "").split())
+
+def fetch(url):
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "MTF-VideoSitemap/1.0"}), timeout=25) as response:
+                return response.read().decode("utf-8"), response.geturl(), response.headers.get("X-Robots-Tag", "")
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+
+def film_url(url):
+    u = urlsplit(url)
+    return (u.scheme == "https" and u.netloc == "www.markthomasfilms.com"
+            and not u.query and not u.fragment
+            and bool(re.fullmatch(r"/films/(?!tag/?$|category/?$)[^/]+/?", u.path)))
+
+def discover(xml):
+    root = ET.fromstring(xml)
+    if root.tag != f"{{{SM}}}urlset":
+        raise ValueError("Unexpected source sitemap format")
+    records = {}
+    for item in root.findall(f"{{{SM}}}url"):
+        url = item.findtext(f"{{{SM}}}loc", "").strip()
+        if film_url(url):
+            records[url] = item.findtext(f"{{{SM}}}lastmod", "").strip()
+    if not records:
+        raise ValueError("No individual film URLs found")
+    return records
+
+def retired_titles(source):
+    block = re.search(r"\bconst\s+retiredTitles\s*=\s*\[([\s\S]*?)\];", source)
+    if not block:
+        raise ValueError("Cannot locate retiredTitles")
+    titles = re.findall(r"'((?:\\.|[^'\\])*)'", block.group(1))
+    if not titles:
+        raise ValueError("Retired film list unexpectedly empty")
+    return {clean(x.replace("\\'", "'")).lower() for x in titles}
+
+class Metadata(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.meta = {}
+        self.canonical = ""
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "meta":
+            for key in ("name", "property", "itemprop"):
+                if a.get(key) and a.get("content"):
+                    self.meta.setdefault(a[key].lower(), clean(a["content"]))
+        elif tag == "link" and "canonical" in (a.get("rel") or "").lower().split():
+            self.canonical = a.get("href") or ""
+
+def extract(raw, url, retired):
+    p = Metadata()
+    p.feed(raw)
+    m = p.meta
+    headline = m.get("headline", "")
+    if not headline:
+        raise ValueError("Missing headline; cannot check retirement list")
+    if clean(headline).lower() in retired:
+        return "retired", None
+    if any(re.search(r"\b(?:noindex|none)\b", m.get(k, ""), re.I) for k in ("robots", "googlebot", "bingbot")):
+        return "noindex", None
+    canonical = p.canonical or m.get("og:url", "")
+    if not film_url(canonical) or canonical.rstrip("/") != url.rstrip("/"):
+        raise ValueError(f"Unexpected canonical: {canonical}")
+    # Squarespace serializes iframe markup inside HTML attributes.
+    decoded = html.unescape(html.unescape(raw)).replace("\\/", "/").replace("\\u0026", "&")
+    found = re.findall(r'https://player\.vimeo\.com/video/\d+(?:\?[^\s"\'<>\\]+)?', decoded)
+    players = {}
+    for player in found:
+        u = urlsplit(player)
+        h = parse_qs(u.query).get("h", [""])[0]
+        hashes = players.setdefault(u.path, set())
+        if h:
+            hashes.add(h)
+    if not players:
+        return "no-vimeo-player", None
+    if len(players) != 1:
+        raise ValueError(f"Multiple Vimeo players: {list(players)}")
+    path, hashes = next(iter(players.items()))
+    if len(hashes) > 1:
+        raise ValueError("Conflicting Vimeo privacy hashes")
+    player = urlunsplit(("https", "player.vimeo.com", path, urlencode({"h": next(iter(hashes))}) if hashes else "", ""))
+    title = re.sub(r"\s*[—–|]\s*Mark Thomas Films\s*$", "", m.get("og:title") or headline, flags=re.I)
+    description = m.get("description") or m.get("og:description", "")
+    thumb = urlsplit(m.get("og:image") or m.get("thumbnailurl", ""))
+    if not title or not description or thumb.scheme not in ("http", "https") or not thumb.netloc:
+        raise ValueError("Missing required video metadata")
+    return "candidate", dict(url=canonical, title=title, description=description[:2048],
+                             thumbnail=urlunsplit(("https", thumb.netloc, thumb.path, thumb.query, "")),
+                             player=player)
+
+def render(records):
+    root = ET.Element(f"{{{SM}}}urlset")
+    for r in records:
+        u = ET.SubElement(root, f"{{{SM}}}url")
+        ET.SubElement(u, f"{{{SM}}}loc").text = r["url"]
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", r.get("lastmod", "")):
+            ET.SubElement(u, f"{{{SM}}}lastmod").text = r["lastmod"]
+        v = ET.SubElement(u, f"{{{VID}}}video")
+        for tag, key in (("thumbnail_loc", "thumbnail"), ("title", "title"),
+                         ("description", "description"), ("player_loc", "player")):
+            ET.SubElement(v, f"{{{VID}}}{tag}").text = r[key]
+    ET.indent(root, space="  ")
+    return ET.tostring(root, encoding="utf-8", xml_declaration=True) + b"\n"
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--output", type=Path, default=ROOT / "dist/video-sitemap.xml")
+    ap.add_argument("--report", type=Path, default=Path("/tmp/mtf-video-sitemap.report.json"))
+    args = ap.parse_args()
+    retired = retired_titles((ROOT / "js/films-retired.js").read_text(encoding="utf-8"))
+    source, _, _ = fetch(BASE + "/sitemap.xml")
+    films = discover(source)
+    def inspect(url):
+        try:
+            raw, final, robots = fetch(url)
+            if final.rstrip("/") != url.rstrip("/"):
+                raise ValueError(f"Unexpected redirect to {final}")
+            if re.search(r"\b(?:noindex|none)\b", robots, re.I):
+                return "noindex", url, None
+            status, data = extract(raw, url, retired)
+            if data:
+                data["lastmod"] = films[url]
+            return status, url, data
+        except Exception as e:
+            return "error", url, str(e)
+    records, exclusions, errors = [], [], []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        for status, url, data in pool.map(inspect, films):
+            print(f"{status}: {url}" + (f" — {data}" if status == "error" else ""), flush=True)
+            if status == "candidate":
+                records.append(data)
+            elif status == "error":
+                errors.append({"url": url, "reason": data})
+            else:
+                exclusions.append({"url": url, "reason": status})
+    report = {"discovered": len(films), "included": len(records), "excluded": exclusions,
+              "errors": errors, "playback_verified": False}
+    args.report.parent.mkdir(parents=True, exist_ok=True)
+    args.report.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    print(f"Discovered {len(films)}; included {len(records)}; excluded {len(exclusions)}; errors {len(errors)}")
+    if errors or not records:
+        raise SystemExit("Generation failed; previous sitemap preserved. Review report.")
+    # Protect against unexpected source/markup changes causing a large drop.
+    if args.output.exists():
+        previous = len(ET.parse(args.output).getroot().findall(f"{{{SM}}}url"))
+        if len(records) < previous * 0.9:
+            raise SystemExit("Entry count fell by more than 10%; review before replacing sitemap.")
+    xml = render(records)
+    ET.fromstring(xml)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    tmp = args.output.with_suffix(".xml.tmp")
+    tmp.write_bytes(xml)
+    tmp.replace(args.output)
+    print(f"Generated {args.output}")
+
+if __name__ == "__main__":
+    main()

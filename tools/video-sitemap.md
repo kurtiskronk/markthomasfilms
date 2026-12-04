@@ -27,3 +27,7 @@ The three suspected removed Vimeo uploads (1225352791, 1225595539, 1225670781) a
 ## Final schema cleanup
 
 Vimeo's embedded player independently exposes a valid VideoObject, as confirmed in Google's rendered Rich Results Test. The custom video module is retained for future explicit fallback use but is no longer loaded automatically; cross-origin iframe schema cannot reliably be detected by parent-page JavaScript. The sitemap continues to use website SEO titles/descriptions and preserves Vimeo hashes when present in source markup or verified oEmbed iframe HTML. Cached metadata without a prior oEmbed player check is refreshed. The business cleanup module conservatively merges the identified native Organization and LocalBusiness JSON-LD into the existing custom #organization entity only when all required identity/image/address checks succeed. No other schema is removed. Optional price range is intentionally omitted.
+
+## Optional structured-data completion
+
+The site article module enriches the existing native Article author and matching BlogPosting microdata from the verified native author and article image. It does not replace article content, add another top-level Article, or alter unrelated authors. Business logo is filled only when the native image matches the previously verified publisher logo. Optional priceRange is left unset without authoritative pricing. Existing VideoObject and breadcrumbs are unchanged. Verify rendered rich results after deployment; optional warnings do not invalidate otherwise valid items.

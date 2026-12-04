@@ -13,7 +13,7 @@
 				'https://markthomasfilms.mark-a7f.workers.dev';
 
 		const assetVersion =
-				'2026-12-04-seo-cleanup-r018';
+				'2026-12-04-seo-completion-r019';
 
 		const jsFiles = [
 				'js/films-tag-context.js',
@@ -54,7 +54,8 @@
 				'js/films-archive-pagination.js',
 				'js/forms.js',
 				'js/site.js',
-				'js/site-business-schema.js'
+				'js/site-business-schema.js',
+				'js/site-article-schema.js'
 		];
 
 		// Vimeo supplies its own VideoObject inside the embedded player.

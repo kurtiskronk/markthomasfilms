@@ -32,6 +32,11 @@
       }
     }
     if (local) out['@type'] = 'LocalBusiness';
+    // This exact native business image was also declared by Squarespace as
+    // the Article publisher logo in Google's tested film HTML. Reuse it
+    // as a logo only when it matches the verified asset, not arbitrary images.
+    const verifiedLogo = 'https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6abd63632124f02c452bdaed/1796316926560/';
+    if (!out.logo && out.image === verifiedLogo) out.logo = verifiedLogo;
     out.sameAs = [...new Set([].concat(canonical.sameAs || [], org?.sameAs || [], local?.sameAs || [])
       .filter(x => typeof x === 'string').map(x => x.replace(/^http:\/\//, 'https://')))];
     if (isPlain(canonical.address)) {

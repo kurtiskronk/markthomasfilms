@@ -26,3 +26,11 @@ test('merges only the known business declarations and preserves authoritative ID
   assert.equal(out.sameAs[0], 'https://instagram.com/markthomasfilms');
   assert.equal(m.merge(c,o,null), null);
 });
+
+test('uses the verified publisher logo only when the native image matches', () => {
+  const c = {'@type':'Organization','@id':'https://www.markthomasfilms.com/#organization',name:'Mark Thomas Films',address:{'@type':'PostalAddress'}};
+  const image = 'https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6abd63632124f02c452bdaed/1796316926560/';
+  const l = {'@type':'LocalBusiness',name:'Mark Thomas Films',address:'Seguin, TX, 78155',image};
+  assert.equal(m.merge(c,null,l).logo, image);
+  assert.equal(m.merge(c,null,{...l,image:'https://example.com/photo.jpg'}).logo, undefined);
+});

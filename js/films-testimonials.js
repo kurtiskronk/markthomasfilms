@@ -11,6 +11,13 @@
 
 		{
 			quote:
+				'We recently watched our wedding video again to celebrate our 4-year anniversary, and it was just as special as the day we received it.',
+			name:
+				'Alexis Braun'
+		},
+
+		{
+			quote:
 				'Mark is an absolute joy to work with!',
 			name:
 				'Cassidy & Ty'

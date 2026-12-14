@@ -958,6 +958,17 @@ window.MTF.videoMetadata = {
     "duration": 695,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/aby-raz-st-martin-of-tours-king-ranch-museum-wedding": {
+    "url": "https://www.markthomasfilms.com/films/aby-raz-st-martin-of-tours-king-ranch-museum-wedding",
+    "title": "Aby & Raz | St. Martin of Tours & King Ranch Museum Wedding | Kingsville, TX",
+    "description": "Aby & Raz celebrated their wedding in Kingsville, Texas, with a ceremony at St. Martin of Tours Catholic Church and a reception at the King Ranch Museum.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4c0721009c428b3b03f0b/1797282436426/thumb.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255285023",
+    "lastmod": "2026-09-25",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-14T15:19:51",
+    "duration": 92
+  },
   "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film",
     "title": "Hannah & Clay Wedding Film | Alamo Heights United Methodist Church | San Antonio, TX",

@@ -54,7 +54,6 @@
 		'Madeline and Greg',
 		'Ricky & Emily',
 		'Anne & Ryan',
-		'Aby & Raz',
 		'Alessandra & Derek',
 		'Brooke & Matt',
 		'Bailey & Landon',

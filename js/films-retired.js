@@ -15,7 +15,6 @@
 
 	const retiredTitles = [
 		'Addison & Austin',
-		'Abigail & Christopher',
 		'Alexis & Chase',
 		'Alexandra & Jesus',
 		'Aileen & Ryan',

@@ -85,7 +85,6 @@
 		'Jennifer & Randy',
 		'Jessica & Michael',
 		'Jessie & James',
-		'Larkin & Garrett',
 		'Latha & Ryan',
 		'Sara & Austin'
 	];

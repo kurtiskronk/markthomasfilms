@@ -898,7 +898,7 @@ window.MTF.videoMetadata = {
     "description": "Alessandra & Derek celebrated their wedding day at Lost Mission in Spring Branch, Texas, surrounded by the natural beauty of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa443b3614c6e7951f5eae6/1797301296692/thumb-3.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255347970",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-15",
     "uploadDate": "2026-12-14T20:24:54",
     "duration": 729,
     "oembed_player_checked": true
@@ -931,7 +931,7 @@ window.MTF.videoMetadata = {
     "description": "Jyoti & Manish celebrated their Indian wedding at Kendall Point in Boerne, Texas, surrounded by the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa800e7057e7f5e8f745d1b/1797298358412/thumb-9.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255328509",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-15",
     "uploadDate": "2026-12-14T18:42:33",
     "duration": 276,
     "oembed_player_checked": true
@@ -997,7 +997,7 @@ window.MTF.videoMetadata = {
     "description": "DeAnna & Therrion celebrated their wedding at Kendall Point in Boerne, Texas, with both their ceremony and reception taking place at the venue.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6fadde65c433c1191c08e/1797298355877/thumb-30.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255328417",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-15",
     "uploadDate": "2026-12-14T18:42:07",
     "duration": 245,
     "oembed_player_checked": true
@@ -1008,7 +1008,7 @@ window.MTF.videoMetadata = {
     "description": "Abigail and Christopher celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the scenery and character of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6aa419a599c8be2d1cb09f39/1789139365556/thumb.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255299444",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-15",
     "uploadDate": "2026-12-14T16:18:05",
     "duration": 329,
     "oembed_player_checked": true
@@ -1019,10 +1019,10 @@ window.MTF.videoMetadata = {
     "description": "Briana & Stephen were married at San Fernando Cathedral in downtown San Antonio, followed by a reception at Sunset Station in St. Paul Square.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6d14eb2101626f0e1a8f1/1797305401102/thumb-11.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255365591",
-    "lastmod": "2026-12-03",
-    "oembed_player_checked": true,
+    "lastmod": "2026-12-15",
     "uploadDate": "2026-12-14T22:02:05",
-    "duration": 949
+    "duration": 949,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film",
@@ -1085,7 +1085,7 @@ window.MTF.videoMetadata = {
     "description": "Alexis & Chase celebrated their wedding at Rio Cibolo Ranch in Marion, Texas, surrounded by the natural beauty of Cibolo Creek and the ranch’s peaceful outdoor setting.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4c958f8867c25331f83c1/1797298346775/thumb-5.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255328045",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-15",
     "uploadDate": "2026-12-14T18:40:05",
     "duration": 102,
     "oembed_player_checked": true

@@ -87,7 +87,6 @@
 		'Jessie & James',
 		'Larkin & Garrett',
 		'Latha & Ryan',
-		'Tiffany & Jay',
 		'Sara & Austin'
 	];
 

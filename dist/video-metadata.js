@@ -954,9 +954,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa427c21a60a273d546a645/1797373798301/thumb-8.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255637821",
     "lastmod": "2026-09-25",
-    "oembed_player_checked": true,
     "uploadDate": "2026-12-15T17:01:47",
-    "duration": 279
+    "duration": 279,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/christi-taylor-hayes-hollow-hidden-falls-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/christi-taylor-hayes-hollow-hidden-falls-wedding-film",
@@ -1089,6 +1089,17 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-09-11T17:13:08",
     "duration": 688,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/cj-keith-blessed-sacrament-poth-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/cj-keith-blessed-sacrament-poth-wedding-film",
+    "title": "CJ & Keith Wedding Film | Blessed Sacrament Catholic Church | Poth, TX",
+    "description": "CJ & Keith were married at Blessed Sacrament Catholic Church in Poth, followed by a reception at Kosciusko Hall near Stockdale.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6f3f129359634200cf85e/1797378438840/thumb-25.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255656037",
+    "lastmod": "2026-09-25",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-15T18:33:45",
+    "duration": 382
   },
   "https://www.markthomasfilms.com/films/kailey-mike-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kailey-mike-kendall-point-wedding-film",

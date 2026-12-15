@@ -672,6 +672,17 @@ window.MTF.videoMetadata = {
     "duration": 461,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/tiffany-jay-canyon-springs-golf-course-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/tiffany-jay-canyon-springs-golf-course-wedding-film",
+    "title": "Tiffany & Jay | Canyon Springs Golf Course Wedding Film",
+    "description": "Tiffany and Jay’s wedding at Canyon Springs Golf Course in San Antonio was a beautiful celebration set among the rolling landscape and natural scenery of the Texas Hill Country. The manicured grounds and expansive views created an elegant backdrop while the day remained centered on the couple, their families, and friends.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c9eb769f223072eb31371/1788655509962/San+Antonio+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255508034",
+    "lastmod": "2026-12-03",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-15T09:30:54",
+    "duration": 650
+  },
   "https://www.markthomasfilms.com/films/nick-kendra-rustic-falls-vaughn-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/nick-kendra-rustic-falls-vaughn-ranch-wedding-film",
     "title": "Nick & Kendra | Rustic Falls at Vaughn Ranch Wedding Film",
@@ -943,9 +954,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6f212f944073c56993c9a/1797343053472/thumb-24.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255484040",
     "lastmod": "2026-12-03",
-    "oembed_player_checked": true,
     "uploadDate": "2026-12-15T08:05:08",
-    "duration": 467
+    "duration": 467,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/niko-liliana-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/niko-liliana-kendall-point-wedding-film",

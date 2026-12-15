@@ -914,6 +914,17 @@ window.MTF.videoMetadata = {
     "duration": 753,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/jyoti-manish-kendall-point-indian-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/jyoti-manish-kendall-point-indian-wedding-film",
+    "title": "Jyoti & Manish Indian Wedding Film | Kendall Point | Boerne, TX",
+    "description": "Jyoti & Manish celebrated their Indian wedding at Kendall Point in Boerne, Texas, surrounded by the Texas Hill Country.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa800e7057e7f5e8f745d1b/1797298358412/thumb-9.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255328509",
+    "lastmod": "2026-12-03",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-14T18:42:33",
+    "duration": 276
+  },
   "https://www.markthomasfilms.com/films/niko-liliana-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/niko-liliana-kendall-point-wedding-film",
     "title": "Niko & Liliana | Kendall Point Wedding Film | Boerne, TX",
@@ -964,10 +975,32 @@ window.MTF.videoMetadata = {
     "description": "Aby & Raz celebrated their wedding in Kingsville, Texas, with a ceremony at St. Martin of Tours Catholic Church and a reception at the King Ranch Museum.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4c0721009c428b3b03f0b/1797282436426/thumb.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255285023",
+    "lastmod": "2026-12-14",
+    "uploadDate": "2026-12-14T15:19:51",
+    "duration": 92,
+    "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/deanna-therrion-kendall-point-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/deanna-therrion-kendall-point-wedding-film",
+    "title": "DeAnna & Therrion Wedding Film | Kendall Point | Boerne, TX",
+    "description": "DeAnna & Therrion celebrated their wedding at Kendall Point in Boerne, Texas, with both their ceremony and reception taking place at the venue.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6fadde65c433c1191c08e/1797298355877/thumb-30.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255328417",
+    "lastmod": "2026-12-03",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-14T18:42:07",
+    "duration": 245
+  },
+  "https://www.markthomasfilms.com/films/abigail-christopher-kendall-point-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/abigail-christopher-kendall-point-wedding-film",
+    "title": "Abigail & Christopher",
+    "description": "Abigail and Christopher celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the scenery and character of the Texas Hill Country.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6aa419a599c8be2d1cb09f39/1789139365556/thumb.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255299444",
     "lastmod": "2026-09-25",
     "oembed_player_checked": true,
-    "uploadDate": "2026-12-14T15:19:51",
-    "duration": 92
+    "uploadDate": "2026-12-14T16:18:05",
+    "duration": 329
   },
   "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film",
@@ -1023,5 +1056,16 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-09-11T02:57:29",
     "duration": 515,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/alexis-chase-rio-cibolo-ranch-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/alexis-chase-rio-cibolo-ranch-wedding-film",
+    "title": "Alexis & Chase | Rio Cibolo Ranch Wedding | Marion, TX",
+    "description": "Alexis & Chase celebrated their wedding at Rio Cibolo Ranch in Marion, Texas, surrounded by the natural beauty of Cibolo Creek and the ranch’s peaceful outdoor setting.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4c958f8867c25331f83c1/1797298346775/thumb-5.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255328045",
+    "lastmod": "2026-09-25",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-14T18:40:05",
+    "duration": 102
   }
 };

@@ -899,9 +899,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa443b3614c6e7951f5eae6/1797301296692/thumb-3.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255347970",
     "lastmod": "2026-09-25",
-    "oembed_player_checked": true,
     "uploadDate": "2026-12-14T20:24:54",
-    "duration": 729
+    "duration": 729,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/ashley-clayton-panna-maria-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/ashley-clayton-panna-maria-wedding-film",
@@ -1012,6 +1012,17 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-12-14T16:18:05",
     "duration": 329,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/briana-stephen-san-fernando-cathedral-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/briana-stephen-san-fernando-cathedral-wedding-film",
+    "title": "Briana & Stephen Wedding Film | San Fernando Cathedral | San Antonio, TX",
+    "description": "Briana & Stephen were married at San Fernando Cathedral in downtown San Antonio, followed by a reception at Sunset Station in St. Paul Square.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6d14eb2101626f0e1a8f1/1797305401102/thumb-11.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255365591",
+    "lastmod": "2026-12-03",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-14T22:02:05",
+    "duration": 949
   },
   "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film",

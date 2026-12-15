@@ -15,7 +15,6 @@
 
 	const retiredTitles = [
 		'Addison & Austin',
-		'Alexis & Chase',
 		'Alexandra & Jesus',
 		'Aileen & Ryan',
 		'Alexa & Matthew',
@@ -66,7 +65,6 @@
 		'Fallon & Carl',
 		'Gloria & Gabe',
 		'Hillary & Michael',
-		'DeAnna & Therrion',
 		'Bethany & Stuart',
 		'Brent & Hillary',
 		'Briana & Stephen',
@@ -90,7 +88,6 @@
 		'Jennifer & Randy',
 		'Jessica & Michael',
 		'Jessie & James',
-		'Jyoti & Manish',
 		'Larkin & Garrett',
 		'Latha & Ryan',
 		'Tiffany & Jay',

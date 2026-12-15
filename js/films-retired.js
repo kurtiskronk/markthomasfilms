@@ -76,7 +76,6 @@
 		'Caitlin & Austin',
 		'Chase & Amy',
 		'Chasity & Cody',
-		'CJ & Keith',
 		'Eric & Darling',
 		'Fallon & Landry',
 		'Heidi & Clayton',

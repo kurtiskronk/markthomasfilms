@@ -52,6 +52,7 @@
 		'Madeline and Greg',
 		'Ricky & Emily',
 		'Anne & Ryan',
+		'Alessandra & Derek',
 		'Brooke & Matt',
 		'Bailey & Landon',
 		'Courtney & Jeffrey',

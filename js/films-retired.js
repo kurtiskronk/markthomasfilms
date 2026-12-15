@@ -72,7 +72,6 @@
 		'Candace & Adam',
 		'Casey & Ashley',
 		'Catalina & Thomas',
-		'Christi & Taylor',
 		'Rosalie & Jesus',
 		'Caitlin & Austin',
 		'Chase & Amy',

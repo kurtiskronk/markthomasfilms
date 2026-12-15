@@ -66,7 +66,6 @@
 		'Hillary & Michael',
 		'Bethany & Stuart',
 		'Brent & Hillary',
-		'Briana & Stephen',
 		'Brianne & Matthew',
 		'Brittany & Jacoby',
 		'Calley & Scott',

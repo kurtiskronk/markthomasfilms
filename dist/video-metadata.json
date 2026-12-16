@@ -1033,6 +1033,17 @@
     "duration": 245,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/brooke-matt-st-peter-milestone-boerne-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/brooke-matt-st-peter-milestone-boerne-wedding-film",
+    "title": "Brooke & Matt Wedding Film | St. Peter the Apostle Catholic Church | Boerne, TX",
+    "description": "Brooke & Matt were married at St. Peter the Apostle Catholic Church in Boerne, followed by a reception at The Milestone Boerne.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6dcc1e48a2b43daa8d374/1797381635308/thumb-15.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1255665598",
+    "lastmod": "2026-12-03",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-15T19:27:36",
+    "duration": 394
+  },
   "https://www.markthomasfilms.com/films/abigail-christopher-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/abigail-christopher-kendall-point-wedding-film",
     "title": "Abigail & Christopher",
@@ -1095,9 +1106,9 @@
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6f3f129359634200cf85e/1797378438840/thumb-25.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255656037",
     "lastmod": "2026-09-25",
-    "oembed_player_checked": true,
     "uploadDate": "2026-12-15T18:33:45",
-    "duration": 382
+    "duration": 382,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/kailey-mike-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kailey-mike-kendall-point-wedding-film",

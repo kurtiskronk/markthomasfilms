@@ -137,9 +137,9 @@ window.MTF.videoMetadata = {
     "url": "https://www.markthomasfilms.com/films/shaw-travis-st-josephs-catholic-church-wedding-film",
     "title": "Shaw & Travis | St. Joseph’s Catholic Church Wedding Film",
     "description": "Shaw and Travis celebrated their wedding in Corpus Christi, Texas, with a Catholic ceremony at St. Joseph’s Catholic Church and an elegant reception at the American Bank Center.",
-    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6a98b7f3a000cc7eff37bc67/1790305928866/Corpus+Christi+Wedding+Videographer.jpg?format=1500w",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6a98b7f3a000cc7eff37bc67/1797404010836/Corpus+Christi+Wedding+Videographer.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1069232661",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2025-03-25T10:25:02",
     "duration": 1520,
     "oembed_player_checked": true
@@ -238,7 +238,7 @@ window.MTF.videoMetadata = {
     "description": "Myranda and John celebrated their wedding at Kendall Point in Boerne, Texas, with an emotional and heartfelt celebration surrounded by family and friends in the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9cd63769f223072eb332d0/1788663351408/thumb-2.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1161562993",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-02-03T15:17:32",
     "duration": 1831,
     "oembed_player_checked": true
@@ -260,7 +260,7 @@ window.MTF.videoMetadata = {
     "description": "Lexi and Cib celebrated their wedding in Panna Maria, Texas, beginning with their ceremony at St. Paul Lutheran Church and continuing with a reception at Panna Maria Hall. Surrounded by family and friends, their day brought together the traditions, community, and close connections that make a Panna Maria wedding so meaningful.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9cd536dba5d1597a4321f9/1788663094225/thumb-4.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/835914980",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2023-06-13T14:58:44",
     "duration": 1148,
     "oembed_player_checked": true
@@ -282,7 +282,7 @@ window.MTF.videoMetadata = {
     "description": "Taylor and Andrew celebrated their wedding in Panna Maria, Texas, beginning with a Catholic ceremony at Holy Trinity Catholic Church and continuing with their reception at Panna Maria Hall. Their day was rooted in faith, family, and the close-knit community that surrounds celebrations in this historic part of South Texas.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9cd4b469f223072eb331c3/1788662964830/thumb-2.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/925816043",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2024-03-21T08:06:27",
     "duration": 1396,
     "oembed_player_checked": true
@@ -304,7 +304,7 @@ window.MTF.videoMetadata = {
     "description": "Sydney and Kolton celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by family and friends in the beautiful Texas Hill Country. Their wedding day was filled with excitement, emotion, and the natural beauty of the Hill Country setting.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9cd41e884c02093c0e4d2e/1788662814486/thumb-9.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/898633045",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2023-12-29T14:58:10",
     "duration": 1155,
     "oembed_player_checked": true
@@ -315,7 +315,7 @@ window.MTF.videoMetadata = {
     "description": "Kendall and Collin celebrated their wedding in the historic community of Panna Maria, Texas, beginning with a Catholic ceremony at Immaculate Conception of the Blessed Virgin Mary Catholic Church and continuing with their reception at Panna Maria Hall. Their wedding brought together faith, family, Polish heritage, and a close-knit community celebration.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9cd3d7884c02093c0e4d13/1788662743708/thumb-8.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/912105135",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2024-02-11T20:11:49",
     "duration": 1420,
     "oembed_player_checked": true
@@ -370,7 +370,7 @@ window.MTF.videoMetadata = {
     "description": "Jasmyne and Christian celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by family and friends in the beautiful Texas Hill Country. With its sweeping Hill Country views, elegant architecture, and distinctive Southern character, Kendall Point provided a beautiful setting for their wedding day.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9cd21569f223072eb33064/1788662293109/thumb-3.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/845356683",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2023-07-14T13:16:56",
     "duration": 1398,
     "oembed_player_checked": true
@@ -381,7 +381,7 @@ window.MTF.videoMetadata = {
     "description": "Avery and Patrick celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the rolling landscapes of the Texas Hill Country. Their celebration brought together the people closest to them for a day centered on love, family, and the beginning of their life together.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9cd1aedba5d1597a43203d/1788746131846/Boerne+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/809021932",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2023-03-17T07:31:41",
     "duration": 1124,
     "oembed_player_checked": true
@@ -436,7 +436,7 @@ window.MTF.videoMetadata = {
     "description": "Kelsey and Ty celebrated their wedding in Falls City, Texas, beginning with a Catholic ceremony at Nativity of the Blessed Virgin Mary Catholic Church. Surrounded by family and friends, their celebration brought together the traditions of their Catholic faith with the warmth and character of this small South Texas community.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9cce4287f22828cae3e625/1788745943153/Panna+Maria+Photographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/651255789",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-11-29T14:20:27",
     "duration": 954,
     "oembed_player_checked": true
@@ -458,7 +458,7 @@ window.MTF.videoMetadata = {
     "description": "Alyssa and Devon celebrated their wedding at Panna Maria Hall in Panna Maria, Texas, surrounded by family and friends in one of South Texas’s most historic communities. Their day brought together the simple character of the Panna Maria setting with the warmth and energy of a celebration centered on the people closest to them.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ccd8387f22828cae3e5c5/1788745928299/Panna+Maria+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/645775831",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-11-14T12:21:16",
     "duration": 891,
     "oembed_player_checked": true
@@ -469,7 +469,7 @@ window.MTF.videoMetadata = {
     "description": "John and Kendall celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the rolling scenery of the Texas Hill Country. From the elegant grounds to the sweeping views and timeless architecture of the venue, every part of the day provided a natural backdrop for a celebration centered around family, friends, and the beginning of their life together.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ccca787f22828cae3e54a/1788660903043/thumb-5.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/759282688",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2022-10-11T17:06:48",
     "duration": 1867,
     "oembed_player_checked": true
@@ -480,7 +480,7 @@ window.MTF.videoMetadata = {
     "description": "Kaleigh and Wryston celebrated their wedding in Yorktown, Texas, with a ceremony at St. Paul Lutheran Church surrounded by family and friends. The church provided a timeless setting for a day centered on faith, tradition, and the people who have been part of their lives.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ccc45884c02093c0e4944/1788745985512/Central+Texas+Wedding+Videographer.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/814775215",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2023-04-04T17:59:05",
     "duration": 988,
     "oembed_player_checked": true
@@ -511,9 +511,9 @@ window.MTF.videoMetadata = {
     "url": "https://www.markthomasfilms.com/films/amber-nick-kendall-point-wedding-film",
     "title": "Amber & Nick | Kendall Point Wedding Film | Boerne, TX",
     "description": "Amber and Nick celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the landscape and character of the Texas Hill Country.",
-    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa442adaac2425f78fa7f6a/1790307172910/thumb-5.jpg?format=1500w",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa442adaac2425f78fa7f6a/1797397676456/thumb-5.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1225670779",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-10T12:29:48",
     "duration": 920,
     "oembed_player_checked": true
@@ -546,7 +546,7 @@ window.MTF.videoMetadata = {
     "description": "Karen and Neal’s wedding at The Kendall in the heart of Boerne, Texas, was a beautiful Hill Country celebration surrounded by family and friends. The historic property, with its original architecture, mature oak trees, and location along Cibolo Creek, created a setting filled with character and a sense of place.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ca530884c02093c0e3358/1788655372934/Central+Texas+Wedding+Videographer.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539314436",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-20T15:19:00",
     "duration": 661,
     "oembed_player_checked": true
@@ -557,7 +557,7 @@ window.MTF.videoMetadata = {
     "description": "Reagan and Cameron’s wedding brought together the warmth of a close-knit Texas community with the beauty and tradition of a meaningful church ceremony. With their wedding at Concordia Lutheran Church followed by a celebration at Cestohowa Hall in Cestohowa, Texas, the day was centered around family, friends, and the people who came together to celebrate their marriage.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ca4c6884c02093c0e331e/1788655382130/Central+Texas+Wedding+Videographer.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539813377",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-21T15:23:18",
     "duration": 632,
     "oembed_player_checked": true
@@ -579,7 +579,7 @@ window.MTF.videoMetadata = {
     "description": "Kelsey and Erik chose to celebrate their wedding in a setting that was personal, relaxed, and completely their own. Surrounded by family and friends on a private ranch in Bandera, Texas, their backyard wedding brought together the natural beauty of the Texas Hill Country and the warmth of gathering at a place that felt like home.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ca47287f22828cae3ceda/1788655388664/Central+Texas+Wedding+Videographer.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/699000673",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2022-04-13T08:13:32",
     "duration": 839,
     "oembed_player_checked": true
@@ -634,7 +634,7 @@ window.MTF.videoMetadata = {
     "description": "Lindsey and Josh’s wedding at Kendall Point in Boerne, Texas, brought together the timeless elegance of the estate with the natural beauty of the Texas Hill Country. Surrounded by rolling views, mature oak trees, and the people closest to them, their wedding day had a beautiful sense of place from beginning to end.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ca21a69f223072eb3158b/1788655450782/Texas+Hill+Country+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539424335",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-20T20:59:39",
     "duration": 1088,
     "oembed_player_checked": true
@@ -645,7 +645,7 @@ window.MTF.videoMetadata = {
     "description": "Amris and Gregg’s wedding at Kendall Point in Boerne was a beautiful celebration surrounded by the scenery of the Texas Hill Country. The elegant estate, rolling landscape, and mature trees created a setting where the natural character of the Hill Country blended beautifully with the timeless feel of a wedding celebration.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ca19887f22828cae3cd33/1788655456751/Texas+Hill+Country+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/661084968",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-12-29T22:24:01",
     "duration": 1264,
     "oembed_player_checked": true
@@ -656,7 +656,7 @@ window.MTF.videoMetadata = {
     "description": "Madison and Curtis’s wedding at Panna Maria Hall was a celebration filled with the warmth, energy, and close-knit spirit that make weddings in this part of Texas so memorable. Surrounded by family and friends, their day brought together generations of people to celebrate the beginning of their life together.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9ca06487f22828cae3cc6b/1788655472680/Texas+Hill+Country+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/934204393",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2024-04-13T07:30:49",
     "duration": 1245,
     "oembed_player_checked": true
@@ -689,7 +689,7 @@ window.MTF.videoMetadata = {
     "description": "Nick and Kendra’s wedding at Rustic Falls at Vaughn Ranch in George West was a celebration surrounded by the expansive beauty of a private South Texas ranch. With 1,650 acres of countryside, ponds, waterfalls, and peaceful natural surroundings, Rustic Falls gave their wedding an unmistakable sense of place.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c9e4ddba5d1597a43035b/1788655516822/San+Antonio+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/547258489",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-05-09T17:56:51",
     "duration": 708,
     "oembed_player_checked": true
@@ -700,7 +700,7 @@ window.MTF.videoMetadata = {
     "description": "Savanah and Joseph’s wedding at Kendall Point in Boerne was a beautiful celebration set against the rolling landscape of the Texas Hill Country. The estate’s combination of natural scenery, elegant architecture, and inviting outdoor spaces created a timeless setting for a day surrounded by family and friends.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c9d1b87f22828cae3ca20/1788655541279/Boerne+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539815405",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-21T15:28:09",
     "duration": 682,
     "oembed_player_checked": true
@@ -711,7 +711,7 @@ window.MTF.videoMetadata = {
     "description": "Marisa and Andy’s wedding at The Marquardt Ranch in Boerne was a beautiful celebration surrounded by the natural beauty of the Texas Hill Country. Set along the Guadalupe River and framed by expansive ranch views, The Marquardt provided a peaceful and distinctly Texas setting for their wedding day.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c9bf687f22828cae3c941/1788655547949/Boerne+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539614183",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-21T07:48:03",
     "duration": 699,
     "oembed_player_checked": true
@@ -722,7 +722,7 @@ window.MTF.videoMetadata = {
     "description": "Liz and Rolando’s wedding at Hofmann Ranch in Castroville brought together the natural beauty of the Texas Hill Country with the timeless character of a Texas ranch. Set on 370 acres overlooking the Medina River Valley, Hofmann Ranch offered a beautiful sense of space and a setting where the countryside became an important part of their wedding story.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c9b37884c02093c0e2c90/1788655575458/Canyon+Lake+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539445455",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-20T22:21:09",
     "duration": 633,
     "oembed_player_checked": true
@@ -733,7 +733,7 @@ window.MTF.videoMetadata = {
     "description": "Ashley and Andrew celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the natural beauty and timeless character of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c9ab887f22828cae3c890/1788655582400/Canyon+Lake+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/538828075",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-19T15:12:03",
     "duration": 846,
     "oembed_player_checked": true
@@ -744,7 +744,7 @@ window.MTF.videoMetadata = {
     "description": "Krystle and Joseph celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the beauty and character of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c99b3884c02093c0e2b9b/1788655587849/Canyon+Lake+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539421213",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-20T20:46:45",
     "duration": 800,
     "oembed_player_checked": true
@@ -755,7 +755,7 @@ window.MTF.videoMetadata = {
     "description": "Jonathan and Stephanie celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the natural beauty and relaxed elegance of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c992a884c02093c0e2b53/1788655606040/Boerne+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539135644",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-20T08:38:47",
     "duration": 842,
     "oembed_player_checked": true
@@ -766,7 +766,7 @@ window.MTF.videoMetadata = {
     "description": "Chelsey and Joey celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the natural beauty of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c98bbdba5d1597a42ffe9/1788655611182/Boerne+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/538922218",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-19T19:58:04",
     "duration": 862,
     "oembed_player_checked": true
@@ -777,7 +777,7 @@ window.MTF.videoMetadata = {
     "description": "Juan and Kristen’s Chandelier of Gruene wedding in New Braunfels, Texas, filmed by Mark Thomas Films, a San Antonio wedding videographer serving the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c983e87f22828cae3c6dc/1788655617429/Boerne+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539149987",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-20T09:14:12",
     "duration": 739,
     "oembed_player_checked": true
@@ -788,7 +788,7 @@ window.MTF.videoMetadata = {
     "description": "Grace and Cody’s Panna Maria Catholic Church wedding in Panna Maria, Texas, filmed by Mark Thomas Films, a San Antonio wedding videographer serving Central Texas.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c870cdba5d1597a42f376/1788655658189/New+Braunfels+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539180272",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-20T10:19:12",
     "duration": 795,
     "oembed_player_checked": true
@@ -799,7 +799,7 @@ window.MTF.videoMetadata = {
     "description": "Samantha and Omar’s Kendall Point wedding in Boerne, Texas, filmed by Mark Thomas Films, a San Antonio wedding videographer serving the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c8610884c02093c0e1eaf/1788655678807/San+Antonio+Photographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539815084",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-21T15:27:28",
     "duration": 647,
     "oembed_player_checked": true
@@ -854,7 +854,7 @@ window.MTF.videoMetadata = {
     "description": "Desiree and Marcos’s Park 31 wedding in Spring Branch, Texas, filmed by Mark Thomas Films, a San Antonio wedding videographer serving the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c823cdba5d1597a42eff3/1788655767214/Boerne+Photographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/538925706",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-19T20:11:08",
     "duration": 592,
     "oembed_player_checked": true
@@ -863,9 +863,9 @@ window.MTF.videoMetadata = {
     "url": "https://www.markthomasfilms.com/films/maddison-anthony-devils-river-distillery-wedding-film",
     "title": "Maddison & Anthony | Devils River Distillery Wedding Film",
     "description": "Maddison and Anthony’s Devils River Distillery wedding in San Antonio, Texas, filmed by Mark Thomas Films, a San Antonio wedding videographer serving Central Texas.",
-    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6a9c8131f0c7a604d509b0f3/1796324877936/New+Braunfels+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6a9c8131f0c7a604d509b0f3/1797404798218/New+Braunfels+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/614856830",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-09-25T21:17:12",
     "duration": 368,
     "oembed_player_checked": true
@@ -876,7 +876,7 @@ window.MTF.videoMetadata = {
     "description": "Kirsten and Logan’s private ranch wedding in La Vernia, Texas, filmed by Mark Thomas Films, a San Antonio wedding videographer serving Central Texas.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c82c6884c02093c0e1c67/1788655791798/New+Braunfels+Wedding+Videographer+Mark+Thomas.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/539314614",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2021-04-20T15:19:28",
     "duration": 628,
     "oembed_player_checked": true
@@ -898,7 +898,7 @@ window.MTF.videoMetadata = {
     "description": "Lauren and Robert celebrated their wedding with a Catholic ceremony at St. Peter the Apostle Catholic Church in Boerne, Texas, followed by their reception at Éilan Hotel & Spa in San Antonio.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4383a614c6e7951f43766/1797390410333/thumb.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1225565716",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-10T06:26:04",
     "duration": 881,
     "oembed_player_checked": true
@@ -920,7 +920,7 @@ window.MTF.videoMetadata = {
     "description": "Ashley & Clayton celebrated their wedding in Panna Maria, Texas, with their ceremony at Immaculate Conception Catholic Church followed by a reception at Kosciusko Hall.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6a4b91009c428b3d239a8/1797391320332/thumb-4.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1225390860",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-09T15:46:10",
     "duration": 616,
     "oembed_player_checked": true
@@ -929,9 +929,9 @@ window.MTF.videoMetadata = {
     "url": "https://www.markthomasfilms.com/films/kristin-cole-mcnay-art-museum-wedding-film",
     "title": "Kristin & Cole | McNay Art Museum Wedding Film | San Antonio",
     "description": "Kristin and Cole celebrated their wedding in San Antonio, Texas, beginning with their ceremony at The Chapel of the Incarnate Word and continuing with their reception at the McNay Art Museum.",
-    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa428912aba7a5328ff1392/1790308646731/thumb-9.jpg?format=1500w",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa428912aba7a5328ff1392/1797402095832/thumb-9.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1225552767",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-10T05:29:57",
     "duration": 753,
     "oembed_player_checked": true
@@ -953,7 +953,7 @@ window.MTF.videoMetadata = {
     "description": "Larkin and Garrett celebrated their destination wedding in Playa del Carmen, Mexico, along the Caribbean coast of the Riviera Maya.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa427c21a60a273d546a645/1797373798301/thumb-8.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255637821",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-15",
     "uploadDate": "2026-12-15T17:01:47",
     "duration": 279,
     "oembed_player_checked": true
@@ -975,7 +975,7 @@ window.MTF.videoMetadata = {
     "description": "Niko and Liliana celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the scenery and character of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4390dead4ca2b9847d397/1797391305935/thumb-2.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1225514755",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-10T02:24:04",
     "duration": 793,
     "oembed_player_checked": true
@@ -986,7 +986,7 @@ window.MTF.videoMetadata = {
     "description": "Lauren and Alec celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the scenery and character of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4295aeac28316123d63c6/1797387847768/thumb-10.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1225569133",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-10T06:41:25",
     "duration": 678,
     "oembed_player_checked": true
@@ -997,7 +997,7 @@ window.MTF.videoMetadata = {
     "description": "Kersten and Jordan celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the scenery and character of the Texas Hill Country.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6aa423a0124c2243374b19dc/1789141920182/thumb-4.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1225505036",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-10T01:25:13",
     "duration": 655,
     "oembed_player_checked": true
@@ -1041,7 +1041,7 @@ window.MTF.videoMetadata = {
     "description": "Brooke & Matt were married at St. Peter the Apostle Catholic Church in Boerne, followed by a reception at The Milestone Boerne.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6dcc1e48a2b43daa8d374/1797381635308/thumb-15.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255665598",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-12-15T19:27:36",
     "duration": 394,
     "oembed_player_checked": true
@@ -1074,7 +1074,7 @@ window.MTF.videoMetadata = {
     "description": "Hannah & Clay were married at Alamo Heights United Methodist Church in San Antonio, followed by a reception at The St. Anthony Hotel.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa70f5f7049c12144733b91/1797392191947/thumb-44.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1226076756",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-11T17:40:48",
     "duration": 416,
     "oembed_player_checked": true
@@ -1085,7 +1085,7 @@ window.MTF.videoMetadata = {
     "description": "Justin & Stephanie celebrated their wedding at Le San Michele in Buda, Texas, with both their ceremony and reception taking place at the estate.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa7fc94b3a804063967b7c1/1797387882825/thumb-8.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1226277434",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-12T21:05:42",
     "duration": 593,
     "oembed_player_checked": true
@@ -1096,7 +1096,7 @@ window.MTF.videoMetadata = {
     "description": "Eva & Joshua were married at Bethany Lutheran Church in Austin, followed by a reception at Hyatt Regency Austin.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa7073ca43ba72fc63fe987/1797392212318/thumb-37.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1226071891",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-11T17:13:08",
     "duration": 688,
     "oembed_player_checked": true
@@ -1107,7 +1107,7 @@ window.MTF.videoMetadata = {
     "description": "CJ & Keith were married at Blessed Sacrament Catholic Church in Poth, followed by a reception at Kosciusko Hall near Stockdale.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6f3f129359634200cf85e/1797378438840/thumb-25.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1255656037",
-    "lastmod": "2026-09-25",
+    "lastmod": "2026-12-15",
     "uploadDate": "2026-12-15T18:33:45",
     "duration": 382,
     "oembed_player_checked": true
@@ -1118,7 +1118,7 @@ window.MTF.videoMetadata = {
     "description": "Kailey & Mike celebrated their wedding at Kendall Point in Boerne, Texas, with both their ceremony and reception taking place at the venue.",
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa807bc41eb5800037bd6e1/1797387905431/thumb-11.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1226285072",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-16",
     "uploadDate": "2026-09-12T22:23:38",
     "duration": 662,
     "oembed_player_checked": true

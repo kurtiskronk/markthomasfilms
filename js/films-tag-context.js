@@ -219,7 +219,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'LOCATION',
 		title: 'Boerne Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in Boerne, Texas',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256901153',
 		paragraph: 'Mark Thomas Films has filmed weddings in Boerne, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in Boerne'
 	},
@@ -311,7 +311,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'LOCATION',
 		title: 'Canyon Lake Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in Canyon Lake, Texas',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256901152',
 		paragraph: 'Mark Thomas Films has filmed weddings in Canyon Lake, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in Canyon Lake'
 	},
@@ -546,7 +546,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'Dos Palomas Ranch Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Dos Palomas Ranch',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256901151',
 		paragraph: 'Mark Thomas Films has filmed weddings at Dos Palomas Ranch, using the ranch setting and surrounding landscape naturally while planning for ceremony audio, changing light, portraits, and the flow into the reception. Our approach keeps the people, relationships, vows, and spontaneous moments at the center of the story.',
 		galleryTitle: 'Wedding Films at Dos Palomas Ranch'
 	}
@@ -563,7 +563,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'Eagle Dancer Ranch Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Eagle Dancer Ranch',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256902392',
 		paragraph: 'Mark Thomas Films has filmed weddings at Eagle Dancer Ranch, using the ranch setting and surrounding landscape naturally while planning for ceremony audio, changing light, portraits, and the flow into the reception. Our approach keeps the people, relationships, vows, and spontaneous moments at the center of the story.',
 		galleryTitle: 'Wedding Films at Eagle Dancer Ranch'
 	}
@@ -580,7 +580,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'Éilan Hotel & Spa Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Éilan Hotel & Spa',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256903050',
 		paragraph: 'Mark Thomas Films has filmed weddings and wedding events at Éilan Hotel & Spa, documenting preparations, portraits, ceremonies, receptions, speeches, and the candid interactions that connect the day. We plan coverage around the property and timeline so the setting supports the story while the people and relationships remain the focus.',
 		galleryTitle: 'Wedding Films at Éilan Hotel & Spa'
 	}
@@ -1338,7 +1338,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'CHURCH',
 		title: 'New Braunfels Bible Church Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at New Braunfels Bible Church',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256903297',
 		paragraph: 'Mark Thomas Films has filmed wedding ceremonies at New Braunfels Bible Church, with careful attention to professional audio, respectful camera placement, processional and recessional coverage, vows, music, and family reactions. Our goal is to preserve both the significance of the ceremony and the personal moments surrounding it without disrupting the experience.',
 		galleryTitle: 'Wedding Films at New Braunfels Bible Church'
 	}
@@ -1355,7 +1355,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'New Braunfels Civic & Convention Center Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at New Braunfels Civic & Convention Center',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256903336',
 		paragraph: 'Mark Thomas Films has documented wedding receptions and celebrations at New Braunfels Civic & Convention Center, preserving entrances, speeches, family traditions, first dances, reception energy, and the spontaneous interactions that happen once everyone is together. Our approach combines professional audio with unobtrusive coverage so the personality of the celebration comes through naturally.',
 		galleryTitle: 'Wedding Films at New Braunfels Civic & Convention Center'
 	}
@@ -1808,7 +1808,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'CHURCH',
 		title: 'St. John Lutheran Church Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at St. John Lutheran Church',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256903789',
 		paragraph: 'Mark Thomas Films has filmed wedding ceremonies at St. John Lutheran Church, with careful attention to professional audio, respectful camera placement, processional and recessional coverage, vows, music, and family reactions. Our goal is to preserve both the significance of the ceremony and the personal moments surrounding it without disrupting the experience.',
 		galleryTitle: 'Wedding Films at St. John Lutheran Church'
 	}
@@ -2036,7 +2036,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'The Allen Farmhaus Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Allen Farmhaus',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256904232',
 		paragraph: 'Mark Thomas Films has filmed weddings at The Allen Farmhaus, planning carefully for outdoor light, ceremony audio, portraits, reception coverage, and the transitions between different parts of the property. We use the setting naturally while keeping the vows, relationships, reactions, and unscripted moments at the center of the film.',
 		galleryTitle: 'Wedding Films at The Allen Farmhaus'
 	}
@@ -2087,7 +2087,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'The Kendall Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Kendall',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256904317',
 		paragraph: 'Mark Thomas Films has filmed weddings at The Kendall, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at The Kendall'
 	}
@@ -2172,7 +2172,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'The Milestone New Braunfels Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Milestone New Braunfels',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256904817',
 		paragraph: 'Mark Thomas Films has filmed weddings at The Milestone New Braunfels, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at The Milestone New Braunfels'
 	}
@@ -2189,7 +2189,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'The Oaks at Boerne Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Oaks at Boerne',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256905047',
 		paragraph: 'Mark Thomas Films has filmed weddings at The Oaks at Boerne, planning carefully for outdoor light, ceremony audio, portraits, reception coverage, and the transitions between different parts of the property. We use the setting naturally while keeping the vows, relationships, reactions, and unscripted moments at the center of the film.',
 		galleryTitle: 'Wedding Films at The Oaks at Boerne'
 	}
@@ -2206,7 +2206,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'The Preserve at Canyon Lake Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Preserve at Canyon Lake',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256905095',
 		paragraph: 'Mark Thomas Films has filmed weddings at The Preserve at Canyon Lake, planning carefully for outdoor light, ceremony audio, portraits, reception coverage, and the transitions between different parts of the property. We use the setting naturally while keeping the vows, relationships, reactions, and unscripted moments at the center of the film.',
 		galleryTitle: 'Wedding Films at The Preserve at Canyon Lake'
 	},
@@ -2373,7 +2373,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'Willow Ridge Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Willow Ridge',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256905753',
 		paragraph: 'Mark Thomas Films has filmed weddings at Willow Ridge, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at Willow Ridge'
 	}

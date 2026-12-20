@@ -420,7 +420,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'Chandelier of Gruene Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Chandelier of Gruene',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256777908',
 		paragraph: 'Mark Thomas Films has filmed weddings at Chandelier of Gruene, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at The Chandelier of Gruene'
 	},
@@ -1010,7 +1010,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'Kendall Point Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Kendall Point in Boerne, Texas',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256704456',
 		paragraph: 'Mark Thomas Films has filmed more than 40 weddings at Kendall Point, giving us firsthand experience with the venue, its outdoor ceremony spaces, covered porches, ballroom, and the flow of a full wedding day. Our approach focuses on real moments, natural emotion, and the people and voices that make each celebration unique.',
 		galleryTitle: 'Wedding Films at Kendall Point'
 	},

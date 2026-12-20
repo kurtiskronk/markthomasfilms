@@ -189,6 +189,14 @@
       inner.appendChild(countSlot);
       renderBrowser();
     } else {
+      if (!compact && archive.type === 'tag' && !context &&
+          text(archive.name).toLowerCase() === 'cana ballroom') {
+        const venueHero = createHeroVideo(
+          { heroVideoUrl: 'https://vimeo.com/1256901150' },
+          { name: 'Cana Ballroom' }
+        );
+        if (venueHero) inner.appendChild(venueHero);
+      }
       inner.appendChild(countSlot);
       renderBrowser();
       renderIntro();

@@ -54,8 +54,8 @@
     iframe.className = 'mtf-films-header__hero-frame';
     iframe.src = 'https://player.vimeo.com/video/' + id +
       (reduceMotion
-        ? '?autoplay=0&muted=1&loop=0&controls=1&title=0&byline=0&portrait=0&dnt=1'
-        : '?autoplay=1&muted=1&loop=1&background=1&autopause=0&playsinline=1&dnt=1');
+        ? '?autoplay=0&muted=1&loop=0&controls=1&unmute_button=1&volume=1&title=0&byline=0&portrait=0&dnt=1'
+        : '?autoplay=1&muted=1&loop=1&controls=1&unmute_button=1&volume=1&title=0&byline=0&portrait=0&autopause=0&playsinline=1&dnt=1');
     iframe.title = text(context && context.name)
       ? context.name.trim() + ' wedding film hero'
       : 'Mark Thomas Films wedding film hero';
@@ -64,9 +64,6 @@
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
 
-    if (!reduceMotion) {
-      iframe.setAttribute('tabindex', '-1');
-    }
 
     hero.appendChild(iframe);
     return hero;

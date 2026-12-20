@@ -1297,7 +1297,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'LOCATION',
 		title: 'New Braunfels Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in New Braunfels, Texas',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256903462',
 		paragraph: 'Mark Thomas Films has filmed weddings in New Braunfels, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in New Braunfels'
 	},
@@ -1910,7 +1910,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'CHURCH',
 		title: 'St. Peter the Apostle Catholic Church Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at St. Peter the Apostle Catholic Church',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1256904103',
 		paragraph: 'Mark Thomas Films has filmed wedding ceremonies at St. Peter the Apostle Catholic Church, with careful attention to professional audio, respectful camera placement, processional and recessional coverage, vows, music, and family reactions. Our goal is to preserve both the significance of the ceremony and the personal moments surrounding it without disrupting the experience.',
 		galleryTitle: 'Wedding Films at St. Peter the Apostle Catholic Church'
 	}

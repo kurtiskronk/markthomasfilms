@@ -1142,5 +1142,16 @@
     "uploadDate": "2026-12-14T18:40:05",
     "duration": 102,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/lauren-chris-chandelier-of-gruene-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/lauren-chris-chandelier-of-gruene-wedding-film",
+    "title": "Lauren & Chris | The Chandelier of Gruene Wedding Film",
+    "description": "Watch Lauren and Chris’s wedding short at The Chandelier of Gruene in New Braunfels, Texas, with their vows, personal letters and dance-floor moments.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6b286689f43cfa006fb6d273/1797810339231/lauren-chris-cover.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1256832101",
+    "lastmod": "2026-12-20",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-20T07:36:24",
+    "duration": 1643
   }
 }

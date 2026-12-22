@@ -392,6 +392,74 @@
 	}
 
 
+
+	// Only restore verified cover frames for the listed film cards.
+	// A native Squarespace cover always takes precedence.
+	const archiveCoverFallbacks = Object.freeze({
+		'/films/michaela-kyle-st-hedwig-wedding-film':
+			'https://i.vimeocdn.com/video/2200767705-26837b98c7a241e5d1185575956f804857c520dbe8b6c12f26459e9b7ede0a00-d_1280?region=us',
+		'/films/mark-irma-westin-riverwalk-wedding-film':
+			'https://i.vimeocdn.com/video/2200762457-2d6a5fe0408758cfeadb05382421c07611c6cc03cd34fefe720151b58f92be24-d_1280?region=us',
+		'/films/mary-anne-stephen-bridal-veil-falls-wedding-film':
+			'https://i.vimeocdn.com/video/2200765588-67d57d0a1c9cda0f0928e3518ec1a9110c7c6fc5952a37870d421a5a82d7f1f0-d_1280?region=us',
+		'/films/wycoda-vince-panna-maria-yorktown-wedding-film':
+			'https://i.vimeocdn.com/video/2209068221-a0844309cd6e3e35f402a204278e7f59c9448204dc9c8bdff22c8b49c8768358-d_1280?region=us',
+		'/films/marianne-arturo-stonehaven-new-braunfels-wedding-film':
+			'https://i.vimeocdn.com/video/2200761935-41493128a80539dc07c3a49fd89c53a7d3e8e64b1644d91c23d8dc6198c49127-d_1280?region=us',
+		'/films/niki-ken-parker-chapel-weston-centre-wedding-film':
+			'https://i.vimeocdn.com/video/2200769905-ac2e19984265e857a5148bd33cb2b5d94361fced49e6b45858b359804baba529-d_1280?region=us',
+		'/films/megan-paulo-sacred-heart-chapel-alzafar-wedding-film':
+			'https://i.vimeocdn.com/video/2200764614-ea23de10e87138f254cd5dd2d3fe715f4235732d24425d237f3883d30dc647b4-d_1280?region=us',
+		'/films/michelle-calvin-chateau-cocomar-wedding-film':
+			'https://i.vimeocdn.com/video/2200768037-fec67fc8faf80f5a19d57a401b08ffe1b135429f108d5457369a5ff3fd716995-d_1280?region=us',
+		'/films/michael-jamie-japanese-tea-garden-wedding-film':
+			'https://i.vimeocdn.com/video/2200766977-a9ef693d2199dcba0524d925973889e74490529f26d6d7f2132b0d0eb59f5c75-d_1280?region=us',
+	});
+
+	function buildArchiveCoverFallback(post, titleLink, postURL) {
+		if (!/^\/films(?:\/(?:tag|category)\/[^/]+)?\/?$/i.test(window.location.pathname) ||
+			!post.matches('article.blog-basic-grid--container') ||
+			!post.closest('.blog-basic-grid.collection-content-wrapper') ||
+			post.querySelector('a.image-wrapper, img, picture')) {
+			return null;
+		}
+
+		const url = new URL(postURL, window.location.origin);
+		if (url.origin !== window.location.origin ||
+			!Object.prototype.hasOwnProperty.call(archiveCoverFallbacks, url.pathname)) {
+			return null;
+		}
+		const cardText = titleLink.closest('.blog-basic-grid--text');
+		if (!cardText || cardText.parentElement !== post || post.firstElementChild !== cardText) {
+			return null;
+		}
+
+		const wrapper = document.createElement('a');
+		wrapper.className = 'image-wrapper';
+		wrapper.href = url.pathname;
+		wrapper.setAttribute('aria-label', 'Watch ' + titleLink.textContent.trim());
+		wrapper.setAttribute('data-animation-role', 'image');
+		wrapper.setAttribute('data-mtf-cover-fallback', 'true');
+
+		const image = document.createElement('img');
+		image.className = 'image';
+		image.alt = '';
+		image.width = 1280;
+		image.height = 720;
+		image.loading = 'lazy';
+		image.decoding = 'async';
+		wrapper.appendChild(image);
+		const mediaSlot = document.createElement('div');
+		mediaSlot.appendChild(wrapper);
+		const spacer = document.createElement('div');
+		spacer.className = 'blog-article-spacer';
+		image.addEventListener('error', function () { mediaSlot.remove(); spacer.remove(); }, { once: true });
+		post.insertBefore(mediaSlot, cardText);
+		post.insertBefore(spacer, cardText);
+		image.src = archiveCoverFallbacks[url.pathname];
+		return wrapper;
+	}
+
 	function process(post) {
 
 		const titleLink =
@@ -407,11 +475,6 @@
 		const readMore =
 			post.querySelector(
 				'.blog-more-link'
-			);
-
-		const imageWrapper =
-			post.querySelector(
-				'a.image-wrapper'
 			);
 
 		const excerpt =
@@ -430,6 +493,9 @@
 
 		const postURL =
 			titleLink.href;
+
+		const imageWrapper = post.querySelector('a.image-wrapper') ||
+			buildArchiveCoverFallback(post, titleLink, postURL);
 
 		post.classList.add(
 			'mtf-film-card',

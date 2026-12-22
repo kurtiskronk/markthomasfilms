@@ -1,0 +1,7595 @@
+/* ==================================================
+   SOURCE: css/components.css
+   ================================================== */
+
+
+/* MARK THOMAS FILMS — REUSABLE COMPONENTS */
+
+.mtf-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 13px 25px;
+  border: 1px solid currentColor;
+  border-radius: var(--mtf-radius);
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  transition: opacity 180ms ease;
+}
+
+.mtf-button--primary {
+  border-color: var(--mtf-color-dark);
+  background: var(--mtf-color-dark);
+  color: #fff;
+}
+
+.mtf-section--dark .mtf-button--primary {
+  border-color: #fff;
+  background: #fff;
+  color: var(--mtf-color-dark);
+}
+
+@media (hover: hover) {
+  .mtf-button:hover {
+    opacity: 0.8;
+  }
+}
+
+.mtf-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.mtf-cta {
+  max-width: 860px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.mtf-cta__actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mtf-button {
+    transition: none;
+  }
+}
+
+
+/* ==========================================================
+   LINKS — SHARED ARROW LINK
+
+   Global text CTA used by Related Films and shared footers.
+   Underline animates on the label only; the arrow slides right.
+   Section-specific styles control placement, not appearance.
+   ========================================================== */
+
+a.mtf-arrow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  font-size: 0.81rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.025em;
+  text-decoration: none;
+}
+
+a.mtf-arrow-link:hover,
+a.mtf-arrow-link:focus-visible {
+  text-decoration: none;
+}
+
+/* Animate the text underline independently of the arrow. */
+
+.mtf-arrow-link__label {
+  position: relative;
+  display: inline-block;
+}
+
+.mtf-arrow-link__label::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 250ms ease-in-out;
+}
+
+.mtf-arrow-link:hover .mtf-arrow-link__label::after,
+.mtf-arrow-link:focus-visible .mtf-arrow-link__label::after {
+  transform: scaleX(1);
+}
+
+/* Give the arrow its own animation, with no underline. */
+
+.mtf-arrow-link__arrow {
+  display: inline-block;
+  flex: none;
+  transition: transform 250ms ease;
+}
+
+.mtf-arrow-link:hover .mtf-arrow-link__arrow,
+.mtf-arrow-link:focus-visible .mtf-arrow-link__arrow {
+  transform: translateX(5px);
+}
+
+/* Keyboard accessibility */
+
+a.mtf-arrow-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .mtf-arrow-link__label::after,
+  .mtf-arrow-link__arrow {
+    transition: none;
+  }
+}
+
+
+/* !START MARK CODE */
+/* THIS IS MARK's CSS FROM HIS CODE BLOCK ORIGINALLY */
+
+/* ==========================================================
+   MARK THOMAS FILMS
+   CONTACT PAGE + NATIVE SQUARESPACE SPLIT QUOTE HANDOFF
+   ========================================================== */
+
+.mtf-contact-intro,
+.mtf-native-contact-wrapper,
+.mtf-quote-linked-panel {
+  --mtf-paper: #f5f5f5;
+  --mtf-panel: #e8e8e8;
+  --mtf-white: #ffffff;
+  --mtf-ink: #2d2d2d;
+  --mtf-muted: #797979;
+  --mtf-line: #c8c8c8;
+}
+
+/* Make First Name and Last Name bold like other labels */
+
+.caption-text {
+  font-weight: 600;
+}
+
+/* INTRO — presentation only; quote/VSCO bridge logic below is unchanged */
+
+.mtf-contact-intro {
+  width: 100%;
+  margin: 12px 0 12px;
+  padding: 28px;
+  box-sizing: border-box;
+  background: var(--mtf-paper);
+  border: none;
+  border-radius: 10px;
+  color: var(--mtf-ink);
+  font-family: inherit;
+  text-align: center;
+}
+
+.mtf-contact-eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--mtf-muted);
+}
+
+.mtf-contact-intro h2 {
+  margin: 0 0 10px;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.1;
+  font-weight: 500;
+  color: var(--mtf-ink);
+}
+
+.mtf-contact-intro p {
+  max-width: 760px;
+  margin: 0 auto 20px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--mtf-muted);
+}
+
+.mtf-contact-inline-link {
+  color: var(--mtf-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.mtf-contact-inline-link:hover {
+  opacity: .72;
+}
+
+.mtf-contact-quote-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  background: var(--mtf-ink);
+  color: #fff;
+  border: 1px solid var(--mtf-ink);
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+.mtf-contact-quote-button:hover {
+  opacity: .88;
+}
+
+.mtf-contact-quote-button:active {
+  transform: translateY(1px);
+}
+
+/* FORM OUTER CARD */
+
+.mtf-native-contact-wrapper {
+  width: 100%;
+  margin: 0;
+  padding: 28px;
+  box-sizing: border-box;
+  background: var(--mtf-paper);
+  border: 1px solid var(--mtf-line);
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.mtf-native-contact-wrapper form {
+  margin: 0;
+}
+
+.mtf-native-contact-wrapper .field-list,
+.mtf-native-contact-wrapper .fields {
+  margin: 0;
+}
+
+/* LABELS */
+
+.mtf-native-contact-wrapper label,
+.mtf-native-contact-wrapper .title,
+.mtf-native-contact-wrapper legend {
+  color: var(--mtf-ink);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.mtf-native-contact-wrapper .required,
+.mtf-native-contact-wrapper .description {
+  color: var(--mtf-muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* INPUTS */
+
+.mtf-native-contact-wrapper input[type="text"],
+.mtf-native-contact-wrapper input[type="email"],
+.mtf-native-contact-wrapper input[type="tel"],
+.mtf-native-contact-wrapper input[type="date"],
+.mtf-native-contact-wrapper input[type="number"],
+.mtf-native-contact-wrapper input[type="url"],
+.mtf-native-contact-wrapper select,
+.mtf-native-contact-wrapper textarea {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 7px;
+  padding: 11px 13px;
+  box-sizing: border-box;
+  background: var(--mtf-white);
+  color: var(--mtf-ink);
+  border: 1px solid var(--mtf-line);
+  border-radius: 6px;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.35;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.mtf-native-contact-wrapper input {
+  accent-color: var(--mtf-ink);
+}
+
+.mtf-native-contact-wrapper textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.mtf-native-contact-wrapper input:focus,
+.mtf-native-contact-wrapper select:focus,
+.mtf-native-contact-wrapper textarea:focus {
+  outline: none;
+  border-color: var(--mtf-ink);
+  box-shadow: 0 0 0 2px rgba(45,45,45,.08);
+}
+
+.mtf-native-contact-wrapper select {
+  cursor: pointer;
+}
+
+/* WEDDING DATE */
+
+.mtf-wedding-date-field {
+  margin: -4px -8px 24px;
+  padding: 16px 8px 18px;
+  background: var(--mtf-panel);
+  border-radius: 7px;
+}
+
+/* QUOTE LINKED CONFIRMATION */
+
+.mtf-quote-linked-panel {
+  margin: 0 0 22px;
+  padding: 16px 18px;
+  box-sizing: border-box;
+  background: var(--mtf-white);
+  border: 1px solid var(--mtf-line);
+  border-radius: 7px;
+  color: var(--mtf-ink);
+}
+
+.mtf-quote-linked-panel strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.mtf-quote-linked-panel span {
+  display: block;
+  color: var(--mtf-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* If the old Squarespace upload field still exists while you are changing the form, hide it on /contact. */
+
+.mtf-old-quote-upload-field {
+  display: none;
+}
+
+/* SUBMIT */
+
+.mtf-native-contact-wrapper input[type="submit"],
+.mtf-native-contact-wrapper button[type="submit"] {
+  min-height: 48px;
+  padding: 13px 24px;
+  background: var(--mtf-ink);
+  color: #fff;
+  border: 1px solid var(--mtf-ink);
+  border-radius: 6px;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  cursor: pointer;
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+.mtf-native-contact-wrapper input[type="submit"]:hover,
+.mtf-native-contact-wrapper button[type="submit"]:hover {
+  opacity: .88;
+}
+
+.mtf-native-contact-wrapper input[type="submit"]:active,
+.mtf-native-contact-wrapper button[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+.mtf-quote-linked-panel {
+  scroll-margin-top: 42px;
+}
+
+/* ==========================================================
+   LIVE CONTACT GAP FIX — FOOTER SAFE
+
+   Pulls the native Squarespace form upward only when the live
+   page leaves extra Fluid Engine space below the intro block.
+   Does not change form fields, submission, quote data, or bridge logic.
+   ========================================================== */
+
+.mtf-contact-form-grid-fix {
+  position: relative;
+}
+
+@media (max-width: 700px) {
+  .mtf-contact-intro,
+  .mtf-native-contact-wrapper {
+    padding: 20px;
+  }
+
+  .mtf-contact-intro {
+    margin: 10px 0 10px;
+  }
+
+  .mtf-contact-quote-button {
+    width: 100%;
+  }
+
+  .mtf-native-contact-wrapper input[type="submit"],
+  .mtf-native-contact-wrapper button[type="submit"] {
+    width: 100%;
+  }
+}
+
+.sqs-edit-mode .mtf-native-contact-wrapper {
+  min-height: 100px;
+}
+
+/* END OF MARK'S CSS FROM CODE BLOCK - MY REPLACEMENT CODE AFTER */
+/* !END MARK CODE */
+
+
+.mtf-contact-intro {
+  width: 100%;
+  margin: 60px 0;
+  padding: 66px;
+  box-sizing: border-box;
+  background: var(--mtf-paper);
+  border: none;
+  border-radius: 50px 10px;
+  color: var(--mtf-ink);
+  font-family: inherit;
+  text-align: center;
+  filter: drop-shadow(3px 3px 0px #bbb);
+}
+
+form.react-form-contents {
+  padding-bottom: 60px;
+}
+
+/* ==========================================================
+   BREADCRUMBS — SHARED SITE COMPONENT
+
+   Visual source of truth: the compact Journal breadcrumb bar.
+   Films and Journal supply their own hierarchy; this file owns
+   the shared presentation only.
+   ========================================================== */
+
+.mtf-breadcrumbs {
+  position: relative;
+  left: 50%;
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  width: 100vw;
+  min-height: 36px;
+  margin: 0;
+  padding: 7px 20px;
+
+  background: #373737;
+  color: #f4f4f4;
+  transform: translateX(-50%);
+
+  font-family: inherit;
+  font-size: .60rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: .10em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.mtf-breadcrumbs__list {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mtf-breadcrumbs__item {
+  display: inline-flex;
+  align-items: baseline;
+  margin: 0;
+  padding: 0;
+}
+
+.mtf-breadcrumbs__separator {
+  margin: 0 14px;
+  color: #c8c8c8;
+  font-size: 1.2em;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.mtf-breadcrumbs__link {
+  color: #ededed;
+  opacity: .85;
+  text-decoration: none;
+  border: 0;
+  transition: opacity 180ms ease;
+}
+
+.mtf-breadcrumbs__link:hover,
+.mtf-breadcrumbs__link:focus-visible {
+  color: #fff;
+  opacity: 1;
+  text-decoration: none;
+}
+
+.mtf-breadcrumbs__link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+.mtf-breadcrumbs__current {
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .mtf-breadcrumbs {
+    min-height: 36px;
+    padding: 8px 12px;
+    font-size: .58rem;
+    letter-spacing: .08em;
+  }
+
+  .mtf-breadcrumbs__separator {
+    margin: 0 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mtf-breadcrumbs__link {
+    transition: none;
+  }
+}
+
+
+
+/* ==================================================
+   SOURCE: css/films-detail-header.css
+   ================================================== */
+
+
+/* =========================================================
+   MARK THOMAS FILMS — INDIVIDUAL FILM HEADER
+
+   Early title styling, reserved breadcrumb space
+   and native tag-cloud concealment.
+   ========================================================= */
+
+
+/* =========================================================
+   ARTICLE SPACING
+   ========================================================= */
+
+html.mtf-film-detail-page
+   .cdk-section[data-definition-name="website.components.blogItem"]
+   article.h-entry {
+     padding-top: 0;
+   }
+
+
+/* =========================================================
+   HEADER CONTAINER
+
+   Apply final positioning to the native Squarespace
+   header, before JavaScript adds its custom class.
+   ========================================================= */
+
+html.mtf-film-detail-page .blog-item-top-wrapper {
+  box-sizing: border-box;
+  width: calc(100% - 44px);
+  max-width: var(--mtf-content-width, 1180px);
+  margin: 0 auto 20px;
+  padding: 0;
+  text-align: center;
+}
+
+
+/* Hide Squarespace's original header metadata early. */
+
+html.mtf-film-detail-page
+.blog-item-top-wrapper
+.blog-item-meta-wrapper,
+
+html.mtf-film-detail-page
+.blog-item-top-wrapper
+.blog-meta-item--categories {
+  display: none;
+}
+
+
+/* =========================================================
+   BREADCRUMB SPACE + FILM HEADER GAP
+
+   Shared breadcrumb presentation lives in components.css.
+   Keep the same 32px handoff used by Journal articles.
+   ========================================================= */
+
+html.mtf-film-detail-page
+.blog-item-top-wrapper:not(
+  :has(> .mtf-breadcrumbs)
+)::before {
+  content: "";
+  position: relative;
+  left: 50%;
+  display: block;
+  box-sizing: border-box;
+  width: 100vw;
+  min-height: 36px;
+  margin: 0 0 32px;
+  background: #373737;
+  transform: translateX(-50%);
+}
+
+html.mtf-film-detail-page
+.blog-item-top-wrapper
+> .mtf-breadcrumbs {
+  margin-bottom: 32px;
+}
+
+
+/* =========================================================
+   COUPLE'S TITLE
+
+   Important: this targets the ORIGINAL Squarespace H1,
+   so the title does not have to wait for JavaScript.
+   ========================================================= */
+
+html.mtf-film-detail-page
+.blog-item-title >
+h1.entry-title.entry-title--large {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+
+  color: var(--mtf-section-text, #1b1b1b);
+  font-family: inherit;
+  font-weight: 400;
+  line-height: 1.09;
+  letter-spacing: -.025em;
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+
+
+/* =========================================================
+   LOCATION SUBTITLE
+
+   Reserve its space until JavaScript inserts the
+   venue and location beneath the couple's name.
+   ========================================================= */
+
+html.mtf-film-detail-page
+.blog-item-title:not(
+  :has(.mtf-film-detail__subtitle)
+) {
+  padding-bottom: calc(4px + 1.5 * .72rem);
+}
+
+html.mtf-film-detail-page
+.blog-item-top-wrapper
+.mtf-film-detail__subtitle {
+  max-width: 100%;
+  margin: 4px auto 0;
+  padding: 0;
+
+  color: inherit;
+  font-family: inherit;
+  font-size: .72rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  opacity: .7;
+}
+
+
+html.mtf-film-detail-page
+.blog-item-top-wrapper
+.mtf-film-detail__subtitle-link {
+  color: inherit;
+  text-decoration: none;
+  border: 0;
+}
+
+html.mtf-film-detail-page
+.blog-item-top-wrapper
+.mtf-film-detail__subtitle-link:hover,
+html.mtf-film-detail-page
+.blog-item-top-wrapper
+.mtf-film-detail__subtitle-link:focus-visible {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html.mtf-film-detail-page
+.blog-item-top-wrapper
+.mtf-film-detail__subtitle-link:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+}
+
+.mtf-film-detail__subtitle-separator {
+  white-space: pre;
+}
+
+
+/* Hide original Squarespace tags on film detail pages. */
+
+html.mtf-film-detail-page
+.blog-meta-item--tags {
+  display: none;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  html.mtf-film-detail-page
+  .blog-item-top-wrapper {
+    width: calc(100% - 36px);
+  }
+
+  html.mtf-film-detail-page
+  .blog-item-top-wrapper:not(
+    :has(> .mtf-breadcrumbs)
+  )::before,
+  html.mtf-film-detail-page
+  .blog-item-top-wrapper
+  > .mtf-breadcrumbs {
+    margin-bottom: 28px;
+  }
+
+  html.mtf-film-detail-page
+  .blog-item-top-wrapper
+  .mtf-film-detail__subtitle {
+    font-size: .7rem;
+    line-height: 1.55;
+  }
+
+}
+
+
+
+/* =========================================================
+   FILM ARCHIVES — HIDE THE ORIGINAL TAG CLOUD
+
+   The existing films-browser.js can still read the
+   hidden links and construct our custom dropdowns.
+   ========================================================= */
+
+html.mtf-film-archive-page
+section:has(
+  .sqs-block-tagcloud a[href*="/films/tag/"]
+):not(
+  :has(.blog-basic-grid.collection-content-wrapper)
+) {
+  display: none;
+}
+
+html.mtf-film-archive-page
+.sqs-block-tagcloud:has(
+  a[href*="/films/tag/"]
+) {
+  display: none;
+}
+
+
+/* ==================================================
+   SOURCE: css/films-related.css
+   ================================================== */
+
+
+/* =========================================================
+	 MARK THOMAS FILMS — CONTINUOUS RELATED FILMS CAROUSEL
+
+	 Center cards and faded previews share the same track.
+	 ========================================================= */
+
+.mtf-related-films {
+	--mtf-related-gap: clamp(24px, 3.5vw, 56px);
+	--mtf-related-transition:
+		520ms cubic-bezier(.22, .61, .36, 1);
+
+	overflow-x: clip;
+}
+
+.mtf-related-films .mtf-related-films__container {
+	width: 100%;
+	max-width: 1600px;
+	margin-inline: auto;
+}
+
+/* HEADING */
+
+.mtf-related-films .mtf-related-films__heading {
+	max-width: 860px;
+	margin: 0 auto clamp(20px, 2.6vw, 34px);
+	text-align: center;
+}
+
+.mtf-related-films
+.mtf-related-films__heading
+.mtf-section__eyebrow {
+	margin: 0 0 4px;
+	line-height: 1.3;
+}
+
+.mtf-related-films
+.mtf-related-films__heading
+.mtf-section__title {
+	margin: 0;
+	line-height: 1.17;
+}
+
+.mtf-related-films__venue-count {
+	margin: 9px 0 0;
+	color: var(--mtf-section-muted, #777);
+	font-size: .84rem;
+	line-height: 1.5;
+	letter-spacing: .025em;
+}
+
+/* STAGE AND MOVING TRACK */
+
+.mtf-related-films__stage {
+	position: relative;
+	width: min(100%, 1360px, calc(100vw - 288px));
+	margin-inline: auto;
+
+	--mtf-related-side-space: 140px;
+	--mtf-related-card-image-height: 340px;
+}
+
+.mtf-related-films__carousel {
+	position: relative;
+}
+
+.mtf-related-films__viewport {
+	position: relative;
+	left: 50%;
+	width: 100vw;
+	transform: translateX(-50%);
+	overflow: hidden;
+	cursor: grab;
+	touch-action: pan-y;
+	transition: height var(--mtf-related-transition);
+}
+
+.mtf-related-films__viewport.is-dragging {
+	cursor: grabbing;
+}
+
+.mtf-related-films__track {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--mtf-related-gap);
+	width: max-content;
+	padding: 8px 0 16px;
+	will-change: transform;
+	transition: transform var(--mtf-related-transition);
+	user-select: none;
+	-webkit-user-select: none;
+}
+
+/* CARD STATES */
+
+.mtf-related-film {
+	flex: 0 0 var(--mtf-related-card-width, 500px);
+	box-sizing: border-box;
+	min-width: 0;
+	opacity: 0;
+	transform: translateY(0);
+
+	transition:
+		opacity var(--mtf-related-transition),
+		transform .35s ease;
+}
+
+.mtf-related-film.is-active {
+	opacity: 1;
+}
+
+.mtf-related-film.is-preview {
+	opacity: .36;
+	pointer-events: none;
+}
+
+.mtf-related-film.is-offstage {
+	opacity: 0;
+	pointer-events: none;
+}
+
+.mtf-related-film.is-preview .mtf-related-film__body {
+	opacity: 0;
+}
+
+/* CARD IMAGE */
+
+.mtf-related-film__media {
+	display: block;
+	width: 100%;
+	border-radius: var(--mtf-radius, 5px);
+	color: inherit;
+	text-decoration: none;
+	-webkit-user-drag: none;
+}
+
+.mtf-related-film__image-frame {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+	border-radius: var(--mtf-radius, 5px);
+	background: var(--mtf-color-faint, #dedede);
+	box-shadow: 0 4px 18px rgba(0, 0, 0, .08);
+	transition: box-shadow .35s ease;
+}
+
+/* Match the main Films-page hover lift and shadow. */
+
+@media (hover: hover) {
+
+	.mtf-related-film.is-active:hover {
+		transform: translateY(-4px);
+	}
+
+	.mtf-related-film.is-active:hover
+	.mtf-related-film__image-frame {
+		box-shadow: 0 10px 28px rgba(0, 0, 0, .13);
+	}
+}
+
+.mtf-related-film.is-active:focus-within {
+	transform: translateY(-4px);
+}
+
+.mtf-related-film.is-active:focus-within
+.mtf-related-film__image-frame {
+	box-shadow: 0 10px 28px rgba(0, 0, 0, .13);
+}
+
+.mtf-related-film__image {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+	border-radius: inherit;
+	pointer-events: none;
+	-webkit-user-drag: none;
+}
+
+.mtf-related-film__image-placeholder {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(135deg, #e9e9e9, #dedede);
+}
+
+.mtf-related-film__image[hidden],
+.mtf-related-film__image-placeholder[hidden] {
+	display: none;
+}
+
+.mtf-related-film__image-frame--empty {
+	background: var(--mtf-color-faint, #dedede);
+}
+
+/* CENTERED CARD TEXT */
+
+.mtf-related-film__body {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: clamp(13px, 1.6vw, 20px) 6px 0;
+	text-align: center;
+	opacity: 1;
+	transition: opacity 280ms ease;
+}
+
+.mtf-related-film__title {
+	margin: 0;
+	color: var(--mtf-section-text, #1a1a1a);
+	font-size: clamp(1.25rem, 1.7vw, 1.65rem);
+	font-weight: 500;
+	line-height: 1.3;
+	letter-spacing: -.015em;
+}
+
+.mtf-related-film__title a,
+.mtf-related-film__meta-link {
+	color: inherit;
+	text-decoration: none;
+	border-bottom: 0;
+}
+
+.mtf-related-film__title a:hover,
+.mtf-related-film__title a:focus-visible,
+.mtf-related-film__meta-link:hover,
+.mtf-related-film__meta-link:focus-visible {
+	text-decoration: none;
+	opacity: .64;
+}
+
+.mtf-related-film__meta {
+	margin: 6px 0 0;
+	color: var(--mtf-section-muted, #777);
+	font-size: .7rem;
+	font-weight: 400;
+	line-height: 1.65;
+	letter-spacing: .065em;
+	text-transform: uppercase;
+}
+
+.mtf-related-film__meta-separator {
+	color: var(--mtf-section-rule, #c8c8c8);
+}
+
+/* PREVIOUS AND NEXT BUTTONS */
+
+.mtf-related-films__navigation {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+
+.mtf-related-films__nav-button {
+	position: absolute;
+	top: calc(8px + var(--mtf-related-card-image-height) / 2);
+	z-index: 3;
+	display: grid;
+	place-items: center;
+
+	width: 54px;
+	height: 54px;
+	padding: 0;
+	margin: 0;
+	border: none;
+	border-radius: 50%;
+
+	background: #fff;
+	color: var(--mtf-section-text, #1a1a1a);
+	box-shadow: 0 5px 18px rgba(0, 0, 0, .09);
+
+	font: inherit;
+	font-size: 1.55rem;
+	font-weight: 400;
+	line-height: 1;
+
+	transform: translateY(-50%);
+
+	transition:
+		transform 180ms ease,
+		box-shadow 180ms ease,
+		opacity 180ms ease;
+
+	cursor: pointer;
+	pointer-events: auto;
+}
+
+.mtf-related-films__nav-button--prev {
+	left: calc(var(--mtf-related-side-space) * -.5 - 27px);
+}
+
+.mtf-related-films__nav-button--next {
+	right: calc(var(--mtf-related-side-space) * -.5 - 27px);
+}
+
+.mtf-related-films__nav-button:not(:disabled):hover,
+.mtf-related-films__nav-button:focus-visible {
+	transform: translateY(-50%) scale(1.06);
+	box-shadow: 0 10px 24px rgba(0, 0, 0, .12);
+}
+
+.mtf-related-films__nav-button:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 4px;
+}
+
+.mtf-related-films__nav-button:disabled {
+	cursor: default;
+	opacity: .25;
+}
+
+/* Hide unavailable arrows on wide desktop. */
+
+@media (min-width: 1121px) {
+	.mtf-related-films__nav-button.is-unavailable {
+		opacity: 0;
+		pointer-events: none;
+	}
+}
+
+/* PROGRESS BAR AND COUNT */
+
+.mtf-related-films__controls {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 10px 24px;
+	margin-top: clamp(8px, 1.2vw, 18px);
+}
+
+.mtf-related-films__progress {
+	position: relative;
+	width: min(100%, 430px);
+	height: 20px;
+	touch-action: none;
+	cursor: ew-resize;
+}
+
+.mtf-related-films__progress-track,
+.mtf-related-films__progress-fill {
+	position: absolute;
+	top: 50%;
+	height: 4px;
+	border-radius: 100px;
+	transform: translateY(-50%);
+}
+
+.mtf-related-films__progress-track {
+	left: 0;
+	right: 0;
+	background: var(--mtf-section-rule, #dadada);
+}
+
+.mtf-related-films__progress-fill {
+	background: var(--mtf-section-text, #353535);
+	transition:
+		left var(--mtf-related-transition),
+		width var(--mtf-related-transition);
+}
+
+.mtf-related-films__progress.is-dragging
+.mtf-related-films__progress-fill {
+	transition: none;
+}
+
+.mtf-related-films__progress:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 4px;
+}
+
+.mtf-related-films__count {
+	margin: 0;
+	color: var(--mtf-section-muted, #777);
+	font-size: .8rem;
+	line-height: 1.4;
+	letter-spacing: .04em;
+	white-space: nowrap;
+}
+
+/* EXPLORE ALL WEDDING FILMS — NO ARROW */
+
+.mtf-related-films__footer {
+	margin-top: clamp(10px, 1.5vw, 20px);
+	text-align: center;
+}
+
+.mtf-related-films__all-link {
+	display: inline-block;
+	color: var(--mtf-section-text, #1a1a1a);
+	font-size: .83rem;
+	font-weight: 500;
+	line-height: 1.5;
+	letter-spacing: .015em;
+	text-decoration: none;
+}
+
+.mtf-related-films__all-link:hover,
+.mtf-related-films__all-link:focus-visible {
+	text-decoration: none;
+	opacity: .66;
+}
+
+.mtf-related-films a:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 4px;
+}
+
+/* SINGLE FILM */
+
+.mtf-related-films--single .mtf-related-films__stage {
+	width: min(100%, 650px);
+}
+
+.mtf-related-films--single .mtf-related-films__navigation,
+.mtf-related-films--single .mtf-related-films__controls {
+	display: none;
+}
+
+/* TABLETS AND NARROW DESKTOPS */
+
+@media (max-width: 1120px) {
+
+	.mtf-related-films__stage {
+		width: 100%;
+	}
+
+	.mtf-related-films__viewport {
+		left: 0;
+		width: 100%;
+		transform: none;
+	}
+
+	.mtf-related-films__navigation {
+		position: relative;
+		inset: auto;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 18px;
+		margin-top: 10px;
+	}
+
+	.mtf-related-films__nav-button,
+	.mtf-related-films__nav-button--prev,
+	.mtf-related-films__nav-button--next {
+		position: static;
+		width: 44px;
+		height: 44px;
+		font-size: 1.3rem;
+		transform: none;
+	}
+
+	.mtf-related-films__nav-button:not(:disabled):hover,
+	.mtf-related-films__nav-button:focus-visible {
+		transform: scale(1.04);
+	}
+
+	.mtf-related-films__controls {
+		margin-top: 10px;
+	}
+}
+
+/* PHONES */
+
+@media (max-width: 767px) {
+
+	.mtf-related-films__stage {
+		width: 100%;
+	}
+
+	.mtf-related-films__progress {
+		width: min(100%, 290px);
+	}
+
+	.mtf-related-films__count {
+		font-size: .76rem;
+	}
+
+	.mtf-related-films .mtf-related-films__heading {
+		margin-bottom: 20px;
+	}
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+	.mtf-related-films__viewport,
+	.mtf-related-films__track,
+	.mtf-related-film,
+	.mtf-related-film__body,
+	.mtf-related-film__image-frame,
+	.mtf-related-films__nav-button,
+	.mtf-related-films__progress-fill {
+		transition: none;
+	}
+}
+
+
+/* ==================================================
+   SOURCE: css/films-retired.css
+   ================================================== */
+
+
+/* =========================================================
+	 MARK THOMAS FILMS — RETIRED WEDDING FILMS
+	 ========================================================= */
+
+.mtf-retired-film {
+	width: 100%;
+	overflow: hidden;
+	background: #111;
+}
+
+.mtf-retired-film__image {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+	background: #111;
+}
+
+.mtf-retired-film__image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.mtf-retired-film__message {
+	box-sizing: border-box;
+	padding: 34px 30px 38px;
+	background: #111;
+	color: #fff;
+	text-align: center;
+}
+
+.mtf-retired-film__heading {
+	margin: 0 0 12px;
+	color: #fff;
+	font-family: inherit;
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.mtf-retired-film__copy {
+	max-width: 700px;
+	margin: 0 auto;
+	color: #f0f0f0;
+	font-family: inherit;
+	font-size: 17px;
+	line-height: 1.55;
+}
+
+@media (max-width: 640px) {
+
+	.mtf-retired-film__message {
+		padding: 26px 22px 30px;
+	}
+
+	.mtf-retired-film__heading {
+		font-size: 23px;
+	}
+
+	.mtf-retired-film__copy {
+		font-size: 16px;
+	}
+
+}
+
+
+/* ==================================================
+   SOURCE: css/films-sections.css
+   ================================================== */
+
+/* FILMS — HEADER AND FOOTER ARRANGEMENT
+ * Shared type, spacing and theme colors are in tokens.css/sections.css.
+ */
+.mtf-films-header.mtf-archive-context { position: relative; }
+.mtf-films-header--enhanced.mtf-archive-context {
+  width: 100%;
+  max-width: none;
+  margin: 0 0 0px;
+  padding: clamp(44px, 6vw, 80px) var(--mtf-section-gutter) 0;
+  background: transparent;
+}
+.mtf-breadcrumbs + .mtf-films-header--enhanced.mtf-archive-context {
+  padding-top: 32px;
+}
+.mtf-films-header--enhanced .mtf-films-header__inner {
+  width: 100%;
+  max-width: var(--mtf-content-width);
+  margin: 0 auto;
+}
+.mtf-films-header--enhanced .mtf-section__heading { margin-bottom: 24px; }
+.mtf-films-header--enhanced .mtf-archive-context-title {
+  font-size: clamp(1.4rem, 1.75rem, 2.1rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-transform: none;
+}
+.mtf-films-header--enhanced .mtf-section__eyebrow { margin-bottom: 10px; }
+.mtf-films-header:not(.mtf-films-header--enhanced) .mtf-archive-context-copy {
+  max-width: var(--mtf-reading-width);
+  margin: 20px auto 0;
+  text-align: center;
+}
+.mtf-films-header__subtitle {
+  max-width: var(--mtf-reading-width);
+  margin: 8px auto 0;
+  font-size: clamp(0.749rem, 1.015vw, 0.889rem);
+  line-height: 1.5;
+  font-style: italic;
+  color: var(--mtf-section-muted, #777);
+}
+
+/* =========================================================
+   TAG PAGE — VIMEO HERO
+
+   Default source comes from window.MTF.defaultFilmHeroVideoUrl.
+   A tag can override it with header.heroVideoUrl.
+   ========================================================= */
+
+.mtf-films-header__hero {
+  position: relative;
+  width: 100%;
+  max-width: var(--mtf-content-width);
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: var(--mtf-radius, 5px);
+  background: #111;
+}
+
+.mtf-films-header__hero-frame {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Vimeo's sound and playback controls must accept pointer input. */
+.mtf-films-header__hero-frame {
+  pointer-events: auto;
+}
+.mtf-films-header--enhanced .mtf-films-header__intro {
+  max-width: var(--mtf-reading-width);
+  margin: 24px auto 32px;
+  text-align: center;
+}
+.mtf-films-header__gallery-title {
+  margin: clamp(32px, 4vw, 52px) 0 10px;
+  font-size: clamp(1.5rem, 2.3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.012em;
+  line-height: 1.3;
+}
+.mtf-films-header--enhanced .mtf-film-browser { margin-top: 22px; }
+.mtf-film-count-slot:empty { display: none; }
+.mtf-film-count-slot .mtf-film-count {
+  margin: 6px 0 0;
+  color: var(--mtf-section-muted, #777);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.mtf-films-footer { position: relative; }
+.mtf-films-footer__section .mtf-section__prose {
+  max-width: var(--mtf-reading-width);
+  margin-inline: auto;
+}
+.mtf-films-footer__section .mtf-section__heading { margin-bottom: 22px; }
+.mtf-films-footer__cta .mtf-section__description { line-height: 1.65; }
+@media screen and (max-width: 767px) {
+  .mtf-films-header--enhanced.mtf-archive-context {
+    margin-bottom: 32px;
+    padding-top: 36px;
+  }
+
+  .mtf-breadcrumbs + .mtf-films-header--enhanced.mtf-archive-context {
+    padding-top: 28px;
+  }
+
+  .mtf-films-header__hero {
+    border-radius: 4px;
+  }
+}
+
+
+/* =========================================================
+   FILMS — UNIVERSAL FOOTER BACKGROUND
+
+   All universal sections following the tag-specific
+   content use white instead of the light-gray theme.
+   ========================================================= */
+
+.mtf-section.mtf-films-footer__shared,
+body:has(.mtf-films-footer__shared)
+.mtf-section.mtf-film-testimonials {
+    --mtf-section-bg: var(--mtf-color-background, #fff);
+
+    background-color: var(--mtf-color-background, #fff);
+}
+
+
+
+/* =========================================================
+   FILMS FOOTER — ANIMATED TEXT LINK
+   ========================================================= */
+
+.mtf-films-footer__more {
+    display: flex;
+    justify-content: center;
+    margin-top: 28px;
+    text-align: center;
+}
+
+.mtf-films-footer__more-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+
+    color: var(--mtf-section-text);
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.5;
+    text-decoration: none !important;
+}
+
+.mtf-films-footer__more-arrow {
+    display: inline-block;
+    transition: transform 250ms ease;
+}
+
+/* Move only the arrow, not the text. */
+
+.mtf-films-footer__more-link:hover
+.mtf-films-footer__more-arrow,
+.mtf-films-footer__more-link:focus-visible
+.mtf-films-footer__more-arrow {
+    transform: translateX(5px);
+}
+
+.mtf-films-footer__more-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mtf-films-footer__more-arrow {
+        transition: none;
+    }
+}
+
+/* =========================================================
+   FILMS FOOTER — REFINED AUTHORITY PAGE RHYTHM
+
+   Shared by tag archives and individual film pages.
+   Preserve generous opening space, but tighten transitions
+   between related footer sections and into testimonials.
+   ========================================================= */
+
+/* Smaller authority/footer H2s. */
+.mtf-films-footer .mtf-section__title--subsection {
+    font-size: clamp(1.6rem, 2vw, 2rem);
+    line-height: 1.15;
+}
+
+/* Consecutive authority sections read as one content group. */
+.mtf-films-footer__specific + .mtf-films-footer__specific {
+    padding-top: clamp(18px, 2vw, 30px);
+}
+
+/* Consecutive shared sections use the same tighter rhythm. */
+.mtf-films-footer__shared + .mtf-films-footer__shared {
+    padding-top: clamp(18px, 2vw, 30px);
+}
+
+/* Keep the planning CTA closely connected to authority copy. */
+.mtf-films-footer__specific + .mtf-films-footer__cta {
+    padding-top: 8px;
+}
+
+.mtf-films-footer__cta {
+    padding-bottom: 36px;
+}
+
+/* Applies to BOTH tag pages and individual film pages. */
+.mtf-films-footer + .mtf-film-testimonials {
+    padding-top: 28px;
+}
+
+
+
+/* ==================================================
+   SOURCE: css/films-testimonials.css
+   ================================================== */
+
+/* ==================================================
+	 MARK THOMAS FILMS — FILM TESTIMONIALS
+	 ================================================== */
+
+
+/* ==================================================
+	 TESTIMONIAL CONTAINER
+	 ================================================== */
+
+.mtf-film-testimonial {
+	box-sizing: border-box;
+
+	width: calc(100% - 48px);
+	max-width: 960px;
+
+	margin: 0 auto;
+
+	padding:
+		6px
+		0
+		6px
+		clamp(24px, 3vw, 40px);
+
+	border-left:
+		3px solid
+		var(--mtf-section-rule);
+
+	background: transparent;
+	border-radius: 0;
+	box-shadow: none;
+
+	transition:
+		opacity 250ms ease;
+}
+
+
+.mtf-film-testimonial.is-changing {
+	opacity: 0;
+}
+
+
+/* ==================================================
+	 QUOTE MARK
+	 ================================================== */
+
+.mtf-film-testimonial-mark {
+	display: block;
+
+	height: 24px;
+
+	margin:
+		0 0 12px;
+
+	font-size: 2.7rem;
+	font-weight: 600;
+	line-height: 0.7;
+
+	color:
+		var(--mtf-section-faint);
+}
+
+
+/* ==================================================
+	 QUOTE CONTENT
+	 ================================================== */
+
+.mtf-film-testimonial-quote {
+	margin: 0;
+	padding: 0;
+
+	border: 0;
+}
+
+
+.mtf-film-testimonial-text {
+	max-width: 850px;
+
+	margin: 0;
+
+	font-size: clamp(
+		1.3rem,
+		1.6vw,
+		1.7rem
+	);
+
+	font-weight: 400;
+	line-height: 1.4;
+
+	letter-spacing: 0;
+
+	color:
+		var(--mtf-section-text);
+}
+
+
+/* ==================================================
+	 COUPLE NAME
+	 ================================================== */
+
+.mtf-film-testimonial-name {
+	margin-top: 18px;
+
+	font-size: 0.68rem;
+	font-weight: 400;
+	line-height: 1.2;
+
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+
+	color:
+		var(--mtf-section-muted);
+}
+
+
+/* ==================================================
+	 MOBILE
+	 ================================================== */
+
+@media screen and (max-width: 767px) {
+
+	.mtf-film-testimonial {
+		width: 100%;
+		max-width: none;
+
+		padding:
+			5px
+			0
+			5px
+			20px;
+
+		border-left-width: 3px;
+	}
+
+
+	.mtf-film-testimonial-mark {
+		height: 22px;
+
+		margin-bottom: 10px;
+
+		font-size: 2.4rem;
+	}
+
+
+	.mtf-film-testimonial-text {
+		font-size: 1.15rem;
+		line-height: 1.45;
+	}
+
+
+	.mtf-film-testimonial-name {
+		margin-top: 16px;
+
+		font-size: 0.64rem;
+	}
+
+}
+
+
+/* ==================================================
+	 REDUCED MOTION
+	 ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+	.mtf-film-testimonial {
+		transition: none;
+	}
+
+}
+
+/* ==================================================
+   SOURCE: css/films.css
+   ================================================== */
+
+
+/* =========================================================
+	 INDIVIDUAL FILM — HEADER
+	 ========================================================= */
+
+.blog-item-top-wrapper {
+	margin-bottom: 32px;
+}
+
+.blog-item-top-wrapper .blog-item-title,
+.blog-item-top-wrapper .entry-title {
+	margin: 0;
+}
+
+.blog-item-top-wrapper .entry-title {
+	font-size: clamp(2.3rem, 4vw, 3.6rem);
+	font-weight: 400;
+	line-height: 1.05;
+	letter-spacing: -0.025em;
+}
+
+.blog-item-top-wrapper .blog-item-meta-wrapper,
+.blog-item-top-wrapper .blog-meta-item--categories {
+	margin: 0;
+	padding: 0;
+}
+
+.blog-item-top-wrapper .blog-meta-item--categories {
+	margin-bottom: 12px;
+}
+
+.blog-item-top-wrapper .blog-item-category {
+	font-size: 0.72rem;
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+
+/* =========================================================
+	 FILMS INTRO + EXPLORER
+	 ========================================================= */
+
+.mtf-films-intro-explorer {
+	box-sizing: border-box;
+	width: calc(100% - 48px);
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 24px 24px 0;
+	text-align: center;
+}
+
+
+/* =========================================================
+	 HERO
+	 ========================================================= */
+
+.mtf-films-intro {
+	max-width: 920px;
+	margin: 0 auto 25px;
+}
+
+.mtf-films-intro-title {
+	margin: 0 0 12px;
+	font-size: clamp(2rem, 3.4vw, 3.35rem);
+	font-weight: 400;
+	line-height: 1.08;
+	letter-spacing: -0.025em;
+}
+
+.mtf-films-intro-copy {
+	max-width: 760px;
+	margin: 0 auto;
+	font-size: clamp(0.95rem, 1.2vw, 1.08rem);
+	line-height: 1.5;
+	opacity: 0.72;
+}
+
+
+/* =========================================================
+	 EXPLORE WEDDING FILMS
+	 ========================================================= */
+
+.mtf-film-explorer {
+	max-width: 1050px;
+	margin: 0 auto;
+	padding-top: 40px;
+}
+
+.mtf-film-explorer-title {
+	margin: 0 0 2px;
+	font-size: clamp(1.08rem, 1.45vw, 1.32rem);
+	font-weight: 500;
+	line-height: 1.15;
+}
+
+.mtf-film-explorer-copy {
+	margin: 0 0 9px;
+	font-size: 0.74rem;
+	line-height: 1.25;
+	letter-spacing: 0.015em;
+	opacity: 0.55;
+}
+
+
+/* =========================================================
+	 FILM BROWSER
+	 ========================================================= */
+
+.mtf-film-browser {
+	position: relative;
+	z-index: 10;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+	width: 100%;
+	max-width: 900px;
+	margin: 18px auto 0;
+	text-align: left;
+}
+
+
+/* =========================================================
+	 FILM BROWSER — DROPDOWNS
+	 ========================================================= */
+
+.mtf-dropdown {
+	position: relative;
+	margin: 0;
+}
+
+.mtf-dropdown summary {
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	width: 100%;
+	min-height: 50px;
+	margin: 0;
+	padding: 13px 16px;
+	border: 1px solid rgba(0, 0, 0, 0.22);
+	border-radius: 5px;
+	background: #fff;
+	color: inherit;
+	cursor: pointer;
+	font: inherit;
+	font-size: 0.9rem;
+	font-weight: 500;
+	line-height: 1.25;
+	list-style: none;
+	transition:
+		border-color 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.mtf-dropdown summary::-webkit-details-marker {
+	display: none;
+}
+
+.mtf-dropdown summary::marker {
+	content: '';
+}
+
+@media (hover: hover) {
+	.mtf-dropdown summary:hover {
+		border-color: rgba(0, 0, 0, 0.42);
+	}
+}
+
+.mtf-dropdown[open] summary {
+	border-color: rgba(0, 0, 0, 0.42);
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================================
+	 FILM BROWSER — CHEVRON
+	 ========================================================= */
+
+.mtf-chevron {
+	flex: 0 0 auto;
+	width: 7px;
+	height: 7px;
+	margin-top: -4px;
+	border-right: 1.5px solid currentColor;
+	border-bottom: 1.5px solid currentColor;
+	transform: rotate(45deg);
+	transition: transform 0.2s ease;
+}
+
+.mtf-dropdown[open] .mtf-chevron {
+	margin-top: 4px;
+	transform: rotate(225deg);
+}
+
+
+/* =========================================================
+	 FILM BROWSER — PANEL
+	 ========================================================= */
+
+.mtf-dropdown-panel {
+	position: absolute;
+	top: calc(100% + 6px);
+	left: 0;
+	z-index: 30;
+	box-sizing: border-box;
+	width: 100%;
+	max-height: 420px;
+	overflow-x: hidden;
+	overflow-y: auto;
+	border: 1px solid rgba(0, 0, 0, 0.18);
+	border-radius: 5px;
+	background: #fff;
+	box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+}
+
+
+/* =========================================================
+	 FILM BROWSER — SEARCH
+	 ========================================================= */
+
+.mtf-search-wrap {
+	position: sticky;
+	top: 0;
+	z-index: 2;
+	padding: 12px;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+	background: #fff;
+}
+
+.mtf-film-browser .mtf-search {
+	box-sizing: border-box;
+	display: block;
+	width: 100%;
+	height: 42px;
+	margin: 0;
+	padding: 9px 11px;
+	border: 1px solid rgba(0, 0, 0, 0.18);
+	border-radius: 4px;
+	background: #fff;
+	color: inherit;
+	font: inherit;
+	font-size: 0.84rem;
+	line-height: 1.25;
+	outline: none;
+	appearance: none;
+	-webkit-appearance: none;
+}
+
+.mtf-film-browser .mtf-search:focus {
+	border-color: rgba(0, 0, 0, 0.48);
+	box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.07);
+}
+
+.mtf-film-browser .mtf-search::placeholder {
+	color: inherit;
+	opacity: 0.45;
+}
+
+
+/* =========================================================
+	 FILM BROWSER — LINKS
+	 ========================================================= */
+
+.mtf-link-list {
+	padding: 6px 0;
+}
+
+.mtf-link-list a {
+	display: block;
+	padding: 9px 14px;
+	color: inherit;
+	font-size: 0.84rem;
+	line-height: 1.35;
+	text-decoration: none;
+	transition:
+		background-color 0.15s ease,
+		opacity 0.15s ease;
+}
+
+.mtf-link-list a[hidden] {
+	display: none;
+}
+
+@media (hover: hover) {
+	.mtf-link-list a:hover {
+		background: rgba(0, 0, 0, 0.045);
+	}
+}
+
+
+/* =========================================================
+	 FILM BROWSER — CURRENT ITEM
+	 ========================================================= */
+
+.mtf-current-item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 9px 14px;
+	background: #f3f3f3;
+	color: inherit;
+	font-size: 0.84rem;
+	font-weight: 600;
+	line-height: 1.35;
+	cursor: default;
+}
+
+.mtf-current-item[hidden] {
+	display: none;
+}
+
+.mtf-current-item-name {
+	min-width: 0;
+}
+
+.mtf-current-label {
+	flex: 0 0 auto;
+	font-size: 0.64rem;
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.48;
+}
+
+
+/* =========================================================
+	 FILM BROWSER — NO RESULTS
+	 ========================================================= */
+
+.mtf-no-results {
+	padding: 14px;
+	font-size: 0.8rem;
+	line-height: 1.35;
+	opacity: 0.6;
+}
+
+.mtf-no-results[hidden] {
+	display: none;
+}
+
+
+/* =========================================================
+	 FILTERED ARCHIVE CONTEXT
+	 ========================================================= */
+
+.mtf-archive-context {
+	box-sizing: border-box;
+	width: calc(100% - 48px);
+	max-width: 1100px;
+	margin: 28px auto 38px;
+	padding: 0 24px;
+	text-align: center;
+}
+
+.mtf-archive-context-label {
+	margin: 0 0 6px;
+	font-size: 0.88rem;
+	font-weight: 400;
+	line-height: 1.35;
+	opacity: 0.62;
+}
+
+.mtf-archive-context-title {
+	margin: 0;
+	font-size: clamp(1.5rem, 2.3vw, 2.05rem);
+	font-weight: 500;
+	line-height: 1.15;
+	letter-spacing: 0.035em;
+	text-transform: uppercase;
+}
+
+
+/* =========================================================
+	 FILM CARDS
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card {
+	position: relative;
+	cursor: pointer;
+	padding-bottom: 40px;
+	border-radius: 5px 5px 0 0;
+	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+	transition:
+		transform 0.35s ease,
+		box-shadow 0.35s ease;
+}
+
+@media (hover: hover) {
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 10px 28px rgba(0, 0, 0, 0.13);
+	}
+}
+
+
+/* =========================================================
+	 FILM CARD — FEATURED IMAGE
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+> div:first-child
+> a.image-wrapper.mtf-film-media {
+	position: relative;
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	padding-bottom: 0;
+	overflow: hidden;
+	border-radius: 5px 5px 0 0;
+}
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+a.image-wrapper.mtf-film-media
+img.mtf-film-image {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transform: scale(1);
+	transition:
+		transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) {
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card:hover
+	a.image-wrapper.mtf-film-media
+	img.mtf-film-image {
+		transform: scale(1.045);
+	}
+}
+
+
+/* =========================================================
+	 FILM CARD — TEXT
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.blog-basic-grid--text {
+	position: relative;
+}
+
+
+/* =========================================================
+	 FILM CARD — METADATA
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-film-meta {
+	display: flex;
+	flex-direction: column;
+	gap: 0.15rem;
+	margin-bottom: 0.8rem;
+}
+
+
+/* =========================================================
+	 FILM CARD — CATEGORY
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-film-categories {
+	display: block;
+	font-size: 0.72rem;
+	font-weight: 600;
+	line-height: 1.35;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-film-categories a {
+	color: inherit;
+	text-decoration: none;
+	transition: opacity 0.2s ease;
+}
+
+@media (hover: hover) {
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card
+	.mtf-film-categories a:hover {
+		opacity: 0.6;
+	}
+}
+
+
+/* =========================================================
+	 FILM CARD — TAGS
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-film-tags {
+	display: block;
+	font-size: 0.72rem;
+	font-weight: 500;
+	line-height: 1.35;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.7;
+}
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-film-tags a {
+	color: inherit;
+	text-decoration: none;
+	transition: opacity 0.2s ease;
+}
+
+@media (hover: hover) {
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card
+	.mtf-film-tags a:hover {
+		opacity: 0.55;
+	}
+}
+
+
+/* =========================================================
+	 FILM CARD — TAXONOMY SEPARATORS
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-category-separator,
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-tag-separator {
+	display: inline-block;
+	padding: 0 0.18em;
+}
+
+
+/* =========================================================
+	 FILM CARD — TITLE
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.blog-title {
+	margin-bottom: 0.65rem;
+}
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.blog-title a {
+	color: inherit;
+	text-decoration: none;
+	transition: opacity 0.25s ease;
+}
+
+@media (hover: hover) {
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card:hover
+	.blog-title a {
+		opacity: 0.75;
+	}
+}
+
+
+/* =========================================================
+	 FILM CARD — EXCERPT
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-film-excerpt {
+	margin-top: 0.8rem;
+	word-break: normal;
+	overflow-wrap: normal;
+	hyphens: none;
+}
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-film-excerpt
+.blog-excerpt-wrapper {
+	width: 100%;
+	margin: 0;
+}
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-film-excerpt p {
+	max-width: 100%;
+	margin-top: 0;
+	margin-bottom: 0;
+	word-break: normal;
+	overflow-wrap: normal;
+	hyphens: none;
+}
+
+
+/* =========================================================
+	 FILM CARD — WATCH THE FILM
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card
+.mtf-watch-film {
+	display: inline-block;
+	margin-top: 1rem;
+	color: inherit;
+	text-decoration: none;
+	transition: opacity 0.2s ease;
+}
+
+@media (hover: hover) {
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card
+	.mtf-watch-film:hover {
+		opacity: 0.6;
+	}
+}
+
+
+/* =========================================================
+	 FILM CARD — INTERACTIVE LINKS
+	 ========================================================= */
+
+.blog-basic-grid.collection-content-wrapper
+article.blog-basic-grid--container.mtf-film-card a {
+	position: relative;
+	z-index: 2;
+}
+
+
+/* =========================================================
+	 CENTER SMALL FILM ARCHIVES
+	 ========================================================= */
+
+@media screen and (min-width: 768px) {
+
+	/* One card */
+	.blog-basic-grid.collection-content-wrapper
+	> article.blog-item:only-child {
+		grid-column: 2;
+	}
+
+	/* Two cards */
+	.blog-basic-grid.collection-content-wrapper:has(
+		> article.blog-item:nth-child(2):last-child
+	) {
+		display: flex;
+		justify-content: center;
+		gap: 40px;
+	}
+
+	.blog-basic-grid.collection-content-wrapper:has(
+		> article.blog-item:nth-child(2):last-child
+	)
+	> article.blog-item {
+		flex: 0 0 calc((100% - 80px) / 3);
+		min-width: 0;
+	}
+
+}
+
+
+/* =========================================================
+	 MOBILE — FILMS
+	 ========================================================= */
+
+@media screen and (max-width: 767px) {
+
+	.mtf-films-intro-explorer {
+		width: calc(100% - 32px);
+		margin-bottom: 0;
+		padding: 34px 10px 0;
+	}
+
+	.mtf-films-intro {
+		margin-bottom: 0;
+	}
+
+	.mtf-films-intro-title {
+		font-size: 2rem;
+	}
+
+	.mtf-films-intro-copy {
+		font-size: 0.93rem;
+	}
+
+	.mtf-film-explorer-title {
+		font-size: 1.06rem;
+	}
+
+	.mtf-film-explorer-copy {
+		margin-bottom: 8px;
+		font-size: 0.7rem;
+	}
+
+	.mtf-film-browser {
+		grid-template-columns: 1fr;
+		gap: 10px;
+		margin-top: 14px;
+	}
+
+	.mtf-dropdown-panel {
+		position: static;
+		margin-top: 6px;
+		max-height: 340px;
+	}
+
+	.mtf-dropdown summary {
+		min-height: 48px;
+		padding: 12px 14px;
+	}
+
+	.mtf-archive-context {
+		width: calc(100% - 32px);
+		margin-top: 22px;
+		margin-bottom: 28px;
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+
+	.mtf-archive-context-label {
+		font-size: 0.82rem;
+	}
+
+	.mtf-archive-context-title {
+		font-size: 1.45rem;
+	}
+
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card
+	.mtf-film-categories,
+
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card
+	.mtf-film-tags {
+		font-size: 0.68rem;
+	}
+
+}
+
+
+/* =========================================================
+	 REDUCED MOTION
+	 ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+	.mtf-dropdown summary,
+	.mtf-chevron,
+	.mtf-link-list a,
+
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card,
+
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card
+	a.image-wrapper.mtf-film-media
+	img.mtf-film-image,
+
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card
+	.blog-title a,
+
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slide,
+
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__media {
+		transition: none;
+	}
+
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card:hover {
+		transform: none;
+	}
+
+	.blog-basic-grid.collection-content-wrapper
+	article.blog-basic-grid--container.mtf-film-card:hover
+	a.image-wrapper.mtf-film-media
+	img.mtf-film-image {
+		transform: none;
+	}
+
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slide:hover {
+		translate: none;
+	}
+
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slide:hover
+	.user-items-list-carousel__media {
+		transform: none;
+	}
+
+}
+
+
+/* Prevent dropdown scrolling from spilling into the page. */
+
+.mtf-dropdown-panel,
+.mtf-link-list {
+	overscroll-behavior-y: contain;
+}
+
+@media screen and (min-width: 768px) {
+	body[class*="collection-type-blog"]
+	.blog-item-top-wrapper
+	.blog-item-meta-wrapper {
+		margin-bottom: 0.75rem;
+	}
+}
+
+
+/* =========================================================
+	 FILM ARCHIVE — SHARED LOAD MORE
+
+	 Used on /films and venue/city/category archives.
+	 ========================================================= */
+
+.mtf-film-load-more {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	grid-column: 1 / -1;
+	width: calc(100% - 48px);
+	max-width: 1180px;
+	margin: 0 auto 40px;
+	padding: 0 var(--mtf-section-gutter, 24px);
+	text-align: center;
+}
+
+.mtf-film-load-more__status {
+	margin: 0 0 16px;
+	font-size: 0.78rem;
+	font-weight: 400;
+	line-height: 1.4;
+	letter-spacing: 0.02em;
+	text-align: center;
+	opacity: 0.58;
+}
+
+.mtf-film-load-more__button {
+	flex: 0 0 auto;
+	align-self: center;
+	min-width: 190px;
+}
+
+.mtf-film-load-more__button:disabled {
+	cursor: wait;
+	opacity: 0.55;
+}
+
+.mtf-film-load-more__button[hidden] {
+	display: none;
+}
+
+/*
+ * Hide Squarespace archive navigation only when our
+ * Load More controller is active.
+ * Individual film previous/next links remain untouched.
+ */
+
+body.mtf-load-more-active .blog-list-pagination,
+body.mtf-load-more-active .item-pagination--prev-next {
+	display: none;
+}
+
+@media (max-width: 767px) {
+	.mtf-film-load-more {
+		width: calc(100% - 32px);
+		margin-block: 30px;
+		padding-inline: 16px;
+	}
+}
+
+
+/* ==================================================
+   SOURCE: css/forms.css
+   ================================================== */
+
+/* =========================================================
+	 INQUIRY FORM — REQUIRED ASTERISK
+	 ========================================================= */
+
+#block-c3a7e802903a447efe19
+.form-item
+.description.required {
+	font-size: 0 !important;
+}
+
+#block-c3a7e802903a447efe19
+.form-item
+.description.required::after {
+	content: "*";
+
+	font-size: 0.85rem;
+	line-height: 1;
+
+	margin-left: 0.15em;
+
+	vertical-align: super;
+}
+
+
+/* =========================================================
+	 INQUIRY FORM — VISUAL FIELD ORDER
+	 ========================================================= */
+
+/*
+ * Squarespace / DOM order remains:
+ *
+ * Wedding Date
+ * Optional Questions
+ * Optional fields
+ * Message
+ *
+ * Visual order becomes:
+ *
+ * Wedding Date
+ * Message
+ * Optional Questions
+ * Optional fields
+ *
+ * Nothing is physically moved in the DOM.
+ */
+
+#block-c3a7e802903a447efe19
+.mtf-form-message {
+	order: 10;
+
+	grid-column: 1 / -1 !important;
+}
+
+#block-c3a7e802903a447efe19
+.mtf-form-optional {
+	order: 20;
+}
+
+
+/* =========================================================
+	 INQUIRY FORM — MOBILE VISUAL ORDER
+	 ========================================================= */
+
+@media screen and (max-width: 767px) {
+
+	/*
+	 * CSS order only works on flex/grid children.
+	 * Desktop is already a grid via forms.js.
+	 * Use flex on mobile while retaining the normal
+	 * one-field-per-row Squarespace appearance.
+	 */
+
+	#block-c3a7e802903a447efe19
+	.field-list {
+		display: flex !important;
+		flex-direction: column;
+	}
+
+}
+
+
+/* =========================================================
+	 INQUIRY FORM — SEND BUTTON SPACING
+	 ========================================================= */
+
+#block-c3a7e802903a447efe19
+button[type="submit"] {
+	margin-top: 18px;
+}
+
+
+/* =========================================================
+	 INQUIRY FORM — TOP ALIGN CONTENT
+	 ========================================================= */
+
+@media screen and (min-width: 768px) {
+
+	.fe-block-c3a7e802903a447efe19
+	.sqs-block {
+		justify-content: flex-start;
+	}
+
+	.fe-block-c3a7e802903a447efe19
+	.sqs-block-alignment-wrapper {
+		align-items: flex-start;
+	}
+
+}
+
+
+
+
+
+
+/* Get rid of padding on bottom of form on mobile */
+.page-section.vertical-alignment--middle:not(.content-collection):not(.gallery-section):not(.user-items-list-section):not(.editmode-changing-rowcount).section-height--small>.content-wrapper {
+padding-bottom: 0;
+}
+
+/* ==================================================
+   SOURCE: css/journal-archive.css
+   ================================================== */
+
+
+/* =========================================================
+	 MARK THOMAS FILMS — JOURNAL ARCHIVE
+
+	 Full-width photographic hero
+	 Narrower, two-column editorial archive
+	 Category above title
+	 Series tag and part number below title
+	 Responsive single-column mobile layout
+	 ========================================================= */
+
+
+/* VARIABLES */
+
+html.mtf-blog-archive-page,
+html.mtf-editorial-blog {
+	--mtf-journal-ink: #202020;
+	--mtf-journal-muted: #65666b;
+	--mtf-journal-line: rgba(32, 32, 32, .17);
+
+	--mtf-journal-hero-width: 1530px;
+	--mtf-journal-list-width: 1000px;
+
+	--mtf-journal-serif:
+		Georgia,
+		"Times New Roman",
+		serif;
+
+	--mtf-journal-sans:
+		Arial,
+		Helvetica,
+		sans-serif;
+}
+
+
+/* =========================================================
+	 HERO
+	 ========================================================= */
+
+:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+.mtf-journal-hero {
+	position: relative;
+	left: 50%;
+
+	box-sizing: border-box;
+
+	width: 100vw;
+	min-height: 250px;
+
+	margin: 0;
+	overflow: hidden;
+
+	display: flex;
+	align-items: center;
+
+	transform: translateX(-50%);
+
+	background-color: #5d584e;
+
+	background-image:
+		linear-gradient(
+			90deg,
+			rgba(15, 17, 16, .80) 0%,
+			rgba(15, 17, 16, .45) 40%,
+			rgba(15, 17, 16, .05) 88%
+		),
+		url("https://images.squarespace-cdn.com/content/6a93177fab3bb776e4354e2b/d5464ac6-fbae-4560-be7f-52967e67af4b/mtf-back-porch-sunset-hill-country.png");
+
+	background-position:
+		center,
+		center 48%;
+
+	background-size:
+		cover,
+		cover;
+
+	background-repeat: no-repeat;
+
+	color: #fff;
+}
+
+
+:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+.mtf-journal-hero__inner {
+	box-sizing: border-box;
+
+	width: min(
+		100%,
+		var(--mtf-journal-hero-width)
+	);
+
+	margin: 0 auto;
+
+	padding:
+		clamp(50px, 3.4vw, 56px)
+		clamp(25px, 4vw, 62px)
+		clamp(48px, 3.3vw, 54px);
+}
+
+
+/* HERO EYEBROW AND SUBTITLE */
+
+:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+.mtf-journal-hero__eyebrow,
+
+:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+.mtf-journal-hero__subtitle {
+	font-family: var(--mtf-journal-sans);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.75;
+
+	letter-spacing: .21em;
+	text-transform: uppercase;
+}
+
+
+:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+.mtf-journal-hero__eyebrow {
+	display: flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	gap: 12px;
+
+	margin: 0 0 18px;
+	white-space: nowrap;
+}
+
+
+:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+.mtf-journal-hero__eyebrow::after {
+	content: "";
+
+	flex: 0 1 135px;
+	min-width: 40px;
+	height: 1px;
+
+	background: rgba(255, 255, 255, .7);
+}
+
+
+/* HERO TITLE */
+
+:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+.mtf-journal-hero__title {
+	max-width: 920px;
+
+	margin: 0;
+
+	color: #fff;
+
+	font-family: var(--mtf-journal-serif);
+	font-size: clamp(36px, 3.15vw, 52px);
+	font-weight: 400;
+	line-height: 1.06;
+
+	letter-spacing: -.018em;
+	text-transform: none;
+}
+
+
+:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+.mtf-journal-hero__subtitle {
+	margin: 0;
+}
+
+
+/* Filtered category/tag heroes intentionally have no descriptive
+	 subtitle. Remove the title's trailing margin in that compact state. */
+html.mtf-blog-archive-page
+.mtf-journal-filter-hero
+.mtf-journal-hero__title {
+	margin-bottom: 0;
+}
+
+
+html.mtf-editorial-blog
+.mtf-journal-hero__title {
+	margin-bottom: 0;
+}
+
+
+/* =========================================================
+	 FILTERED ARCHIVE BREADCRUMBS
+
+	 Shared breadcrumb presentation lives in components.css.
+	 Filtered Journal pages intentionally keep the bar flush
+	 beneath the photographic hero.
+	 ========================================================= */
+
+
+/* =========================================================
+	 ARCHIVE CONTAINER
+
+	 Keep the hero full-width, but narrow the
+	 article listing to 1,000px.
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+.blog-single-column.collection-content-wrapper {
+	box-sizing: border-box;
+
+	width: 100%;
+	max-width: none;
+
+	margin-top: 0;
+	padding-top: 0;
+}
+
+
+html.mtf-blog-archive-page
+.blog-single-column--wrapper {
+	display: block;
+
+	box-sizing: border-box;
+
+	width: 100%;
+	max-width: var(--mtf-journal-list-width);
+
+	margin: 0 auto;
+
+	padding:
+		0
+		clamp(24px, 3vw, 42px)
+		60px;
+}
+
+
+/* =========================================================
+	 ARTICLE ROWS
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+.blog-single-column--wrapper
+> article.blog-single-column--container {
+	position: relative;
+	isolation: isolate;
+
+	display: block;
+	box-sizing: border-box;
+
+	width: 100%;
+	max-width: none;
+	min-height: 0;
+
+	margin: 0;
+
+	padding:
+		clamp(38px, 3vw, 48px)
+		0
+		clamp(24px, 2.1vw, 30px);
+
+	border-bottom:
+		1px solid var(--mtf-journal-line);
+
+	background: transparent;
+	box-shadow: none;
+
+	opacity: 1;
+	visibility: visible;
+
+	animation: none;
+	transition: none;
+	transform: none;
+
+	cursor: pointer;
+}
+
+
+html.mtf-blog-archive-page
+.blog-single-column--wrapper
+> article.blog-single-column--container:last-of-type {
+	border-bottom: 0;
+}
+
+
+/* HIDE UNUSED SQUARESPACE ELEMENTS */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+> div:has(> .image-wrapper),
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+> .image-wrapper,
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+> .blog-article-spacer,
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-meta-section {
+	display: none;
+}
+
+
+/* =========================================================
+	 TWO-COLUMN ARTICLE LAYOUT
+
+	 Fixed 40px gap.
+	 Slightly wider excerpt column.
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-single-column--text {
+	display: grid;
+	box-sizing: border-box;
+
+	grid-template-columns:
+		minmax(0, .96fr)
+		minmax(0, 1.12fr);
+
+	grid-template-rows:
+		auto
+		auto
+		minmax(0, 1fr);
+
+	column-gap: 40px;
+
+	align-items: start;
+
+	width: 100%;
+	max-width: none;
+
+	margin: 0;
+	padding: 0;
+}
+
+
+/* =========================================================
+	 CATEGORY ABOVE ARTICLE TITLE
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+.mtf-journal-eyebrow {
+	display: flex;
+
+	grid-column: 1;
+	grid-row: 1;
+
+	align-items: center;
+	gap: 15px;
+
+	min-width: 0;
+
+	margin: 0 0 10px;
+
+	font-family: var(--mtf-journal-sans);
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.6;
+
+	letter-spacing: .18em;
+	text-transform: uppercase;
+}
+
+
+html.mtf-blog-archive-page
+.mtf-journal-eyebrow::after {
+	content: "";
+
+	flex: 1;
+
+	width: 120px;
+	max-width: 120px;
+	height: 1px;
+
+	background: #aeb0b2;
+}
+
+
+/* =========================================================
+	 ARTICLE TITLES — 1.6REM
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-title {
+	grid-column: 1;
+	grid-row: 2;
+
+	min-width: 0;
+
+	margin: 0 0 10px;
+	padding: 0;
+
+	color: var(--mtf-journal-ink);
+
+	font-family: var(--mtf-journal-serif);
+	font-size: 1.6rem;
+	font-weight: 400;
+	line-height: 1.2;
+
+	letter-spacing: -.025em;
+
+	text-align: left;
+	text-transform: none;
+}
+
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-title a {
+	color: inherit;
+	text-decoration: none;
+}
+
+
+/* =========================================================
+	 TAG AND SERIES NUMBER
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+.mtf-journal-taxonomy {
+	display: flex;
+
+	grid-column: 1;
+	grid-row: 3;
+
+	align-items: baseline;
+	flex-wrap: wrap;
+
+	gap: 8px 16px;
+
+	min-width: 0;
+	margin: 0;
+
+	color: var(--mtf-journal-muted);
+
+	font-family: var(--mtf-journal-sans);
+	font-size: 11px;
+	font-weight: 500;
+	line-height: 1.75;
+
+	letter-spacing: .18em;
+	text-transform: uppercase;
+}
+
+
+html.mtf-blog-archive-page
+.mtf-journal-taxonomy__tags,
+
+html.mtf-blog-archive-page
+.mtf-journal-taxonomy__categories {
+	display: inline-flex;
+
+	align-items: baseline;
+	flex-wrap: wrap;
+
+	gap: 9px;
+}
+
+
+html.mtf-blog-archive-page
+.mtf-journal-eyebrow a,
+
+html.mtf-blog-archive-page
+.mtf-journal-taxonomy a {
+	color: inherit;
+	text-decoration: none;
+
+	transition: opacity .2s ease;
+}
+
+
+html.mtf-blog-archive-page
+.mtf-journal-eyebrow a:hover,
+
+html.mtf-blog-archive-page
+.mtf-journal-taxonomy a:hover {
+	opacity: .65;
+}
+
+
+/* =========================================================
+	 EXCERPT COLUMN
+
+	 Stacking order places the entire excerpt above
+	 the animated page curl.
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-excerpt {
+	position: relative;
+	z-index: 3;
+
+	display: flex;
+
+	grid-column: 2;
+	grid-row: 1 / 4;
+
+	flex-direction: column;
+	align-self: stretch;
+	align-items: stretch;
+
+	box-sizing: border-box;
+
+	width: 100%;
+	height: auto;
+	max-height: none;
+
+	margin: 0;
+
+	padding: 30px 15px 0 0;
+
+	overflow: visible;
+}
+
+
+/* ACTUAL SQUARESPACE EXCERPT */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-excerpt-wrapper {
+	display: block;
+
+	height: auto;
+	max-height: none;
+
+	overflow: visible;
+}
+
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-excerpt-wrapper p {
+	margin: 0;
+
+	color: #595a60;
+
+	font-family: var(--mtf-journal-sans);
+	font-size: 1rem;
+	font-weight: 400;
+	line-height: 1.6;
+
+	white-space: normal;
+}
+
+
+/* HIDE COMPLETE ARTICLE CONTENT IN ARCHIVE */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-excerpt
+.blog-body-wrapper {
+	display: none;
+}
+
+
+/* HIDE NATIVE SQUARESPACE READ MORE */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-more-link,
+
+html.mtf-blog-archive-page
+article.blog-single-column--container
+.blog-read-more {
+	display: none;
+}
+
+
+/* =========================================================
+	 CUSTOM READ MORE
+
+	 Higher stacking order than the page curl.
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+.mtf-journal-read-more {
+	position: relative;
+	z-index: 4;
+
+	display: inline-block;
+
+	align-self: flex-end;
+
+	margin-top: auto;
+	padding: 17px 0 0;
+
+	color: var(--mtf-journal-ink);
+
+	font-family: var(--mtf-journal-sans);
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.5;
+
+	letter-spacing: .20em;
+
+	text-decoration: none;
+	text-transform: uppercase;
+	white-space: nowrap;
+
+	transition: opacity .2s ease;
+}
+
+
+html.mtf-blog-archive-page
+.mtf-journal-read-more:hover {
+	opacity: .6;
+}
+
+
+/* =========================================================
+	 ANIMATED PAGE CURL
+
+	 Shadow: z-index 1
+	 Fold:   z-index 2
+	 Excerpt: z-index 3
+	 Read More: z-index 4
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container::before,
+
+html.mtf-blog-archive-page
+article.blog-single-column--container::after {
+	content: "";
+
+	position: absolute;
+
+	right: 0;
+	bottom: 0;
+
+	width: clamp(44px, 4vw, 66px);
+	height: clamp(44px, 4vw, 66px);
+
+	clip-path:
+		polygon(
+			100% 0,
+			100% 100%,
+			0 100%
+		);
+
+	pointer-events: none;
+
+	opacity: 0;
+
+	transform: scale(.04);
+	transform-origin: 100% 100%;
+
+	transition:
+		transform .34s
+			cubic-bezier(.22, 1, .36, 1),
+		opacity .22s ease;
+}
+
+
+/* SHADOW UNDER FOLDED CORNER */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container::before {
+	z-index: 1;
+
+	background:
+		linear-gradient(
+			135deg,
+			transparent 47%,
+			rgba(145, 128, 112, .22) 76%
+		);
+
+	filter: blur(3px);
+
+	transform:
+		translate(3px, 3px)
+		scale(.04);
+}
+
+
+/* FOLDED PAPER */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container::after {
+	z-index: 2;
+
+	background:
+		linear-gradient(
+			140deg,
+			#fff 0%,
+			#fefdfb 40%,
+			#eee9e2 70%,
+			#cdc5bc 100%
+		);
+
+	border-bottom-right-radius: 5px;
+
+	filter:
+		drop-shadow(
+			-3px 3px 2px
+			rgba(48, 36, 26, .08)
+		);
+}
+
+
+/* HOVER ANIMATION */
+
+@media (hover: hover) and (pointer: fine) {
+
+	html.mtf-blog-archive-page
+	article.blog-single-column--container:hover::before {
+		opacity: 1;
+
+		transform:
+			translate(3px, 3px)
+			scale(1);
+	}
+
+
+	html.mtf-blog-archive-page
+	article.blog-single-column--container:hover::after {
+		opacity: 1;
+		transform: scale(1);
+	}
+
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+html.mtf-blog-archive-page
+article.blog-single-column--container:focus-within::before {
+	opacity: 1;
+
+	transform:
+		translate(3px, 3px)
+		scale(1);
+}
+
+
+html.mtf-blog-archive-page
+article.blog-single-column--container:focus-within::after {
+	opacity: 1;
+	transform: scale(1);
+}
+
+
+html.mtf-blog-archive-page
+.blog-title a:focus-visible,
+
+html.mtf-blog-archive-page
+.mtf-journal-eyebrow a:focus-visible,
+
+html.mtf-blog-archive-page
+.mtf-journal-taxonomy a:focus-visible,
+
+html.mtf-blog-archive-page
+.mtf-journal-read-more:focus-visible {
+	outline: 2px solid #776c5b;
+	outline-offset: 5px;
+}
+
+
+/* =========================================================
+	 SINGLE-ENTRY SERIES STATUS
+
+	 Only appears beneath a tag-filtered archive when the series
+	 currently has one public article. It does not alter the card.
+	 ========================================================= */
+
+html.mtf-blog-archive-page
+.blog-single-column.collection-content-wrapper.mtf-journal-single-entry-series
+.blog-single-column--wrapper {
+	padding-bottom: 0;
+}
+
+
+html.mtf-blog-archive-page
+.mtf-journal-series-status {
+	box-sizing: border-box;
+	width: min(calc(100% - 50px), var(--mtf-journal-list-width));
+	margin: 0 auto 64px;
+	text-align: center;
+}
+
+html.mtf-blog-archive-page
+.mtf-journal-series-status__rule {
+	display: block;
+	width: 46px;
+	height: 1px;
+	margin: 0 auto 18px;
+	background: var(--mtf-journal-line);
+}
+
+html.mtf-blog-archive-page
+.mtf-journal-series-status__text {
+	margin: 0;
+	color: var(--mtf-journal-muted);
+	font-family: var(--mtf-journal-serif);
+	font-size: .92rem;
+	font-weight: 400;
+	line-height: 1.5;
+	letter-spacing: .08em;
+}
+
+
+/* =========================================================
+	 MOBILE
+
+	 Single column at 800px.
+	 No extra excerpt top padding.
+	 ========================================================= */
+
+@media (max-width: 800px) {
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero {
+		min-height: 250px;
+	}
+
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__inner {
+		padding: 44px 24px 42px;
+	}
+
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__eyebrow {
+		gap: 8px;
+		margin-bottom: 15px;
+		font-size: 10px;
+		line-height: 1.3;
+		letter-spacing: .13em;
+		white-space: nowrap;
+	}
+
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__eyebrow > span {
+		white-space: nowrap;
+	}
+
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__eyebrow::after {
+		flex-basis: 48px;
+		min-width: 18px;
+	}
+
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__title {
+		max-width: 100%;
+		font-size: clamp(31px, 8.2vw, 38px);
+		line-height: 1.06;
+		letter-spacing: -.02em;
+	}
+
+
+	html.mtf-blog-archive-page
+	.blog-single-column--wrapper {
+		padding: 0 25px 48px;
+	}
+
+	html.mtf-blog-archive-page
+	.blog-single-column.collection-content-wrapper.mtf-journal-single-entry-series
+	.blog-single-column--wrapper {
+		padding-bottom: 0;
+	}
+
+
+	html.mtf-blog-archive-page
+	.mtf-journal-series-status {
+		width: calc(100% - 50px);
+		margin-top: 0;
+		margin-bottom: 48px;
+	}
+
+	html.mtf-blog-archive-page
+	.mtf-journal-series-status__text {
+		font-size: .86rem;
+		letter-spacing: .055em;
+	}
+
+
+	html.mtf-blog-archive-page
+	.blog-single-column--wrapper
+	> article.blog-single-column--container {
+		padding: 32px 0 22px;
+	}
+
+
+	html.mtf-blog-archive-page
+	article.blog-single-column--container
+	.blog-single-column--text {
+		grid-template-columns:
+			minmax(0, 1fr);
+
+		grid-template-rows:
+			auto auto auto auto;
+
+		gap: 0;
+	}
+
+
+	html.mtf-blog-archive-page
+	.mtf-journal-eyebrow {
+		grid-column: 1;
+		grid-row: 1;
+	}
+
+
+	html.mtf-blog-archive-page
+	article.blog-single-column--container
+	.blog-title {
+		grid-column: 1;
+		grid-row: 2;
+	}
+
+
+	html.mtf-blog-archive-page
+	.mtf-journal-taxonomy {
+		grid-column: 1;
+		grid-row: 3;
+
+		margin-bottom: 22px;
+	}
+
+
+	html.mtf-blog-archive-page
+	article.blog-single-column--container
+	.blog-excerpt {
+		grid-column: 1;
+		grid-row: 4;
+
+		padding: 0 15px 0 0;
+	}
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+	html.mtf-blog-archive-page
+	article.blog-single-column--container::before,
+
+	html.mtf-blog-archive-page
+	article.blog-single-column--container::after,
+
+	html.mtf-blog-archive-page
+	.mtf-journal-read-more,
+
+	html.mtf-blog-archive-page
+	.mtf-journal-eyebrow a,
+
+	html.mtf-blog-archive-page
+	.mtf-journal-taxonomy a {
+		transition: none;
+	}
+
+}
+
+
+@media (max-width: 390px) {
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__inner {
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__eyebrow {
+		gap: 7px;
+		font-size: 9.5px;
+		letter-spacing: .105em;
+	}
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__eyebrow::after {
+		flex-basis: 30px;
+		min-width: 10px;
+	}
+
+	:is(html.mtf-blog-archive-page, html.mtf-editorial-blog)
+	.mtf-journal-hero__title {
+		font-size: clamp(29px, 8vw, 34px);
+	}
+}
+
+/* =========================================================
+   JOURNAL ARCHIVE — SQUARESPACE BLOG LIST COMPATIBILITY
+   November 2026: Squarespace's component-specific selectors
+   were outranking this archive's presentation rules. Its
+   --blog-text-content-width: 50% also narrowed the ENTIRE
+   editorial grid, instead of each internal column.
+
+   Restore the original editorial layout without modifying
+   native Squarespace settings or using !important.
+   Scoped to archive, category, tag, and pagination pages
+   carrying the mtf-blog-archive-page class.
+   ========================================================= */
+
+/* Restore full-width article rows, without native flex layout. */
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+.blog-single-column--wrapper > article.blog-single-column--container {
+  display: block;
+  width: 100%;
+  max-width: none;
+}
+
+/* CRITICAL: Squarespace sets --blog-text-content-width: 50%.
+   The outer grid must be 100%; its own grid columns divide it. */
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+article.blog-single-column--container .blog-single-column--text {
+  display: grid;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Restore the excerpt column and its custom CTA alignment. */
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+article.blog-single-column--container .blog-excerpt {
+  display: flex;
+}
+
+/* Hide native metadata and extra CTAs; custom replacements remain. */
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+article.blog-single-column--container .blog-meta-section,
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+article.blog-single-column--container .blog-more-link,
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+article.blog-single-column--container .blog-read-more {
+  display: none;
+}
+
+/* Text-only rows must not reserve space for images or spacers. */
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+article.blog-single-column--container > div:has(> .image-wrapper),
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+article.blog-single-column--container > .image-wrapper,
+html.mtf-blog-archive-page
+.cdk-section[data-definition-name="website.components.blogList"]
+.blog-list.blog-single-column
+article.blog-single-column--container > .blog-article-spacer {
+  display: none;
+}
+
+
+/* =========================================================
+   JOURNAL LANDING — CURATED /journal INDEX ONLY
+
+   No changes to category/tag/paginated archive pages or posts.
+   Native Squarespace article cards are retained as a no-JS
+   fallback; hide them ONLY after the index has been built.
+   ========================================================= */
+
+html.mtf-blog-archive-page.mtf-journal-landing-ready
+.blog-single-column.collection-content-wrapper
+> .blog-single-column--wrapper {
+  display: none;
+}
+
+html.mtf-blog-archive-page.mtf-journal-landing-ready
+.blog-single-column.collection-content-wrapper {
+  min-height: 0;
+  padding-bottom: 0;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 58px clamp(24px, 3vw, 42px) 76px;
+  color: var(--mtf-journal-ink, #202020);
+  font-family: var(--mtf-journal-sans, Arial, Helvetica, sans-serif);
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__section {
+  padding: 0;
+  margin: 0 0 74px;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__section:last-child {
+  margin-bottom: 0;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__section-heading {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0 0 23px;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__heading {
+  flex: none;
+  margin: 0;
+  padding: 0;
+  color: #926a44;
+  font-family: var(--mtf-journal-sans, Arial, Helvetica, sans-serif);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__heading-rule {
+  flex: 1;
+  height: 1px;
+  min-width: 0;
+  background: rgba(114, 99, 83, .28);
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__description {
+  margin: -5px 0 25px;
+  color: #636269;
+  font-family: var(--mtf-journal-serif, Georgia, serif);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-list,
+html.mtf-blog-archive-page .mtf-journal-index__link-list,
+html.mtf-blog-archive-page .mtf-journal-index__archive-list {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-item,
+html.mtf-blog-archive-page .mtf-journal-index__link-item,
+html.mtf-blog-archive-page .mtf-journal-index__archive-item {
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--mtf-journal-line, rgba(32,32,32,.17));
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-item:first-child,
+html.mtf-blog-archive-page .mtf-journal-index__link-item:first-child,
+html.mtf-blog-archive-page .mtf-journal-index__archive-item:first-child {
+  border-top: 1px solid var(--mtf-journal-line, rgba(32,32,32,.17));
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-link,
+html.mtf-blog-archive-page .mtf-journal-index__link-row,
+html.mtf-blog-archive-page .mtf-journal-index__archive-link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  color: var(--mtf-journal-ink, #202020);
+  text-decoration: none;
+  transition: background-color .18s ease, color .18s ease;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-link {
+  min-height: 126px;
+  padding: 23px 56px 24px 0;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-category {
+  display: block;
+  margin: 0 0 6px;
+  font-size: 10px;
+  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-title {
+  display: block;
+  font-family: var(--mtf-journal-serif, Georgia, serif);
+  font-size: clamp(25px, 2.25vw, 31px);
+  line-height: 1.16;
+  font-weight: 400;
+  letter-spacing: -.027em;
+  text-transform: none;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-series {
+  display: block;
+  margin: 10px 0 0;
+  color: var(--mtf-journal-muted, #65666b);
+  font-size: 10px;
+  line-height: 1.55;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__link-row {
+  min-height: 71px;
+  padding: 18px 52px 18px 0;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__link-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 5px;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__link-title {
+  font-family: var(--mtf-journal-serif, Georgia, serif);
+  font-size: clamp(22px, 2vw, 27px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.022em;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__link-description {
+  max-width: 720px;
+  color: var(--mtf-journal-muted, #65666b);
+  font-family: var(--mtf-journal-sans, Arial, sans-serif);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__section--series
+.mtf-journal-index__link-row {
+  min-height: 92px;
+  padding-top: 19px;
+  padding-bottom: 19px;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__archive-link {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 66px;
+  padding: 14px 50px 14px 0;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__archive-title {
+  flex: 1;
+  font-family: var(--mtf-journal-serif, Georgia, serif);
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__archive-category {
+  flex: 0 0 auto;
+  max-width: 190px;
+  color: var(--mtf-journal-muted, #65666b);
+  font-family: var(--mtf-journal-sans, Arial, sans-serif);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .1em;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__arrow {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  color: #77716d;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1;
+  transition: transform .18s ease, color .18s ease;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-link:hover .mtf-journal-index__arrow,
+html.mtf-blog-archive-page .mtf-journal-index__link-row:hover .mtf-journal-index__arrow,
+html.mtf-blog-archive-page .mtf-journal-index__archive-link:hover .mtf-journal-index__arrow {
+  color: #926a44;
+  transform: translate(4px, -50%);
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__recent-link:focus-visible,
+html.mtf-blog-archive-page .mtf-journal-index__link-row:focus-visible,
+html.mtf-blog-archive-page .mtf-journal-index__archive-link:focus-visible,
+html.mtf-blog-archive-page .mtf-journal-index__more:focus-visible {
+  outline: 2px solid #926a44;
+  outline-offset: 5px;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__archive-item[hidden],
+html.mtf-blog-archive-page .mtf-journal-index__link-item[hidden] {
+  display: none;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  margin: 24px 0 0;
+  padding: 10px 20px;
+  border: 1px solid rgba(32,32,32,.35);
+  background: transparent;
+  color: var(--mtf-journal-ink, #202020);
+  font-family: var(--mtf-journal-sans, Arial, sans-serif);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background .18s ease, color .18s ease;
+}
+
+html.mtf-blog-archive-page .mtf-journal-index__more:hover {
+  background: #202020;
+  color: #fff;
+}
+
+/* Squarespace controls the older/newer post links, when present. */
+html.mtf-blog-archive-page.mtf-journal-landing-ready .blog-list-pagination,
+html.mtf-blog-archive-page.mtf-journal-landing-ready .blog-pagination {
+  box-sizing: border-box;
+  max-width: 1000px;
+  margin: 0 auto 54px;
+  padding-inline: clamp(24px, 3vw, 42px);
+}
+
+@media (max-width: 800px) {
+  html.mtf-blog-archive-page .mtf-journal-index {
+    padding: 40px 25px 62px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__section {
+    margin-bottom: 58px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__recent-link {
+    min-height: 112px;
+    padding-right: 40px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__link-row {
+    padding-right: 42px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__archive-link {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-right: 38px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__archive-category {
+    text-align: left;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  html.mtf-blog-archive-page .mtf-journal-index {
+    padding: 36px 22px 55px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__section-heading {
+    gap: 13px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__heading {
+    font-size: 11px;
+    letter-spacing: .15em;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__recent-title {
+    font-size: 25px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__link-title {
+    font-size: 23px;
+  }
+  html.mtf-blog-archive-page .mtf-journal-index__description {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.mtf-blog-archive-page .mtf-journal-index__recent-link,
+  html.mtf-blog-archive-page .mtf-journal-index__link-row,
+  html.mtf-blog-archive-page .mtf-journal-index__archive-link,
+  html.mtf-blog-archive-page .mtf-journal-index__arrow,
+  html.mtf-blog-archive-page .mtf-journal-index__more {
+    transition: none;
+  }
+}
+
+
+/* ==================================================
+   SOURCE: css/journal-editorial.css
+   ================================================== */
+
+
+/* =========================================================
+	 MARK THOMAS FILMS — EDITORIAL BLOG
+
+	 Individual /journal/ article pages only.
+
+	 The mtf-editorial-blog class is added to <html>
+	 by our early Squarespace header script.
+
+	 ========================================================= */
+
+
+/* =========================================================
+	 VARIABLES
+	 ========================================================= */
+
+html.mtf-editorial-blog {
+	--mtf-blog-paper: #f5f2ec;
+	--mtf-blog-ink: #202020;
+	--mtf-blog-rule: rgba(0, 0, 0, .17);
+	--mtf-blog-reading-width: 760px;
+}
+
+
+/* =========================================================
+	 PAGE BACKGROUND
+
+	 Cover Squarespace's actual section background as
+	 well as the article's internal containers.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column,
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column
+main#page,
+
+html.mtf-editorial-blog
+section.page-section.collection-type-blog-single-column,
+
+html.mtf-editorial-blog
+section.page-section.collection-type-blog-single-column
+> .section-border,
+
+html.mtf-editorial-blog
+section.page-section.collection-type-blog-single-column
+> .section-border > .section-background,
+
+html.mtf-editorial-blog
+section.page-section.collection-type-blog-single-column
+> .content-wrapper,
+
+html.mtf-editorial-blog
+section.page-section.collection-type-blog-single-column
+> .content-wrapper > .content,
+
+html.mtf-editorial-blog
+.blog-item-wrapper,
+
+html.mtf-editorial-blog
+.blog-item-inner-wrapper,
+
+html.mtf-editorial-blog
+.blog-item-content-wrapper,
+
+html.mtf-editorial-blog
+.blog-item-content {
+	background-color: var(--mtf-blog-paper);
+}
+
+
+/* Remove unnecessary space below the article section. */
+
+html.mtf-editorial-blog
+section.page-section.collection-type-blog-single-column {
+	padding-bottom: 0;
+	margin-bottom: 0;
+	min-height: 0;
+}
+
+html.mtf-editorial-blog
+section.page-section.collection-type-blog-single-column
+> .content-wrapper {
+	padding-bottom: 0;
+}
+
+
+/* =========================================================
+	 ARTICLE CONTAINERS
+
+	 One outer container and one centered reading column.
+
+	 Squarespace's intermediate article element must not
+	 impose an additional, narrower content width.
+	 ========================================================= */
+
+html.mtf-editorial-blog .blog-item-wrapper {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 0 24px 42px;
+}
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column
+.blog-item-wrapper > article {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+}
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column
+.blog-item-inner-wrapper {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: var(--mtf-blog-reading-width);
+	margin: 0 auto;
+	padding: 0;
+}
+
+html.mtf-editorial-blog .blog-item-content-wrapper,
+html.mtf-editorial-blog .blog-item-content {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+}
+
+
+/* =========================================================
+	 BREADCRUMB SPACE + ARTICLE GAP
+
+	 The shared visual treatment lives in components.css.
+	 Journal keeps only its page-specific reserved space and
+	 32px handoff into the article header.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-wrapper:not(
+	:has(> .mtf-breadcrumbs)
+)::before {
+	content: '';
+	position: relative;
+	left: 50%;
+	display: block;
+	box-sizing: border-box;
+	width: 100vw;
+	min-height: 36px;
+	margin: 0 0 32px;
+	background: #373737;
+	transform: translateX(-50%);
+}
+
+html.mtf-editorial-blog
+.blog-item-wrapper
+> .mtf-breadcrumbs {
+	margin-bottom: 32px;
+}
+
+
+/* =========================================================
+	 ARTICLE HEADER
+
+	 The actual Squarespace template uses
+	 .blog-item-top-wrapper, not .blog-item-header.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column
+.blog-item-top-wrapper {
+	box-sizing: border-box;
+	width: 100%;
+
+	margin: 0 0 20px;
+	padding: 0 0 20px;
+
+	border-bottom: 1px solid var(--mtf-blog-rule);
+
+	text-align: center;
+}
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column
+.blog-item-title {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+}
+
+
+/* =========================================================
+	 ARTICLE H1
+
+	 Target Squarespace's complete native H1 selector.
+	 Maximum desktop size: 3rem / approximately 48px.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column
+.blog-item-top-wrapper
+.blog-item-title > h1.entry-title.entry-title--large {
+	width: 100%;
+	max-width: none;
+	margin: 0 auto;
+
+	color: var(--mtf-blog-ink);
+
+	font-family: Georgia, 'Times New Roman', serif;
+	font-weight: 400;
+	line-height: 1.14;
+	letter-spacing: -.025em;
+
+	text-align: center;
+	text-transform: none;
+}
+
+
+/* =========================================================
+	 POST DATE AND AUTHOR
+	 ========================================================= */
+
+html.mtf-editorial-blog .blog-item-meta-wrapper,
+html.mtf-editorial-blog .blog-meta-item {
+	color: #444;
+
+	font-size: .69rem;
+	line-height: 1.5;
+	letter-spacing: .12em;
+
+	text-align: center;
+	text-transform: uppercase;
+}
+
+
+/* =========================================================
+	 ARTICLE BODY
+
+	 Eliminate competing width restrictions inside
+	 Squarespace's individual text blocks.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-html,
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-html .sqs-block-content,
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-html .sqs-html-content {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	margin-inline: 0;
+}
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block {
+	padding-top: 4px;
+	padding-bottom: 4px;
+}
+
+
+/* =========================================================
+	 PARAGRAPHS
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-html p {
+	margin: 0 0 18px;
+
+	color: var(--mtf-blog-ink);
+
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: 1.125rem;
+	line-height: 1.68;
+	letter-spacing: 0;
+}
+
+
+/* =========================================================
+	 OPENING EDITORIAL EYEBROW
+
+	 The opening label in Mark's existing article is a
+	 Squarespace text paragraph, not a native H2.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-content
+.sqs-block-html:first-child
+.sqs-html-content > p.sqsrte-large:first-child {
+	margin: 0;
+
+	font-family: inherit;
+	font-size: .78rem;
+	font-weight: 500;
+	line-height: 1.5;
+	letter-spacing: .16em;
+
+	text-align: center;
+	text-transform: uppercase;
+}
+
+
+/* =========================================================
+	 ARTICLE HEADINGS
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-html h2 {
+	margin: 48px 0 20px;
+	padding-top: 32px;
+
+	border-top: 1px solid var(--mtf-blog-rule);
+
+	color: var(--mtf-blog-ink);
+
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: clamp(1.65rem, 2.6vw, 1.9rem);
+	font-weight: 400;
+	line-height: 1.2;
+
+	text-transform: none;
+}
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-html h3 {
+	margin: 32px 0 16px;
+
+	color: var(--mtf-blog-ink);
+
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: 1.45rem;
+	font-weight: 400;
+	line-height: 1.3;
+
+	text-transform: none;
+}
+
+
+/* =========================================================
+	 PULL QUOTES
+
+	 Squarespace's current Quote Blocks contain text
+	 directly inside blockquote rather than necessarily
+	 wrapping the text in paragraph elements.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-quote {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+
+	margin: 38px auto;
+
+	/* Necessary to override Squarespace's individual
+		 block-ID padding rule. */
+	padding: 0 !important;
+}
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-quote figure {
+	margin: 0;
+	padding: 0;
+}
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-quote blockquote {
+	box-sizing: border-box;
+	width: 100%;
+	margin: 0;
+
+	padding: 26px 16px;
+
+	border-block: 1px solid var(--mtf-blog-rule);
+	border-inline: 0;
+
+	color: var(--mtf-blog-ink);
+
+	font-family: Georgia, 'Times New Roman', serif;
+	font-size: clamp(1.3rem, 2.7vw, 1.8rem);
+	font-weight: 400;
+	font-style: italic;
+	line-height: 1.4;
+
+	text-align: center;
+	quotes: none;
+}
+
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-quote blockquote::before,
+html.mtf-editorial-blog
+.blog-item-content .sqs-block-quote blockquote::after {
+	content: none;
+}
+
+
+/* =========================================================
+	 NATIVE POST TAGS
+
+	 Series identity already appears in the hero, breadcrumbs,
+	 article header and related content. The native Squarespace
+	 tag row at the bottom of individual Journal entries adds no
+	 useful information, so keep it out of the reading experience.
+	 ========================================================= */
+
+html.mtf-editorial-blog .blog-meta-item--tags {
+	display: none;
+}
+
+
+/* =========================================================
+	 ARTICLE LINKS
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-content a {
+	color: inherit;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 4px;
+}
+
+
+/* =========================================================
+	 REMOVE OLD BLOG PAGINATION
+
+	 Our three-card article recommendations replace the
+	 native previous/next pagination.
+	 ========================================================= */
+
+html.mtf-editorial-blog #itemPagination,
+html.mtf-editorial-blog .item-pagination {
+	display: none;
+}
+
+
+/* =========================================================
+	 EMPTY COMMENTS
+
+	 Hide an empty native comments pane.
+	 Do not hide comments when actual content exists.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-comments:has(
+	#blogItemCommentsContent:not(:has(*))
+) {
+	display: none;
+}
+
+
+/* =========================================================
+	 MOBILE
+	 ========================================================= */
+
+@media (max-width: 767px) {
+
+	html.mtf-editorial-blog
+	.blog-item-wrapper {
+		padding: 0 18px 30px;
+	}
+
+	/* Breadcrumb-to-article spacing. Shared bar styling is in components.css. */
+
+	html.mtf-editorial-blog
+	.blog-item-wrapper:not(
+		:has(> .mtf-breadcrumbs)
+	)::before,
+	html.mtf-editorial-blog
+	.blog-item-wrapper
+	> .mtf-breadcrumbs {
+		margin-bottom: 28px;
+	}
+
+	/* Header */
+
+	html.mtf-editorial-blog
+	body.collection-type-blog-single-column
+	.blog-item-top-wrapper {
+		margin-bottom: 26px;
+		padding-bottom: 22px;
+	}
+
+	/* Reading typography */
+
+	html.mtf-editorial-blog
+	.blog-item-content .sqs-block-html p {
+		font-size: 1.0625rem;
+		line-height: 1.65;
+	}
+
+	html.mtf-editorial-blog
+	.blog-item-content .sqs-block-html h2 {
+		margin-top: 38px;
+		padding-top: 26px;
+	}
+
+}
+
+
+/* =========================================================
+	 REDUCED MOTION
+	 ========================================================= */
+
+
+
+
+
+
+
+/* =========================================================
+	 MARK THOMAS FILMS
+	 SEMANTIC EDITORIAL ARTICLE SYSTEM
+
+	 Authored Journal HTML needs only one class:
+	 <article class="mtf-editorial-article">.
+
+	 Everything inside is styled by semantic HTML element so
+	 Mark / an AI authoring agent never has to know presentation
+	 classes. These selectors intentionally do NOT depend on the
+	 html.mtf-editorial-blog page class, which allows the same
+	 presentation to appear inside the Squarespace editor preview.
+	 ========================================================= */
+
+
+/* =========================================================
+	 CODE BLOCK + ARTICLE FOUNDATION
+	 ========================================================= */
+
+.sqs-block-code:has(.mtf-editorial-article) {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	padding-top: 4px;
+	padding-bottom: 4px;
+}
+
+.sqs-block-code:has(.mtf-editorial-article)
+> .sqs-block-content,
+.sqs-block-code:has(.mtf-editorial-article)
+.sqs-code-container {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+}
+
+.mtf-editorial-article {
+	--mtf-editorial-paper: var(--mtf-blog-paper, #f5f2ec);
+	--mtf-editorial-ink: var(--mtf-blog-ink, #202020);
+	--mtf-editorial-rule: var(--mtf-blog-rule, rgba(0, 0, 0, .17));
+	--mtf-editorial-muted: rgba(32, 32, 32, .62);
+	--mtf-editorial-highlight: rgba(194, 183, 158, .34);
+	--mtf-editorial-underline: rgba(32, 32, 32, .20);
+	--mtf-editorial-link-underline: rgba(32, 32, 32, .38);
+
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 760px;
+	margin: 0 auto;
+	padding: 0;
+
+	color: var(--mtf-editorial-ink);
+}
+
+
+/* =========================================================
+	 BODY COPY
+	 ========================================================= */
+
+.mtf-editorial-article > p {
+	margin: 0 0 18px;
+	padding: 0;
+
+	color: inherit;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1.125rem;
+	font-weight: 400;
+	font-style: normal;
+	line-height: 1.68;
+	letter-spacing: 0;
+	text-align: left;
+}
+
+
+/* =========================================================
+	 H2 — MAJOR ARTICLE DIVISION
+	 ========================================================= */
+
+.mtf-editorial-article h2 {
+	clear: both;
+	display: flex;
+	align-items: center;
+	gap: 18px;
+
+	margin: 52px 0 22px;
+	padding: 0;
+	border: 0;
+
+	color: inherit;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(1.7rem, 3vw, 2rem);
+	font-weight: 400;
+	font-style: normal;
+	line-height: 1.2;
+	letter-spacing: -.018em;
+	text-align: center;
+	text-transform: none;
+}
+
+.mtf-editorial-article h2::before,
+.mtf-editorial-article h2::after {
+	content: "";
+	display: block;
+	flex: 1 1 auto;
+	min-width: 36px;
+	height: 1px;
+	background: currentColor;
+	opacity: .17;
+}
+
+
+/* =========================================================
+	 H3 — STANDARD SECTION HEADING
+	 ========================================================= */
+
+.mtf-editorial-article h3 {
+	clear: both;
+	display: flex;
+	align-items: center;
+	gap: 18px;
+
+	margin: 36px 0 17px;
+	padding: 0;
+	border: 0;
+
+	color: inherit;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1.42rem;
+	font-weight: 400;
+	font-style: normal;
+	line-height: 1.3;
+	letter-spacing: -.008em;
+	text-align: left;
+	text-transform: none;
+}
+
+.mtf-editorial-article h3::after {
+	content: "";
+	display: block;
+	flex: 1 1 auto;
+	min-width: 32px;
+	height: 1px;
+	background: currentColor;
+	opacity: .17;
+}
+
+
+/* =========================================================
+	 H4 — SMALL SUPPORTING SUBSECTION
+	 ========================================================= */
+
+.mtf-editorial-article h4 {
+	clear: both;
+	margin: 30px 0 12px;
+	padding: 0;
+
+	color: inherit;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .72rem;
+	font-weight: 600;
+	font-style: normal;
+	line-height: 1.4;
+	letter-spacing: .17em;
+	text-align: left;
+	text-transform: uppercase;
+}
+
+
+/* =========================================================
+	 BLOCKQUOTE — FULL-WIDTH FEATURE QUOTATION
+	 ========================================================= */
+
+.mtf-editorial-article blockquote {
+	clear: both;
+	position: relative;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+
+	margin: 42px auto;
+	padding: 38px 64px 34px;
+
+	border-top: 1px solid var(--mtf-editorial-rule);
+	border-bottom: 1px solid var(--mtf-editorial-rule);
+	border-left: 0;
+	border-right: 0;
+
+	color: inherit;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(1.35rem, 2.7vw, 1.8rem);
+	font-weight: 400;
+	font-style: italic;
+	line-height: 1.42;
+	letter-spacing: 0;
+	text-align: center;
+	quotes: none;
+}
+
+.mtf-editorial-article blockquote::before,
+.mtf-editorial-article blockquote::after {
+	position: absolute;
+
+	color: currentColor;
+	opacity: .17;
+
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 4.6rem;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 1;
+
+	pointer-events: none;
+}
+
+.mtf-editorial-article blockquote::before {
+	content: "“";
+	top: 18px;
+	left: 18px;
+}
+
+.mtf-editorial-article blockquote::after {
+	content: "”";
+	right: 18px;
+	bottom: -2px;
+}
+
+.mtf-editorial-article blockquote > p {
+	margin: 0;
+	padding: 0;
+	color: inherit;
+	font: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	text-align: inherit;
+}
+
+
+/* =========================================================
+	 ASIDE — RIGHT-SIDE EDITORIAL PULL QUOTE
+	 ========================================================= */
+
+.mtf-editorial-article aside {
+	position: relative;
+	box-sizing: border-box;
+	float: right;
+	width: 47%;
+
+	margin: .35em 0 1.35em 2.1em;
+	padding: 24px 0 4px 26px;
+
+	color: var(--mtf-editorial-muted);
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+	font-weight: 400;
+	font-style: italic;
+	line-height: 1.42;
+	letter-spacing: 0;
+	text-align: right;
+}
+
+.mtf-editorial-article aside::before {
+	content: "“";
+	position: absolute;
+	top: -10px;
+	left: 3px;
+
+	color: currentColor;
+	opacity: .16;
+
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 5.4rem;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 1;
+	pointer-events: none;
+}
+
+.mtf-editorial-article aside > p {
+	margin: 0;
+	padding: 0;
+	color: inherit;
+	font: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	text-align: inherit;
+}
+
+
+/* =========================================================
+	 LISTS — INCLUDING THREE-LEVEL NESTING
+	 ========================================================= */
+
+.mtf-editorial-article ul,
+.mtf-editorial-article ol {
+	clear: both;
+	margin: 10px 0 28px;
+	padding-left: 1.55em;
+
+	color: inherit;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.68;
+}
+
+.mtf-editorial-article li {
+	margin: 0 0 8px;
+	padding-left: .28em;
+}
+
+.mtf-editorial-article li > ul,
+.mtf-editorial-article li > ol {
+	clear: none;
+	margin-top: 8px;
+	margin-bottom: 10px;
+	padding-left: 1.55em;
+	font-size: 1em;
+}
+
+.mtf-editorial-article ul {
+	list-style-type: disc;
+}
+
+.mtf-editorial-article ul ul {
+	list-style-type: circle;
+}
+
+.mtf-editorial-article ul ul ul {
+	list-style-type: square;
+}
+
+.mtf-editorial-article ol {
+	list-style-type: decimal;
+}
+
+.mtf-editorial-article ol ol {
+	list-style-type: lower-alpha;
+}
+
+.mtf-editorial-article ol ol ol {
+	list-style-type: lower-roman;
+}
+
+.mtf-editorial-article li::marker {
+	color: rgba(32, 32, 32, .52);
+}
+
+.mtf-editorial-article li li::marker {
+	color: rgba(32, 32, 32, .40);
+}
+
+.mtf-editorial-article li li li::marker {
+	color: rgba(32, 32, 32, .30);
+}
+
+.mtf-editorial-article li li {
+	margin-bottom: 6px;
+}
+
+.mtf-editorial-article li li li {
+	margin-bottom: 5px;
+}
+
+
+/* =========================================================
+	 INLINE EMPHASIS
+	 ========================================================= */
+
+.mtf-editorial-article strong {
+	font-weight: 600;
+}
+
+.mtf-editorial-article em {
+	font-style: italic;
+}
+
+/* Thin, restrained highlighter swipe (reference option A). */
+.mtf-editorial-article mark {
+	padding: 0 .08em;
+	color: inherit;
+	background-color: transparent;
+	background-image: linear-gradient(
+		var(--mtf-editorial-highlight),
+		var(--mtf-editorial-highlight)
+	);
+	background-repeat: no-repeat;
+	background-position: 0 88%;
+	background-size: 100% 34%;
+	box-decoration-break: clone;
+	-webkit-box-decoration-break: clone;
+}
+
+/* Quiet editorial underline: lighter than links, with descender gaps. */
+.mtf-editorial-article u {
+	padding: 0;
+	color: inherit;
+	background: none;
+	text-decoration-line: underline;
+	text-decoration-style: solid;
+	text-decoration-color: var(--mtf-editorial-underline);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 3px;
+	text-decoration-skip-ink: auto;
+	-webkit-text-decoration-skip: ink;
+	text-shadow: none;
+}
+
+.mtf-editorial-article q {
+	font-style: italic;
+}
+
+
+/* =========================================================
+	 LINKS
+	 ========================================================= */
+
+.mtf-editorial-article a {
+	color: inherit;
+	text-decoration-line: underline;
+	text-decoration-thickness: 1px;
+	text-decoration-color: var(--mtf-editorial-link-underline);
+	text-underline-offset: 4px;
+	transition: text-decoration-color 160ms ease, opacity 160ms ease;
+}
+
+.mtf-editorial-article a:hover {
+	text-decoration-color: currentColor;
+}
+
+.mtf-editorial-article a:focus-visible {
+	outline: 1px solid currentColor;
+	outline-offset: 4px;
+}
+
+
+/* =========================================================
+	 SMALL / NOTE TEXT
+	 ========================================================= */
+
+.mtf-editorial-article small {
+	color: var(--mtf-editorial-muted);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .78rem;
+	line-height: 1.55;
+	letter-spacing: .01em;
+}
+
+
+/* =========================================================
+	 EDITORIAL PAUSE
+	 ========================================================= */
+
+.mtf-editorial-article hr {
+	clear: both;
+	width: 72px;
+	height: 1px;
+	margin: 48px auto;
+	border: 0;
+	background: currentColor;
+	opacity: .22;
+}
+
+
+/* =========================================================
+	 FIGURES / CAPTIONS
+	 ========================================================= */
+
+.mtf-editorial-article figure {
+	clear: both;
+	margin: 38px 0;
+}
+
+.mtf-editorial-article figure img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.mtf-editorial-article figcaption {
+	max-width: 90%;
+	margin: 10px auto 0;
+
+	color: var(--mtf-editorial-muted);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .72rem;
+	line-height: 1.5;
+	letter-spacing: .04em;
+	text-align: center;
+}
+
+
+/* =========================================================
+	 JOURNAL TEMPLATE — VISUAL REFERENCE SCAFFOLDING
+
+	 These attributes exist only on the INTERNAL formatting
+	 reference page. They make examples easy to scan in both
+	 the Squarespace editor and the published direct URL.
+	 They are documentation UI, not article-authoring markup.
+	 ========================================================= */
+
+.mtf-editorial-article[data-mtf-template="true"] {
+	max-width: 760px;
+}
+
+.mtf-editorial-article [data-mtf-template-intro] {
+	box-sizing: border-box;
+	margin: 0 0 54px;
+	padding: 26px 28px 28px;
+	border: 1px solid rgba(32, 32, 32, .12);
+	background: rgba(32, 32, 32, .025);
+}
+
+.mtf-editorial-article [data-mtf-template-kicker] {
+	margin: 0 0 8px;
+	color: rgba(32, 32, 32, .52);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .64rem;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: .17em;
+	text-transform: uppercase;
+}
+
+.mtf-editorial-article [data-mtf-template-intro] h1 {
+	margin: 0 0 10px;
+	color: inherit;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(1.8rem, 3.4vw, 2.35rem);
+	font-weight: 400;
+	line-height: 1.15;
+	letter-spacing: -.02em;
+}
+
+.mtf-editorial-article [data-mtf-template-intro] p:not([data-mtf-template-kicker]) {
+	margin: 0;
+	color: rgba(32, 32, 32, .68);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .84rem;
+	line-height: 1.6;
+}
+
+.mtf-editorial-article section[data-mtf-example] {
+	clear: both;
+	position: relative;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 38px 0 44px;
+	border-top: 1px solid rgba(32, 32, 32, .12);
+}
+
+.mtf-editorial-article section[data-mtf-example]::before {
+	content: attr(data-mtf-example);
+	display: block;
+	width: 100%;
+	margin: 0 0 24px;
+	padding: 0;
+	color: rgba(32, 32, 32, .52);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .62rem;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: .17em;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+/* The reference section already supplies vertical spacing; avoid stacking
+   each heading's normal article top margin on top of the demo label gap. */
+.mtf-editorial-article[data-mtf-template="true"]
+[data-mtf-demo] > h2,
+.mtf-editorial-article[data-mtf-template="true"]
+[data-mtf-demo] > h3,
+.mtf-editorial-article[data-mtf-template="true"]
+[data-mtf-demo] > h4 {
+	margin-top: 0;
+}
+
+.mtf-editorial-article [data-mtf-demo] {
+	clear: both;
+	margin: 0;
+}
+
+.mtf-editorial-article [data-mtf-demo]::after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+/* Paragraph demos are nested inside documentation sections, so repeat
+	 the article paragraph treatment here without changing real article DOM. */
+.mtf-editorial-article [data-mtf-demo] > p {
+	margin: 0 0 18px;
+	padding: 0;
+	color: inherit;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1.125rem;
+	font-weight: 400;
+	font-style: normal;
+	line-height: 1.68;
+	letter-spacing: 0;
+	text-align: left;
+}
+
+.mtf-editorial-article [data-mtf-explanation] {
+	clear: both;
+	box-sizing: border-box;
+	margin: 24px 0 0;
+	padding: 15px 17px 16px 19px;
+	border-left: 2px solid rgba(32, 32, 32, .18);
+	background: rgba(32, 32, 32, .035);
+}
+
+.mtf-editorial-article [data-mtf-explanation]::before {
+	content: "EXPLANATION";
+	display: block;
+	margin: 0 0 7px;
+	color: rgba(32, 32, 32, .44);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .58rem;
+	font-weight: 700;
+	line-height: 1.4;
+	letter-spacing: .15em;
+	text-transform: uppercase;
+}
+
+.mtf-editorial-article [data-mtf-explanation] p {
+	margin: 0 0 7px;
+	color: rgba(32, 32, 32, .68);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .78rem;
+	font-weight: 400;
+	font-style: normal;
+	line-height: 1.55;
+	letter-spacing: 0;
+}
+
+.mtf-editorial-article [data-mtf-explanation] p:last-child {
+	margin-bottom: 0;
+}
+
+.mtf-editorial-article [data-mtf-explanation] strong {
+	font-weight: 700;
+}
+
+.mtf-editorial-article [data-mtf-explanation] code {
+	padding: .08em .28em;
+	border-radius: 2px;
+	background: rgba(32, 32, 32, .06);
+	color: rgba(32, 32, 32, .78);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+	font-size: .92em;
+}
+
+.mtf-editorial-article [data-mtf-template-media] {
+	display: grid;
+	place-items: center;
+	min-height: 220px;
+	background: rgba(32, 32, 32, .055);
+	color: rgba(32, 32, 32, .42);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: .64rem;
+	font-weight: 600;
+	letter-spacing: .16em;
+	text-transform: uppercase;
+}
+
+/* INTERNAL utility posts should not expose their reserved category
+	 or native comments UI when viewed directly. */
+html.mtf-journal-internal .blog-meta-item--categories,
+html.mtf-journal-internal .blog-item-comments {
+	display: none;
+}
+
+
+/* =========================================================
+	 LEGACY CUSTOM-HTML COMPATIBILITY
+
+	 Older Journal HTML may still contain these classes. Keep
+	 them working while new authored articles remain class-free
+	 inside .mtf-editorial-article.
+	 ========================================================= */
+
+.mtf-editorial-article > .mtf-editorial-eyebrow {
+	margin: 0 0 34px;
+
+	font-family: inherit;
+	font-size: .75rem;
+	font-weight: 600;
+	line-height: 1.5;
+	letter-spacing: .16em;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+.mtf-editorial-article > .mtf-editorial-pullquote {
+	clear: both;
+	box-sizing: border-box;
+	margin: 42px auto;
+	padding: 38px 64px 34px;
+	border-top: 1px solid var(--mtf-editorial-rule);
+	border-bottom: 1px solid var(--mtf-editorial-rule);
+	text-align: center;
+}
+
+.mtf-editorial-article
+.mtf-editorial-pullquote p {
+	margin: 0;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(1.35rem, 2.7vw, 1.8rem);
+	font-weight: 400;
+	font-style: italic;
+	line-height: 1.42;
+}
+
+.mtf-editorial-article
+.mtf-editorial-series {
+	clear: both;
+	margin: 52px 0 0;
+	padding: 26px 0 0;
+	border-top: 1px solid var(--mtf-editorial-rule);
+	text-align: center;
+}
+
+.mtf-editorial-article
+.mtf-editorial-series h2 {
+	margin: 0 0 10px;
+	padding: 0;
+	border: 0;
+	font-family: inherit;
+	font-size: .78rem;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: .12em;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+.mtf-editorial-article
+.mtf-editorial-series p {
+	max-width: 520px;
+	margin: 0 auto;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1rem;
+	font-style: italic;
+	line-height: 1.6;
+}
+
+
+/* =========================================================
+	 MOBILE
+	 ========================================================= */
+
+@media (max-width: 767px) {
+
+	.mtf-editorial-article > p,
+	.mtf-editorial-article ul,
+	.mtf-editorial-article ol {
+		font-size: 1.0625rem;
+		line-height: 1.65;
+	}
+
+	.mtf-editorial-article h2 {
+		gap: 12px;
+		margin-top: 44px;
+		margin-bottom: 20px;
+		padding: 0;
+	}
+
+	.mtf-editorial-article h2::before,
+	.mtf-editorial-article h2::after {
+		min-width: 20px;
+	}
+
+	.mtf-editorial-article h3 {
+		gap: 12px;
+		margin-top: 30px;
+		margin-bottom: 14px;
+		font-size: 1.32rem;
+	}
+
+	.mtf-editorial-article h4 {
+		margin-top: 26px;
+	}
+
+	.mtf-editorial-article blockquote {
+		margin: 34px auto;
+		padding: 34px 35px 30px;
+		font-size: 1.35rem;
+	}
+
+	.mtf-editorial-article blockquote::before {
+		left: 5px;
+	}
+
+	.mtf-editorial-article blockquote::after {
+		right: 5px;
+	}
+
+	.mtf-editorial-article aside {
+		float: none;
+		width: 88%;
+		margin: 30px 0 32px auto;
+		padding-left: 24px;
+		font-size: 1.3rem;
+	}
+
+	.mtf-editorial-article ul,
+	.mtf-editorial-article ol {
+		padding-left: 1.3em;
+	}
+
+	.mtf-editorial-article li > ul,
+	.mtf-editorial-article li > ol {
+		padding-left: 1.25em;
+	}
+
+	.mtf-editorial-article[data-mtf-template="true"]
+	[data-mtf-template-intro] {
+		margin-bottom: 42px;
+		padding: 22px 20px 23px;
+	}
+
+	.mtf-editorial-article[data-mtf-template="true"]
+	section[data-mtf-example] {
+		padding: 32px 0 38px;
+	}
+
+	.mtf-editorial-article[data-mtf-template="true"]
+	[data-mtf-demo] > p {
+		font-size: 1.0625rem;
+		line-height: 1.65;
+	}
+
+	.mtf-editorial-article[data-mtf-template="true"]
+	[data-mtf-explanation] {
+		margin-top: 20px;
+		padding: 14px 15px 15px 17px;
+	}
+
+	.mtf-editorial-article > .mtf-editorial-eyebrow {
+		margin-bottom: 28px;
+	}
+
+	.mtf-editorial-article
+	.mtf-editorial-series {
+		margin-top: 42px;
+	}
+
+}
+
+
+/* =========================================================
+	 JOURNAL COMMENTS — EDITORIAL TREATMENT
+
+	 Keeps Squarespace's actual comment system and controls,
+	 but replaces the oversized native composer presentation
+	 with a compact editorial invitation. No independent panel
+	 background is introduced; the section inherits the page.
+	 ========================================================= */
+
+html.mtf-editorial-blog
+.mtf-comments-editorial {
+	background: none !important;
+}
+
+
+/* HIDE THE OVERSIZED NATIVE HEADER */
+
+html.mtf-editorial-blog
+.mtf-comments-editorial
+> .header-controls {
+	display: none !important;
+}
+
+
+/* EDITORIAL INTRO */
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__intro {
+	box-sizing: border-box;
+	width: min(1120px, calc(100% - 48px));
+	margin: 0 auto;
+	padding: 28px 0 32px;
+
+	color: inherit;
+	text-align: center;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__title {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+	gap: 28px;
+
+	margin: 0 0 27px;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__title > span {
+	display: block;
+	height: 1px;
+	background: currentColor;
+	opacity: .16;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__title h2 {
+	margin: 0 !important;
+
+	color: inherit;
+
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(2rem, 3vw, 2.75rem);
+	font-weight: 400;
+	line-height: 1;
+	letter-spacing: -.02em;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__bubble {
+	width: 34px;
+	height: 34px;
+	margin: 0 auto 8px;
+
+	color: inherit;
+	opacity: .52;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__bubble svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__prompt {
+	color: inherit;
+
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(1.375rem, 2vw, 1.75rem);
+	font-weight: 400;
+	line-height: 1.25;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__sub {
+	margin: 6px 0 0;
+
+	color: inherit;
+	opacity: .55;
+
+	font-family: inherit;
+	font-size: .875rem;
+	font-weight: 400;
+	line-height: 1.55;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__write {
+	appearance: none;
+
+	margin: 18px 0 0;
+	padding: 12px 27px;
+
+	border: 1px solid currentColor;
+	border-radius: 999px;
+
+	background: none;
+	color: inherit;
+	opacity: .76;
+
+	font-family: inherit;
+	font-size: .6875rem;
+	font-weight: 600;
+	line-height: 1;
+	letter-spacing: .14em;
+	text-transform: uppercase;
+
+	cursor: pointer;
+	transition: opacity 180ms ease;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__write:hover,
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__write:focus-visible {
+	opacity: 1;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__write:focus-visible {
+	outline: 1px solid currentColor;
+	outline-offset: 4px;
+}
+
+
+/* COLLAPSED NATIVE COMPOSER */
+
+html.mtf-editorial-blog
+.mtf-comments-editorial
+> .new-comment-area.top-level-comment-area {
+	display: none !important;
+	padding: 0 !important;
+	border: 0 !important;
+	background: none !important;
+	box-shadow: none !important;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial
+> .new-comment-area.top-level-comment-area
+> .input {
+	background: none !important;
+	box-shadow: none !important;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial
+> .new-comment-area.top-level-comment-area
+.comment-btn-wrapper {
+	display: none !important;
+}
+
+
+/* OPEN NATIVE COMPOSER */
+
+html.mtf-editorial-blog
+.mtf-comments-editorial.mtf-comments-editorial--open
+> .new-comment-area.top-level-comment-area {
+	display: block !important;
+	box-sizing: border-box;
+
+	width: min(1120px, calc(100% - 48px));
+	margin: 0 auto 32px !important;
+
+	background: none !important;
+	box-shadow: none !important;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial.mtf-comments-editorial--open
+> .new-comment-area.top-level-comment-area
+.comment-form {
+	width: 100% !important;
+	margin: 0 !important;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial.mtf-comments-editorial--open
+> .new-comment-area.top-level-comment-area
+textarea.comment-input {
+	box-sizing: border-box !important;
+	width: 100% !important;
+	height: 118px !important;
+	min-height: 118px !important;
+	margin: 0 !important;
+	padding: 16px 18px !important;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial.mtf-comments-editorial--open
+> .new-comment-area.top-level-comment-area
+.comment-btn-wrapper {
+	display: flex !important;
+	justify-content: flex-end;
+	align-items: center;
+	gap: 18px;
+
+	margin-top: 12px;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial.mtf-comments-editorial--open
+.mtf-comments-editorial__write {
+	display: none;
+}
+
+
+/* COMMENT COUNT + NATIVE SORT CONTROL */
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__list-meta {
+	box-sizing: border-box;
+	width: min(1120px, calc(100% - 48px));
+	margin: 0 auto;
+	padding: 18px 0 15px;
+
+	border-top: 1px solid
+		var(--mtf-blog-rule, rgba(0, 0, 0, .17));
+
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 20px;
+
+	color: inherit;
+	opacity: .68;
+
+	font-family: inherit;
+	font-size: .625rem;
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: .16em;
+	text-transform: uppercase;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial__list-meta
+.comment-sort {
+	position: relative;
+	display: inline-flex !important;
+	align-items: center;
+
+	font-family: inherit !important;
+	font-size: inherit !important;
+	font-weight: inherit !important;
+	line-height: inherit !important;
+	letter-spacing: inherit !important;
+	text-transform: uppercase;
+}
+
+
+/* EXISTING COMMENTS */
+
+html.mtf-editorial-blog
+.mtf-comments-editorial
+> .comment-list {
+	box-sizing: border-box;
+	width: min(1120px, calc(100% - 48px));
+	margin-left: auto !important;
+	margin-right: auto !important;
+}
+
+html.mtf-editorial-blog
+.mtf-comments-editorial
+> .comment-list > .comment {
+	padding-top: 24px;
+	padding-bottom: 24px;
+}
+
+
+/* ZERO-COMMENT STATE */
+
+html.mtf-editorial-blog
+.mtf-comments-editorial[data-mtf-comment-count="0"]
+.mtf-comments-editorial__intro {
+	padding-bottom: 24px;
+}
+
+
+/* COMMENTS MOBILE */
+
+@media (max-width: 700px) {
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial__intro,
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial__list-meta,
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial
+	> .comment-list,
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial.mtf-comments-editorial--open
+	> .new-comment-area.top-level-comment-area {
+		width: min(100% - 32px, 1120px);
+	}
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial__intro {
+		padding-top: 22px;
+	}
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial__title {
+		gap: 16px;
+		margin-bottom: 22px;
+	}
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial__title h2 {
+		font-size: 1.875rem;
+	}
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial__prompt {
+		font-size: 1.3125rem;
+	}
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial__sub {
+		font-size: .8125rem;
+	}
+
+}
+
+
+/* COMMENTS REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+	html.mtf-editorial-blog
+	.mtf-comments-editorial__write {
+		transition: none;
+	}
+
+}
+
+
+
+/* ==================================================
+   SOURCE: css/journal-related.css
+   ================================================== */
+
+/* =========================================================
+   MARK THOMAS FILMS — OTHER JOURNAL ARTICLES
+
+   Text-only editorial recommendations. No thumbnails.
+   Equal-height desktop cards with natural-height mobile stacking.
+   ========================================================= */
+
+.mtf-blog-related {
+  position: relative;
+  left: 50%;
+  box-sizing: border-box;
+  width: 100vw;
+  max-width: none;
+  margin: 0 0 0 -50vw;
+  padding: 58px 24px;
+  background: var(--mtf-color-faint, #f2f2f2);
+  color: var(--mtf-section-text, #1b1b1b);
+}
+
+.mtf-blog-related {
+  left: 50%;
+  transform: none;
+}
+
+.mtf-blog-related__inner {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.mtf-blog-related__heading {
+  margin: 0 0 42px;
+  text-align: center;
+}
+
+.mtf-blog-related__eyebrow {
+  display: block;
+  margin: 0 0 8px;
+  font-size: .66rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  opacity: .62;
+}
+
+.mtf-blog-related__title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 2.6vw, 2.35rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  text-transform: none;
+}
+
+
+/* =========================================================
+   GRID + EQUAL HEIGHTS
+   ========================================================= */
+
+.mtf-blog-related__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  align-items: stretch;
+}
+
+.mtf-blog-related__grid[data-count="1"] {
+  grid-template-columns: minmax(0, 560px);
+  justify-content: center;
+}
+
+.mtf-blog-related__grid[data-count="2"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mtf-blog-related__card {
+  display: flex;
+  box-sizing: border-box;
+  min-width: 0;
+  height: 100%;
+  padding: 0 34px;
+}
+
+.mtf-blog-related__card:first-child {
+  padding-left: 0;
+}
+
+.mtf-blog-related__card:last-child {
+  padding-right: 0;
+}
+
+.mtf-blog-related__card + .mtf-blog-related__card {
+  border-left: 1px solid rgba(32, 32, 32, .18);
+}
+
+.mtf-blog-related__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  text-align: left;
+}
+
+
+/* =========================================================
+   CATEGORY + SERIES TAXONOMY
+   ========================================================= */
+
+.mtf-blog-related__taxonomy {
+  margin: 0 0 15px;
+}
+
+.mtf-blog-related__category {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.mtf-blog-related__category::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(32, 32, 32, .28);
+}
+
+.mtf-blog-related__category a,
+.mtf-blog-related__category span {
+  color: #202020;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.mtf-blog-related__series {
+  margin-top: 7px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+
+.mtf-blog-related__series a {
+  color: #9a5718;
+  text-decoration: none;
+}
+
+.mtf-blog-related__series-part {
+  color: #65666b;
+}
+
+.mtf-blog-related__category a:hover,
+.mtf-blog-related__category a:focus-visible,
+.mtf-blog-related__series a:hover,
+.mtf-blog-related__series a:focus-visible {
+  opacity: .62;
+}
+
+
+/* =========================================================
+   ARTICLE CONTENT
+   ========================================================= */
+
+.mtf-blog-related__card-title {
+  margin: 0 0 14px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.3rem, 1.7vw, 1.55rem);
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -.018em;
+  text-transform: none;
+}
+
+.mtf-blog-related__card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.mtf-blog-related__card-title a:hover,
+.mtf-blog-related__card-title a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.mtf-blog-related__excerpt {
+  display: -webkit-box;
+  margin: 0 0 18px;
+  overflow: hidden;
+
+  color: #595a60;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .88rem;
+  line-height: 1.6;
+
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+
+/* =========================================================
+   BOTTOM META / LINK ROW
+   ========================================================= */
+
+.mtf-blog-related__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+
+  margin-top: auto;
+  padding-top: 16px;
+
+  border-top: 1px solid rgba(32, 32, 32, .15);
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+
+.mtf-blog-related__read-time {
+  color: #65666b;
+  white-space: nowrap;
+}
+
+.mtf-blog-related__read-link {
+  color: #202020;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.mtf-blog-related__read-link:hover,
+.mtf-blog-related__read-link:focus-visible {
+  opacity: .62;
+}
+
+
+/* =========================================================
+   VIEW ALL
+   ========================================================= */
+
+.mtf-blog-related__footer {
+  margin-top: 42px;
+  text-align: center;
+}
+
+.mtf-blog-related__all {
+  display: inline-flex;
+  align-items: center;
+  padding: 14px 22px;
+
+  border: 1px solid rgba(32, 32, 32, .55);
+  color: inherit;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .17em;
+  text-decoration: none;
+  text-transform: uppercase;
+
+  transition: opacity 180ms ease;
+}
+
+.mtf-blog-related__all:hover,
+.mtf-blog-related__all:focus-visible {
+  opacity: .62;
+}
+
+.mtf-blog-related a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+  .mtf-blog-related {
+    padding: 42px 18px;
+  }
+
+  .mtf-blog-related__heading {
+    margin-bottom: 28px;
+  }
+
+  .mtf-blog-related__grid,
+  .mtf-blog-related__grid[data-count="1"],
+  .mtf-blog-related__grid[data-count="2"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mtf-blog-related__card,
+  .mtf-blog-related__card:first-child,
+  .mtf-blog-related__card:last-child {
+    height: auto;
+    padding: 28px 0;
+  }
+
+  .mtf-blog-related__card:first-child {
+    padding-top: 0;
+  }
+
+  .mtf-blog-related__card + .mtf-blog-related__card {
+    border-left: 0;
+    border-top: 1px solid rgba(32, 32, 32, .18);
+  }
+
+  .mtf-blog-related__bottom {
+    margin-top: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mtf-blog-related__all {
+    transition: none;
+  }
+}
+
+
+/* ==================================================
+   SOURCE: css/journal-series-header.css
+   ================================================== */
+
+/* =========================================================
+   MARK THOMAS FILMS — JOURNAL ARTICLE / SERIES EXPERIENCE
+   ========================================================= */
+
+html.mtf-editorial-blog {
+  --mtf-series-accent: #9a5b18;
+  --mtf-series-line: rgba(32, 32, 32, .23);
+  --mtf-series-serif: Georgia, "Times New Roman", serif;
+  --mtf-series-sans: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================================
+   PHOTOGRAPHIC JOURNAL ARTICLE HERO
+
+   The visual hero is intentionally NOT styled here. Article,
+   archive, category and series/tag pages all use the single
+   .mtf-journal-hero implementation in journal-archive.css.
+   This file contains article-only behavior below.
+   ========================================================= */
+
+html.mtf-editorial-blog
+.blog-item-wrapper
+> .mtf-journal-hero
++ .mtf-breadcrumbs {
+  margin-top: 0;
+}
+
+
+html.mtf-editorial-blog
+.mtf-journal-hero__series-meta {
+  max-width: 780px;
+  margin: 13px 0 0;
+
+  color: rgba(255, 255, 255, .78);
+  font-family: var(--mtf-series-sans);
+  font-size: .69rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   SHARED JOURNAL ARTICLE HEADER
+
+   Standalone and series articles use exactly the same base
+   hierarchy:
+   read time/category → H1 → excerpt/deck.
+
+   A series layers in only:
+   toolbar → shared meta → H1 → series label → shared deck.
+   ========================================================= */
+
+html.mtf-editorial-blog
+.mtf-journal-article
+.mtf-journal-native-excerpt {
+  display: none;
+}
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column
+.mtf-journal-article
+.blog-item-top-wrapper.mtf-journal-article-header {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 18px;
+  padding: 0 0 21px;
+  border-bottom: 0;
+  text-align: center;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article
+.blog-item-inner-wrapper {
+  max-width: 850px;
+}
+
+/* Explicit ordering keeps Squarespace's native header flex rules from
+   changing the editorial hierarchy. Higher-specificity selectors handle this without override flags. */
+html.mtf-editorial-blog
+.mtf-journal-article
+.mtf-journal-article-header
+> .mtf-series-article-toolbar {
+  order: 0;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article
+.mtf-journal-article-header
+> .mtf-journal-article-meta {
+  order: 1;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article
+.mtf-journal-article-header
+> .blog-item-title {
+  order: 2;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article
+.mtf-journal-article-header
+> .mtf-multi-part-series {
+  order: 3;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article
+.mtf-journal-article-header
+> .mtf-journal-article-deck {
+  order: 4;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article
+.mtf-journal-article-header
+> .blog-item-meta-wrapper {
+  order: 5;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article
+.mtf-journal-article-header
+.blog-item-title {
+  text-align: center;
+}
+
+html.mtf-editorial-blog
+body.collection-type-blog-single-column
+.mtf-journal-article
+.mtf-journal-article-header
+.blog-item-title > h1.entry-title.entry-title--large {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 790px;
+  margin: 0 auto;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--mtf-series-line);
+
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
+  line-height: 1.02;
+  letter-spacing: -.035em;
+  text-align: center;
+}
+
+/* Native Squarespace date/author/category/tag rows and author profile
+   are replaced by the shared read-time/category line and site chrome. */
+html.mtf-editorial-blog
+.mtf-journal-article
+.blog-item-meta-wrapper,
+html.mtf-editorial-blog
+.mtf-journal-article
+.blog-meta-item,
+html.mtf-editorial-blog
+.mtf-journal-article
+.blog-item-author-profile-wrapper {
+  display: none;
+}
+
+
+/* =========================================================
+   SERIES-ONLY TOOLBAR
+   ========================================================= */
+
+html.mtf-editorial-blog
+.mtf-series-article-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  margin: 0 0 24px;
+
+  font-family: var(--mtf-series-sans);
+  font-size: .64rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+html.mtf-editorial-blog
+.mtf-series-article-toolbar__part,
+html.mtf-editorial-blog
+.mtf-series-article-toolbar__all {
+  white-space: nowrap;
+}
+
+html.mtf-editorial-blog
+.mtf-series-article-toolbar__rule {
+  flex: 1;
+  height: 1px;
+  background: var(--mtf-series-line);
+}
+
+html.mtf-editorial-blog
+.mtf-series-article-toolbar__all {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: inherit;
+  text-decoration: none;
+}
+
+html.mtf-editorial-blog
+.mtf-series-article-toolbar__all:hover,
+html.mtf-editorial-blog
+.mtf-series-article-toolbar__all:focus-visible {
+  opacity: .62;
+}
+
+html.mtf-editorial-blog
+.mtf-series-article-toolbar__status {
+  color: rgba(32, 32, 32, .58);
+  font-size: .61rem;
+  font-weight: 400;
+  letter-spacing: .025em;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   SHARED ARTICLE META + DECK
+   ========================================================= */
+
+html.mtf-editorial-blog
+.mtf-journal-article-deck {
+  max-width: 760px;
+  margin: 24px auto 0;
+
+  color: var(--mtf-blog-ink);
+  font-family: var(--mtf-series-serif);
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  line-height: 1.28;
+  text-align: center;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article-header
+> .mtf-multi-part-series {
+  display: block;
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 0;
+
+  color: var(--mtf-blog-ink);
+  font-family: var(--mtf-series-sans);
+  font-size: .72rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: .18em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article-meta {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  width: 100%;
+  margin: 0 0 12px;
+
+  font-family: var(--mtf-series-sans);
+  font-size: .63rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .18em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article-meta a {
+  color: var(--mtf-series-accent);
+  text-decoration: none;
+}
+
+html.mtf-editorial-blog
+.mtf-journal-article-meta__divider {
+  color: #727272;
+}
+
+
+/* =========================================================
+   IN THIS SERIES
+   ========================================================= */
+
+html.mtf-editorial-blog
+.mtf-series-index {
+  box-sizing: border-box;
+  width: calc(100% + 48px);
+  margin: 52px -24px 0;
+  padding: 22px 28px 20px;
+
+  background: rgba(232, 228, 220, .62);
+  color: var(--mtf-blog-ink);
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 12px;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__heading h2 {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  font-family: var(--mtf-series-sans);
+  font-size: .63rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__heading > span {
+  flex: 1;
+  height: 1px;
+  background: var(--mtf-series-line);
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__list {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__item {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  padding: 1px 0;
+
+  font-family: var(--mtf-series-serif);
+  font-size: 1rem;
+  line-height: 1.42;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__item a {
+  color: inherit;
+  text-decoration: none;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__item.is-current {
+  position: relative;
+  color: var(--mtf-series-accent);
+  font-weight: 600;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__item.is-current::before {
+  content: '';
+  position: absolute;
+  left: -18px;
+  top: .22em;
+  bottom: .22em;
+  width: 2px;
+  background: var(--mtf-series-accent);
+}
+
+
+html.mtf-editorial-blog
+.mtf-series-index__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(220px, .8fr);
+  align-items: center;
+  gap: 30px;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__item-title {
+  color: inherit;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__item.is-pending
+.mtf-series-index__number {
+  font-family: var(--mtf-series-sans);
+  font-size: .72em;
+  letter-spacing: .06em;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__pending-note {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 28px;
+  border-left: 1px solid var(--mtf-series-line);
+
+  color: rgba(32, 32, 32, .58);
+  font-family: var(--mtf-series-serif);
+  font-size: .9rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__pending-note p {
+  margin: 0;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__pending-note p + p {
+  margin-top: 2px;
+}
+
+html.mtf-editorial-blog
+.mtf-series-index__pending-lead {
+  color: rgba(32, 32, 32, .7);
+}
+
+
+/* =========================================================
+   PREVIOUS / ALL / NEXT
+
+   Published and pending/scheduled articles intentionally use
+   the same three-column, two-row component. Every column gets
+   the same fixed top row and content-driven second row so the
+   PREVIOUS / icon / NEXT line aligns, while article titles all
+   begin at the top of row two and grow downward only as needed.
+   ========================================================= */
+
+html.mtf-editorial-blog
+.mtf-series-pagination {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 2fr)
+    minmax(150px, 1fr)
+    minmax(0, 2fr);
+  align-items: stretch;
+  margin: 24px 0 4px;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination > div {
+  min-width: 0;
+  padding: 0 20px;
+}
+
+/* Navigation dividers are intentionally quieter than the rules used
+   elsewhere in the series module. */
+html.mtf-editorial-blog
+.mtf-series-pagination > div + div {
+  border-left: 1px solid rgba(32, 32, 32, .115);
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination
+> .mtf-series-pagination__article--previous {
+  padding-left: 0;
+  padding-right: 34px;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination
+> .mtf-series-pagination__all {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination
+> .mtf-series-pagination__article--next {
+  padding-left: 34px;
+  padding-right: 0;
+  text-align: right;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination__stack {
+  display: grid;
+  grid-template-rows: auto auto;
+  row-gap: 13px;
+  align-content: start;
+  align-items: start;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination__top,
+html.mtf-editorial-blog
+.mtf-series-pagination__bottom {
+  align-self: start;
+  margin: 0;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination__label {
+  font-family: var(--mtf-series-sans);
+  font-size: .58rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination__title {
+  display: block;
+  height: max-content;
+  min-height: 0;
+  font-family: var(--mtf-series-serif);
+  font-size: clamp(1.08rem, 1.4vw, 1.28rem);
+  line-height: 1.28;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination__title--pending {
+  color: rgba(32, 32, 32, .52);
+  font-style: italic;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination__stack--all {
+  justify-items: center;
+  text-align: center;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination__icon {
+  font-family: var(--mtf-series-sans);
+  font-size: .58rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination__all-text {
+  font-family: var(--mtf-series-sans);
+  font-size: .58rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+html.mtf-editorial-blog
+.mtf-series-pagination a:hover,
+html.mtf-editorial-blog
+.mtf-series-pagination a:focus-visible,
+html.mtf-editorial-blog
+.mtf-series-index a:hover,
+html.mtf-editorial-blog
+.mtf-series-index a:focus-visible {
+  opacity: .62;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  html.mtf-editorial-blog
+  .mtf-journal-series-hero {
+    min-height: 250px;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-journal-series-hero__inner {
+    padding: 38px 25px;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-journal-hero__series-meta {
+    margin-top: 10px;
+    font-size: .62rem;
+    letter-spacing: .15em;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-article-toolbar {
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: .57rem;
+    letter-spacing: .12em;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-article-toolbar__all {
+    gap: 6px;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-article-toolbar__status {
+    font-size: .56rem;
+    white-space: normal;
+    text-align: right;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-journal-article
+  .mtf-journal-article-header
+  .blog-item-title > h1.entry-title.entry-title--large {
+    font-size: clamp(2rem, 10vw, 2.7rem);
+  }
+
+  html.mtf-editorial-blog
+  .mtf-journal-article-deck {
+    font-size: 1.13rem;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-index {
+    width: calc(100% + 18px);
+    margin-left: -9px;
+    margin-right: -9px;
+    padding: 20px 20px 18px;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-index__item.is-current::before {
+    left: -11px;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-index__body {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-index__pending-note {
+    padding: 16px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--mtf-series-line);
+    text-align: center;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-pagination {
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-pagination
+  > .mtf-series-pagination__all {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    border-left: 0;
+    border-top: 1px solid var(--mtf-series-line);
+    margin-top: 18px;
+    padding-top: 18px;
+  }
+
+  html.mtf-editorial-blog
+  .mtf-series-pagination__article--next {
+    border-left: 1px solid var(--mtf-series-line);
+  }
+}
+
+
+/* ==================================================
+   SOURCE: css/mtf-photo-video-quote.css
+   ================================================== */
+
+/* ==================================================
+	 PHOTO + VIDEO QUOTE BUILDER
+	 ================================================== */
+
+.fe-block:has(#mtf-photo-video-quote) {
+	grid-column: 2 / -2 !important;
+}
+
+.fe-block:has(#mtf-photo-video-quote) .sqs-block {
+	width: 100%;
+}
+
+.fe-block:has(#mtf-photo-video-quote) .sqs-block-content {
+	width: 100%;
+}
+
+#mtf-photo-video-quote {
+	width: 100%;
+	max-width: 1280px;
+	margin-inline: auto;
+}
+
+/* ==================================================
+   SOURCE: css/reviews.css
+   ================================================== */
+
+/* =========================================================
+	 REVIEW CAROUSEL
+	 ========================================================= */
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.user-items-list-carousel__slide {
+	padding: 0 !important; /* Squarespace sets padding inline */
+	background: #fff;
+	border-radius: 5px;
+	overflow: hidden;
+	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+	transition:
+		box-shadow 0.3s ease,
+		translate 0.3s ease,
+		opacity 0.3s ease;
+}
+
+
+/* =========================================================
+	 REVIEW CAROUSEL — 16:9 IMAGE
+	 ========================================================= */
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.user-items-list-carousel__media-container {
+	width: 100%;
+	margin-bottom: 0 !important; /* Squarespace sets margin inline */
+	overflow: hidden;
+}
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.user-items-list-carousel__media-inner {
+	position: relative;
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	padding-bottom: 0;
+	overflow: hidden;
+}
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.user-items-list-carousel__media {
+	position: absolute;
+	inset: 0;
+	display: block;
+	transform: scale(1);
+	transition:
+		transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+/* =========================================================
+	 REVIEW CAROUSEL — HOVER
+	 ========================================================= */
+
+@media (hover: hover) {
+
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slide:hover {
+		translate: 0 -4px;
+		box-shadow: 0 10px 28px rgba(0, 0, 0, 0.13);
+	}
+
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slide:hover
+	.user-items-list-carousel__media {
+		transform: scale(1.045);
+	}
+
+}
+
+
+/* =========================================================
+	 REVIEW CAROUSEL — CONTENT
+	 ========================================================= */
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.list-item-content {
+	padding: 26px 32px 28px;
+}
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.list-item-content__text-wrapper {
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	text-align: left;
+}
+
+
+/* =========================================================
+	 REVIEW CAROUSEL — REVIEW COPY
+	 ========================================================= */
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.list-item-content__description {
+	order: 1;
+	max-width: none;
+	margin-top: 0 !important; /* Squarespace sets margin inline */
+	padding-left: 14px;
+	padding-right: 14px;
+	font-size: 0.98rem;
+	font-weight: 400;
+	line-height: 1.65;
+}
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.list-item-content__description p {
+	position: relative;
+	margin: 0;
+}
+
+
+/* =========================================================
+	 REVIEW CAROUSEL — FIVE STARS
+	 ========================================================= */
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.list-item-content__description::before {
+	content: "★★★★★";
+	display: block;
+	margin-bottom: 17px;
+	color: #fbbc04;
+	font-family: Arial, sans-serif;
+	font-size: 0.95rem;
+	line-height: 1;
+	letter-spacing: 0.14em;
+}
+
+
+/* =========================================================
+	 REVIEW CAROUSEL — QUOTE MARK
+	 ========================================================= */
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.list-item-content__description p::before {
+	content: "“";
+	position: absolute;
+	left: -18px;
+	top: -12px;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 3.1rem;
+	line-height: 1;
+	text-align: left;
+	opacity: 0.12;
+	pointer-events: none;
+}
+
+
+/* =========================================================
+	 REVIEW CAROUSEL — COUPLE NAME
+	 ========================================================= */
+
+.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+.list-item-content__title {
+	order: 2;
+	width: 100%;
+	max-width: none;
+	margin: 20px 0 0;
+	text-align: right;
+	font-size: 0.78rem !important;
+	font-weight: 600;
+	line-height: 1.3;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+
+/* =========================================================
+	 REVIEW SECTION TITLE
+	 ========================================================= */
+
+.user-items-list
+.list-section-title[id="6a94aa25f4ec927f5a6d55ce"] {
+	text-align: left;
+}
+
+.user-items-list
+.list-section-title[id="6a94aa25f4ec927f5a6d55ce"] p {
+	margin: 0;
+}
+
+
+
+
+
+/* =========================================================
+	 MOBILE — REVIEW CAROUSEL
+	 ========================================================= */
+
+@media screen and (max-width: 767px) {
+
+	/* One readable review card at a time */
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slides {
+		grid-template-columns: repeat(1, 1fr);
+	}
+
+
+	/* Expose part of the neighboring slides as a swipe cue */
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slides-revealer {
+		width: 88%;
+		max-width: 88%;
+		margin-left: auto;
+		margin-right: auto;
+		overflow: visible;
+	}
+
+
+	/* Prevent carousel from overflowing the page */
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__gutter {
+		overflow: hidden;
+	}
+
+
+	/* Neighboring slides are visible but subdued */
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slide[aria-hidden="true"] {
+		opacity: 0.55;
+	}
+
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.user-items-list-carousel__slide:not([aria-hidden="true"]) {
+		opacity: 1;
+	}
+
+
+	/* Review content spacing */
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.list-item-content {
+		padding: 24px 22px 26px;
+	}
+
+	.user-items-list-item-container[data-section-id="6a94aa25f4ec927f5a6d55ce"]
+	.list-item-content__description {
+		padding-left: 12px;
+		padding-right: 12px;
+	}
+
+}
+
+
+
+
+
+/* ==================================================
+   SOURCE: css/sections.css
+   ================================================== */
+
+/* MARK THOMAS FILMS — REUSABLE SECTIONS, EXTRACTED FROM site.css */
+
+/* =========================================================
+	 STANDARD CONTENT SECTIONS
+	 ========================================================= */
+
+.mtf-section {
+	--mtf-section-bg: transparent;
+	--mtf-section-text: inherit;
+	--mtf-section-muted: rgba(0, 0, 0, 0.58);
+	--mtf-section-rule: rgba(0, 0, 0, 0.18);
+	--mtf-section-faint: rgba(0, 0, 0, 0.12);
+
+	box-sizing: border-box;
+
+	width: 100%;
+
+	margin: 0;
+
+	padding:
+		var(--mtf-section-space)
+		var(--mtf-section-gutter);
+
+	background:
+		var(--mtf-section-bg);
+
+	color:
+		var(--mtf-section-text);
+}
+
+
+/* =========================================================
+	 SECTION THEMES
+	 ========================================================= */
+
+ .mtf-section--white {
+		 --mtf-section-bg: var(--mtf-color-background);
+		 --mtf-section-text: var(--mtf-color-text);
+		 --mtf-section-muted: var(--mtf-color-muted);
+		 --mtf-section-rule: var(--mtf-color-rule);
+		 --mtf-section-faint: var(--mtf-color-faint);
+ }
+ 
+.mtf-section--light {
+	--mtf-section-bg: var(--mtf-color-surface);
+	--mtf-section-text: var(--mtf-color-text);
+	--mtf-section-muted: var(--mtf-color-muted);
+	--mtf-section-rule: var(--mtf-color-rule);
+	--mtf-section-faint: var(--mtf-color-faint);
+}
+
+
+.mtf-section--dark {
+	--mtf-section-bg: var(--mtf-color-dark);
+	--mtf-section-text: #fff;
+	--mtf-section-muted: rgba(255, 255, 255, 0.62);
+	--mtf-section-rule: rgba(255, 255, 255, 0.3);
+	--mtf-section-faint: rgba(255, 255, 255, 0.18);
+}
+
+
+
+/* =========================================================
+	 OPTIONAL SECTION INNER CONTAINER
+	 ========================================================= */
+
+.mtf-section__inner {
+	box-sizing: border-box;
+
+	width: 100%;
+	max-width: var(--mtf-content-width);
+
+	margin-inline: auto;
+}
+
+
+/* =========================================================
+	 STANDARD SECTION HEADING
+	 ========================================================= */
+
+.mtf-section__heading {
+	width: 100%;
+	max-width: 760px;
+
+	margin:
+		0 auto
+		clamp(34px, 3.5vw, 44px);
+
+	text-align: center;
+}
+
+
+/* =========================================================
+	 STANDARD SECTION EYEBROW
+	 ========================================================= */
+
+.mtf-section__eyebrow {
+	margin:
+		0 0 10px;
+
+	font-size: 0.68rem;
+	font-weight: 400;
+	line-height: 1.2;
+
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+
+	color:
+		var(--mtf-section-muted);
+}
+
+
+/* =========================================================
+	 STANDARD SECTION TITLE
+	 ========================================================= */
+
+.mtf-section__title {
+	margin: 0;
+
+	font-size: clamp(
+		1.45rem,
+		1.8vw,
+		1.9rem
+	);
+
+	font-weight: 500;
+	line-height: 1.2;
+
+	letter-spacing: 0.035em;
+	text-transform: uppercase;
+
+	color:
+		var(--mtf-section-text);
+}
+
+
+/* =========================================================
+	 STANDARD SECTION DESCRIPTION
+	 ========================================================= */
+
+.mtf-section__description {
+	max-width: 640px;
+
+	margin:
+		14px auto 0;
+
+	font-size: 0.95rem;
+	font-weight: 400;
+	line-height: 1.55;
+
+	color:
+		var(--mtf-section-muted);
+}
+
+
+/* =========================================================
+	 MOBILE — STANDARD SECTIONS
+	 ========================================================= */
+
+@media screen and (max-width: 767px) {
+
+	.mtf-section {
+		padding:
+			var(--mtf-section-space)
+			var(--mtf-section-gutter);
+	}
+
+
+	.mtf-section__heading {
+		margin-bottom: 30px;
+	}
+
+
+	.mtf-section__title {
+		font-size: 1.4rem;
+	}
+
+
+	.mtf-section__description {
+		margin-top: 12px;
+
+		font-size: 0.9rem;
+	}
+
+}
+
+/* Reusable aliases and modifiers; markup determines heading level. */
+.mtf-section__container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--mtf-content-width);
+  margin-inline: auto;
+}
+.mtf-section__container--narrow { max-width: var(--mtf-reading-width); }
+.mtf-section--compact {
+  padding-block: clamp(36px, 4vw, 56px);
+}
+.mtf-section__heading--left {
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+}
+.mtf-section__title--display {
+  font-size: clamp(2rem, 3.4vw, 3.35rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-transform: none;
+}
+.mtf-section__title--subsection {
+  font-size: clamp(1.55rem, 2.5vw, 2.2rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.012em;
+  text-transform: none;
+}
+.mtf-section__prose {
+  font-size: clamp(0.95rem, 1.2vw, 1.08rem);
+  line-height: 1.65;
+}
+.mtf-section__prose p { margin: 0 0 1.15em; }
+.mtf-section__prose p:last-child { margin-bottom: 0; }
+
+
+/* ==================================================
+   SOURCE: css/site.css
+   ================================================== */
+
+/* Site-level overrides not covered by the shared design system. */
+
+/* =========================================================
+	 MOBILE HEADER
+	 ========================================================= */
+
+.header-title.header-title--use-mobile-logo {
+	padding-right: 40px;
+}
+
+/* ==================================================
+   SOURCE: css/tokens.css
+   ================================================== */
+
+/* MARK THOMAS FILMS — SHARED DESIGN TOKENS
+ * These defaults reproduce the site's existing section styling.
+ * Change a token here instead of redefining it in individual modules.
+ * Squarespace's native theme styles remain untouched.
+ */
+:root {
+  --mtf-color-text: #1a1a1a;
+  --mtf-color-muted: #777;
+  --mtf-color-faint: #dedede;
+  --mtf-color-background: #ffffff;
+  --mtf-color-surface: #f5f5f5;
+  --mtf-color-rule: #c8c8c8;
+  --mtf-color-dark: #171717;
+  --mtf-content-width: 1180px;
+  --mtf-reading-width: 760px;
+  --mtf-section-gutter: clamp(22px, 6vw, 96px);
+  --mtf-section-space: clamp(52px, 5vw, 72px);
+  --mtf-radius: 5px;
+}
+@media screen and (max-width: 767px) {
+  :root {
+    --mtf-section-gutter: 22px;
+    --mtf-section-space: 46px;
+  }
+}
+
+
+/* ==================================================
+   SOURCE: css/typography.css
+   ================================================== */
+
+
+/* =========================================================
+	 MARK THOMAS FILMS — GLOBAL TYPOGRAPHY
+
+	 One consistent H1 size across the entire website.
+
+	 This file should be loaded after the individual
+	 page stylesheets.
+	 ========================================================= */
+
+
+/* =========================================================
+	 GLOBAL HEADING VARIABLES
+	 ========================================================= */
+
+:root {
+	--mtf-h1-size: 2.6rem;
+	--mtf-h1-mobile-size: clamp(1.875rem, 6vw, 2.25rem);
+}
+
+
+/* =========================================================
+	 ALL H1 HEADINGS
+
+	 The single authoritative size rule for the website.
+
+	 Important is intentional here: Squarespace and our
+	 older stylesheets have competing H1 declarations.
+	 ========================================================= */
+
+html body h1 {
+	font-size: var(--mtf-h1-size);
+	font-weight: 400;
+	line-height: 1.14;
+	letter-spacing: -.025em;
+}
+
+
+/* =========================================================
+	 MOBILE H1 HEADINGS
+	 ========================================================= */
+
+@media (max-width: 767px) {
+
+	html body h1 {
+		font-size: var(--mtf-h1-mobile-size);
+	}
+
+}
+
+

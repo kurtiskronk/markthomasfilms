@@ -295,6 +295,7 @@ window.MTF.filmTagContext = {
 		title: 'Bulverde Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in Bulverde, Texas',
 		heroVideoUrl: 'https://vimeo.com/1257349119',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings in Bulverde, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in Bulverde'
 	}
@@ -353,6 +354,7 @@ window.MTF.filmTagContext = {
 		title: 'Canyon Springs Golf Club Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Canyon Springs Golf Club',
 		heroVideoUrl: 'https://vimeo.com/1257349179',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings at Canyon Springs Golf Club, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at Canyon Springs Golf Club'
 	}
@@ -404,6 +406,7 @@ window.MTF.filmTagContext = {
 		title: 'Cestohowa Hall Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Cestohowa Hall',
 		heroVideoUrl: 'https://vimeo.com/1257349321',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has documented wedding receptions and celebrations at Cestohowa Hall, preserving entrances, speeches, family traditions, first dances, reception energy, and the spontaneous interactions that happen once everyone is together. Our approach combines professional audio with unobtrusive coverage so the personality of the celebration comes through naturally.',
 		galleryTitle: 'Wedding Films at Cestohowa Hall'
 	}
@@ -598,6 +601,7 @@ window.MTF.filmTagContext = {
 		title: 'Falls City Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in Falls City, Texas',
 		heroVideoUrl: 'https://vimeo.com/1257349790',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings in Falls City, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in Falls City'
 	},
@@ -874,6 +878,7 @@ window.MTF.filmTagContext = {
 		title: 'Hofmann Ranch Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Hofmann Ranch',
 		heroVideoUrl: 'https://vimeo.com/1257351616',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings at Hofmann Ranch, using the ranch setting and surrounding landscape naturally while planning for ceremony audio, changing light, portraits, and the flow into the reception. Our approach keeps the people, relationships, vows, and spontaneous moments at the center of the story.',
 		galleryTitle: 'Wedding Films at Hofmann Ranch'
 	}
@@ -908,6 +913,7 @@ window.MTF.filmTagContext = {
 		title: 'Holy Trinity Catholic Church Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Holy Trinity Catholic Church',
 		heroVideoUrl: 'https://vimeo.com/1257351894',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed wedding ceremonies at Holy Trinity Catholic Church, with careful attention to professional audio, respectful camera placement, processional and recessional coverage, vows, music, and family reactions. Our goal is to preserve both the significance of the ceremony and the personal moments surrounding it without disrupting the experience.',
 		galleryTitle: 'Wedding Films at Holy Trinity Catholic Church'
 	}
@@ -925,6 +931,7 @@ window.MTF.filmTagContext = {
 		title: 'Hotel Emma Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Hotel Emma',
 		heroVideoUrl: 'https://vimeo.com/1257353360',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings and wedding events at Hotel Emma, documenting preparations, portraits, ceremonies, receptions, speeches, and the candid interactions that connect the day. We plan coverage around the property and timeline so the setting supports the story while the people and relationships remain the focus.',
 		galleryTitle: 'Wedding Films at Hotel Emma'
 	}
@@ -942,6 +949,7 @@ window.MTF.filmTagContext = {
 		title: 'Hotel Valencia Riverwalk Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Hotel Valencia Riverwalk',
 		heroVideoUrl: 'https://vimeo.com/1257353504',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings and wedding events at Hotel Valencia Riverwalk, documenting preparations, portraits, ceremonies, receptions, speeches, and the candid interactions that connect the day. We plan coverage around the property and timeline so the setting supports the story while the people and relationships remain the focus.',
 		galleryTitle: 'Wedding Films at Hotel Valencia Riverwalk'
 	}
@@ -1104,6 +1112,7 @@ window.MTF.filmTagContext = {
 		title: 'Kosciusko Hall Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Kosciusko Hall',
 		heroVideoUrl: 'https://vimeo.com/1257354763',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has documented wedding receptions and celebrations at Kosciusko Hall, preserving entrances, speeches, family traditions, first dances, reception energy, and the spontaneous interactions that happen once everyone is together. Our approach combines professional audio with unobtrusive coverage so the personality of the celebration comes through naturally.',
 		galleryTitle: 'Wedding Films at Kosciusko Hall'
 	}
@@ -1121,6 +1130,7 @@ window.MTF.filmTagContext = {
 		title: 'La Cantera Resort & Spa Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at La Cantera Resort & Spa',
 		heroVideoUrl: 'https://vimeo.com/1257355017',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings and wedding events at La Cantera Resort & Spa, documenting preparations, portraits, ceremonies, receptions, speeches, and the candid interactions that connect the day. We plan coverage around the property and timeline so the setting supports the story while the people and relationships remain the focus.',
 		galleryTitle: 'Wedding Films at La Cantera Resort & Spa'
 	}
@@ -1240,6 +1250,7 @@ window.MTF.filmTagContext = {
 		title: 'McNay Art Museum Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at McNay Art Museum',
 		heroVideoUrl: 'https://vimeo.com/1257356148',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings at McNay Art Museum, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at McNay Art Museum'
 	}
@@ -1258,6 +1269,7 @@ window.MTF.filmTagContext = {
 		title: 'Nativity BVM Catholic Church Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Nativity of the Blessed Virgin Mary Catholic Church',
 		heroVideoUrl: 'https://vimeo.com/1257356553',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed wedding ceremonies at Nativity of the Blessed Virgin Mary Catholic Church, with careful attention to professional audio, respectful camera placement, processional and recessional coverage, vows, music, and family reactions. Our goal is to preserve both the significance of the ceremony and the personal moments surrounding it without disrupting the experience.',
 		galleryTitle: 'Wedding Films at Nativity BVM Catholic Church'
 	},
@@ -1373,6 +1385,7 @@ window.MTF.filmTagContext = {
 		title: 'Panna Maria Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in Panna Maria, Texas',
 		heroVideoUrl: 'https://vimeo.com/1257356701',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings in Panna Maria, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in Panna Maria'
 	},
@@ -1414,6 +1427,7 @@ window.MTF.filmTagContext = {
 		title: 'Panna Maria Catholic Church Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Panna Maria Catholic Church',
 		heroVideoUrl: 'https://vimeo.com/1257357427',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed wedding ceremonies at Panna Maria Catholic Church, with careful attention to professional audio, respectful camera placement, processional and recessional coverage, vows, music, and family reactions. Our goal is to preserve both the significance of the ceremony and the personal moments surrounding it without disrupting the experience.',
 		galleryTitle: 'Wedding Films at Panna Maria Catholic Church'
 	}
@@ -1431,6 +1445,7 @@ window.MTF.filmTagContext = {
 		title: 'Panna Maria Hall Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Panna Maria Hall',
 		heroVideoUrl: 'https://vimeo.com/1257358485',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has documented wedding receptions and celebrations at Panna Maria Hall, preserving entrances, speeches, family traditions, first dances, reception energy, and the spontaneous interactions that happen once everyone is together. Our approach combines professional audio with unobtrusive coverage so the personality of the celebration comes through naturally.',
 		galleryTitle: 'Wedding Films at Panna Maria Hall'
 	},
@@ -1472,6 +1487,7 @@ window.MTF.filmTagContext = {
 		title: 'Park 31 Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at Park 31',
 		heroVideoUrl: 'https://vimeo.com/1257358518',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings at Park 31, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at Park 31'
 	}
@@ -1506,6 +1522,7 @@ window.MTF.filmTagContext = {
 		title: 'Private Ranch Wedding Videographer',
 		subtitle: 'Wedding Films & Photography for Private Ranch Weddings in Texas',
 		heroVideoUrl: 'https://vimeo.com/1257358673',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed private ranch weddings across Texas, where the property, landscape, family history, and custom flow of the day often become part of the celebration itself. We plan carefully for changing light, outdoor audio, travel, and flexible timelines while keeping the people, traditions, and real moments at the center of the film.',
 		galleryTitle: 'Private Ranch Wedding Films'
 	}
@@ -1574,6 +1591,7 @@ window.MTF.filmTagContext = {
 		title: 'San Antonio Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in San Antonio, Texas',
 		heroVideoUrl: 'https://vimeo.com/1257360188',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings in San Antonio, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in San Antonio'
 	},
@@ -1632,6 +1650,7 @@ window.MTF.filmTagContext = {
 		title: 'San Fernando Cathedral Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at San Fernando Cathedral',
 		heroVideoUrl: 'https://vimeo.com/1257361836',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed wedding ceremonies at San Fernando Cathedral, with careful attention to professional audio, respectful camera placement, processional and recessional coverage, vows, music, and family reactions. Our goal is to preserve both the significance of the ceremony and the personal moments surrounding it without disrupting the experience.',
 		galleryTitle: 'Wedding Films at San Fernando Cathedral'
 	}
@@ -1666,6 +1685,7 @@ window.MTF.filmTagContext = {
 		title: 'Seguin Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in Seguin, Texas',
 		heroVideoUrl: 'https://vimeo.com/1257362116',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings in Seguin, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in Seguin'
 	}
@@ -1877,6 +1897,7 @@ window.MTF.filmTagContext = {
 		title: 'St. Paul Lutheran Church Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at St. Paul Lutheran Church',
 		heroVideoUrl: 'https://vimeo.com/1257362318',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed wedding ceremonies at St. Paul Lutheran Church, with careful attention to professional audio, respectful camera placement, processional and recessional coverage, vows, music, and family reactions. Our goal is to preserve both the significance of the ceremony and the personal moments surrounding it without disrupting the experience.',
 		galleryTitle: 'Wedding Films at St. Paul Lutheran Church'
 	}
@@ -2248,6 +2269,7 @@ window.MTF.filmTagContext = {
 		title: 'The Red Berry Estate Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Red Berry Estate',
 		heroVideoUrl: 'https://vimeo.com/1257363133',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings at The Red Berry Estate, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at The Red Berry Estate'
 	},
@@ -2289,6 +2311,7 @@ window.MTF.filmTagContext = {
 		title: 'The St. Anthony Hotel Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The St. Anthony Hotel',
 		heroVideoUrl: 'https://vimeo.com/1257363944',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings and wedding events at The St. Anthony Hotel, documenting preparations, portraits, ceremonies, receptions, speeches, and the candid interactions that connect the day. We plan coverage around the property and timeline so the setting supports the story while the people and relationships remain the focus.',
 		galleryTitle: 'Wedding Films at The St. Anthony Hotel'
 	}
@@ -2306,6 +2329,7 @@ window.MTF.filmTagContext = {
 		title: 'The Veranda Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Veranda',
 		heroVideoUrl: 'https://vimeo.com/1257364389',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has filmed weddings at The Veranda, documenting the ceremony, portraits, family interactions, speeches, dancing, and spontaneous moments that give each celebration its personality. Our approach combines careful preparation with unobtrusive coverage so the setting supports the story without overtaking the people at the center of it.',
 		galleryTitle: 'Wedding Films at The Veranda'
 	}

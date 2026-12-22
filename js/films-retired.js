@@ -17,9 +17,11 @@
 		'Addison & Austin',
 		'Alexandra & Jesus',
 		'Aileen & Ryan',
+		'Aileen + Ryan',
 		'Alexa & Matthew',
 		'Ashley & Stephen',
 		'Amanda and Bazan',
+		'Amanda & Bazan',
 		'Amanda & Jordan',
 		'Amanda & Scott',
 		'Amy & John',
@@ -50,6 +52,7 @@
 		'Kryzta & Fabio',
 		'Lauren & Ryan',
 		'Madeline and Greg',
+		'Madeline & Greg',
 		'Ricky & Emily',
 		'Anne & Ryan',
 		'Bailey & Landon',
@@ -158,6 +161,115 @@
 		return notice;
 	}
 
+
+	// Holly & Cade only: keep the archived notice as a fail-closed fallback.
+	// The exact old native block is replaced, never exposed by a list edit.
+	const hollyCadePath = '/films/holly-cade-lodge-bridal-veil-falls-wedding-film';
+	const vimeoOrigin = 'https://player.vimeo.com';
+	const hollyCadeId = '1257452019';
+
+	function isHollyCadeOriginal(title, block) {
+		if (window.location.pathname !== hollyCadePath ||
+			normalize(title) !== 'holly & cade' ||
+			block?.id !== 'block-yui_3_17_2_1_1789352498588_1660') return false;
+
+		const wrapper = block.querySelector('.sqs-video-wrapper[data-provider-name="Vimeo"]');
+		if (!wrapper) return false;
+		const stored = document.createElement('template');
+		stored.innerHTML = wrapper.getAttribute('data-html') || '';
+		const source = (stored.content.querySelector('iframe') ||
+			wrapper.querySelector('iframe'))?.getAttribute('src');
+		if (!source) return false;
+		try {
+			const url = new URL(source);
+			return url.origin === vimeoOrigin && url.pathname === '/video/1226079202';
+		} catch (_) {
+			return false;
+		}
+	}
+
+	function stageHollyCadePlayer(oldBlock, notice) {
+		const surface = document.createElement('div');
+		surface.dataset.mtfHollyCadeRelease = 'pending';
+		surface.style.cssText = 'position:relative;width:100%';
+
+		const frame = document.createElement('iframe');
+		frame.title = 'Holly & Cade | The Lodge at Bridal Veil Falls Wedding Film';
+		frame.src = vimeoOrigin + '/video/' + hollyCadeId +
+			'?autoplay=0&playsinline=1&controls=1&dnt=1';
+		frame.referrerPolicy = 'strict-origin-when-cross-origin';
+		frame.allow = 'fullscreen; picture-in-picture';
+		frame.setAttribute('allowfullscreen', '');
+		frame.setAttribute('aria-hidden', 'true');
+		frame.tabIndex = -1;
+		frame.style.cssText = 'position:absolute;inset:0;display:block;width:100%;height:100%;border:0;' +
+			'opacity:0;pointer-events:none';
+
+		let ready = false;
+		let exactVideo = false;
+		let hasVideo = false;
+		let timeout;
+		const send = method => frame.contentWindow?.postMessage({ method }, vimeoOrigin);
+		const ping = () => send('ping');
+
+		function clean() {
+			window.clearTimeout(timeout);
+			window.removeEventListener('message', receive);
+			frame.removeEventListener('load', ping);
+		}
+
+		function fail() {
+			clean();
+			if (surface.isConnected) surface.replaceWith(notice);
+		}
+
+		function receive(event) {
+			if (event.origin !== vimeoOrigin || event.source !== frame.contentWindow) return;
+			let msg = event.data;
+			if (typeof msg === 'string') {
+				try { msg = JSON.parse(msg); } catch (_) { return; }
+			}
+			if (!msg || typeof msg !== 'object') return;
+
+			if (msg.event === 'error' && ['ready', 'getVideoId', 'getDuration'].includes(msg.data?.method)) {
+				fail();
+				return;
+			}
+			if ((msg.event === 'ready' || msg.method === 'ping') && !ready) {
+				ready = true;
+				send('getVideoId');
+				send('getDuration');
+			}
+			if (!ready) return;
+			if (msg.method === 'getVideoId') {
+				if (String(msg.value) !== hollyCadeId) { fail(); return; }
+				exactVideo = true;
+			}
+			if (msg.method === 'getDuration') {
+				if (!Number.isFinite(msg.value) || msg.value <= 0) { fail(); return; }
+				hasVideo = true;
+			}
+			if (!exactVideo || !hasVideo || !frame.isConnected) return;
+			clean();
+
+			// Reveal the same iframe, without detaching/reloading it.
+			surface.style.aspectRatio = '426 / 240';
+			surface.style.background = '#111';
+			surface.dataset.mtfHollyCadeRelease = 'ready';
+			frame.style.removeProperty('opacity');
+			frame.style.removeProperty('pointer-events');
+			frame.removeAttribute('aria-hidden');
+			frame.removeAttribute('tabindex');
+			notice.remove();
+		}
+
+		window.addEventListener('message', receive);
+		frame.addEventListener('load', ping, { once: true });
+		timeout = window.setTimeout(fail, 15000);
+		surface.append(notice, frame);
+		oldBlock.replaceWith(surface);
+	}
+
 	function init() {
 		if (!isIndividualFilm()) return;
 
@@ -169,6 +281,9 @@
 		);
 
 		if (!content) return;
+
+		if (window.location.pathname === hollyCadePath &&
+			content.querySelector('[data-mtf-holly-cade-release]')) return;
 
 		// Do not duplicate an existing retired-film notice.
 		if (
@@ -192,6 +307,11 @@
 			content.querySelector('video')?.closest('.sqs-block');
 
 		const notice = createNotice(title);
+
+		if (isHollyCadeOriginal(title, videoBlock)) {
+			stageHollyCadePlayer(videoBlock, notice);
+			return;
+		}
 
 		if (videoBlock) {
 			videoBlock.replaceWith(notice);

@@ -1152,8 +1152,63 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6b286689f43cfa006fb6d273/1797810339231/lauren-chris-cover.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1256832101",
     "lastmod": "2026-12-20",
-    "oembed_player_checked": true,
     "uploadDate": "2026-12-20T07:36:24",
-    "duration": 1643
+    "duration": 1643,
+    "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/wycoda-vince-panna-maria-yorktown-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/wycoda-vince-panna-maria-yorktown-wedding-film",
+    "title": "Wycoda & Vince | Panna Maria & Yorktown Wedding Film",
+    "description": "A Panna Maria Catholic wedding and a family-home reception in Yorktown, Texas.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1226011310",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-11T12:55:44",
+    "duration": 750
+  },
+  "https://www.markthomasfilms.com/films/victoria-kyle-kendall-point-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/victoria-kyle-kendall-point-wedding-film",
+    "title": "Victoria & Kyle | Kendall Point Wedding Film",
+    "description": "Victoria and Kyle’s June 2018 wedding at Kendall Point in Boerne, Texas.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1226002331",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-11T12:24:04",
+    "duration": 477
+  },
+  "https://www.markthomasfilms.com/films/marianne-arturo-stonehaven-new-braunfels-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/marianne-arturo-stonehaven-new-braunfels-wedding-film",
+    "title": "Marianne & Arturo | Stonehaven Hall Wedding Film",
+    "description": "Marianne and Arturo’s May 2015 wedding at the New Braunfels venue now known as Stonehaven Hall.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225889061",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-11T05:30:02",
+    "duration": 612
+  },
+  "https://www.markthomasfilms.com/films/megan-john-st-jerome-san-antonio-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/megan-john-st-jerome-san-antonio-wedding-film",
+    "title": "Megan & John | St. Jerome Catholic Church Wedding Film",
+    "description": "Megan and John’s October 2017 wedding at St. Jerome Catholic Church in San Antonio.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225481537",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-09T22:48:28",
+    "duration": 699
+  },
+  "https://www.markthomasfilms.com/films/mari-dan-outdoor-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/mari-dan-outdoor-wedding-film",
+    "title": "Mari & Dan | Outdoor Wedding Highlight",
+    "description": "An outdoor wedding beneath the trees, from September 1, 2017.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225889064",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-11T05:30:02",
+    "duration": 409
   }
 };

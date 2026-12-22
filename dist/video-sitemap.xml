@@ -1155,4 +1155,59 @@
       <video:duration>1643</video:duration>
     </video:video>
   </url>
+  <url>
+    <loc>https://www.markthomasfilms.com/films/wycoda-vince-panna-maria-yorktown-wedding-film</loc>
+    <lastmod>2026-12-22</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w</video:thumbnail_loc>
+      <video:title>Wycoda &amp; Vince | Panna Maria &amp; Yorktown Wedding Film</video:title>
+      <video:description>A Panna Maria Catholic wedding and a family-home reception in Yorktown, Texas.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1226011310</video:player_loc>
+      <video:duration>750</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.markthomasfilms.com/films/victoria-kyle-kendall-point-wedding-film</loc>
+    <lastmod>2026-12-22</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w</video:thumbnail_loc>
+      <video:title>Victoria &amp; Kyle | Kendall Point Wedding Film</video:title>
+      <video:description>Victoria and Kyle’s June 2018 wedding at Kendall Point in Boerne, Texas.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1226002331</video:player_loc>
+      <video:duration>477</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.markthomasfilms.com/films/marianne-arturo-stonehaven-new-braunfels-wedding-film</loc>
+    <lastmod>2026-12-22</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w</video:thumbnail_loc>
+      <video:title>Marianne &amp; Arturo | Stonehaven Hall Wedding Film</video:title>
+      <video:description>Marianne and Arturo’s May 2015 wedding at the New Braunfels venue now known as Stonehaven Hall.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1225889061</video:player_loc>
+      <video:duration>612</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.markthomasfilms.com/films/megan-john-st-jerome-san-antonio-wedding-film</loc>
+    <lastmod>2026-12-22</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w</video:thumbnail_loc>
+      <video:title>Megan &amp; John | St. Jerome Catholic Church Wedding Film</video:title>
+      <video:description>Megan and John’s October 2017 wedding at St. Jerome Catholic Church in San Antonio.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1225481537</video:player_loc>
+      <video:duration>699</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.markthomasfilms.com/films/mari-dan-outdoor-wedding-film</loc>
+    <lastmod>2026-12-22</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w</video:thumbnail_loc>
+      <video:title>Mari &amp; Dan | Outdoor Wedding Highlight</video:title>
+      <video:description>An outdoor wedding beneath the trees, from September 1, 2017.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1225889064</video:player_loc>
+      <video:duration>409</video:duration>
+    </video:video>
+  </url>
 </urlset>

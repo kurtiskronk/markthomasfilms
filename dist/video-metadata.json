@@ -1143,6 +1143,83 @@
     "duration": 102,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/mary-anne-stephen-bridal-veil-falls-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/mary-anne-stephen-bridal-veil-falls-wedding-film",
+    "title": "Mary Anne & Stephen | Bridal Veil Falls Wedding Film",
+    "description": "Watch Mary Anne and Stephen’s wedding film from the Lodge at Bridal Veil Falls in Spring Branch, Texas, from the Mark Thomas Films archive.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225916916",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-11T07:26:08",
+    "duration": 468
+  },
+  "https://www.markthomasfilms.com/films/mark-irma-westin-riverwalk-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/mark-irma-westin-riverwalk-wedding-film",
+    "title": "Mark & Irma | The Westin Riverwalk Wedding Film",
+    "description": "Watch Mark and Irma’s 2014 wedding highlight at The Westin Riverwalk in downtown San Antonio, Texas.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225906340",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-11T06:39:37",
+    "duration": 206
+  },
+  "https://www.markthomasfilms.com/films/michael-jamie-japanese-tea-garden-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/michael-jamie-japanese-tea-garden-wedding-film",
+    "title": "Michael & Jamie | Japanese Tea Garden and Boiler House Wedding Film",
+    "description": "Michael and Jamie’s San Antonio wedding film pairs a Japanese Tea Garden ceremony with a Boiler House reception at the Pearl.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225499304",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-10T00:47:14",
+    "duration": 264
+  },
+  "https://www.markthomasfilms.com/films/megan-paulo-sacred-heart-chapel-alzafar-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/megan-paulo-sacred-heart-chapel-alzafar-wedding-film",
+    "title": "Megan & Paulo | Sacred Heart Chapel and Alzafar Wedding Film",
+    "description": "Watch Megan and Paulo’s San Antonio wedding film from Sacred Heart Conventual Chapel and Alzafar Shrine Temple.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225482367",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-09T22:53:58",
+    "duration": 448
+  },
+  "https://www.markthomasfilms.com/films/michelle-calvin-chateau-cocomar-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/michelle-calvin-chateau-cocomar-wedding-film",
+    "title": "Michelle & Calvin | Château Cocomar Wedding Film",
+    "description": "Watch Michelle and Calvin’s wedding film from Château Cocomar, where they held their ceremony and reception in the Houston area.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225501833",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-10T01:04:25",
+    "duration": 838
+  },
+  "https://www.markthomasfilms.com/films/vanessa-roger-park-31-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/vanessa-roger-park-31-wedding-film",
+    "title": "Vanessa & Roger | Park 31 Wedding Film",
+    "description": "Watch Vanessa and Roger’s Park 31 wedding film by Mark Thomas Films.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6b2ad4da0ea5de243e61db7a/1797979030821/Vanessa-and-Roger-Park-31-Cover.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1225999230",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-11T12:13:43",
+    "duration": 711
+  },
+  "https://www.markthomasfilms.com/films/michaela-kyle-st-hedwig-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/michaela-kyle-st-hedwig-wedding-film",
+    "title": "Michaela & Kyle | St. Hedwig Wedding Film",
+    "description": "Michaela and Kyle’s St. Hedwig wedding film follows their Catholic ceremony and American Legion Hall reception.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225500304",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-10T00:54:36",
+    "duration": 602
+  },
   "https://www.markthomasfilms.com/films/lauren-chris-chandelier-of-gruene-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/lauren-chris-chandelier-of-gruene-wedding-film",
     "title": "Lauren & Chris | The Chandelier of Gruene Wedding Film",
@@ -1154,6 +1231,17 @@
     "duration": 1643,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/niki-ken-parker-chapel-weston-centre-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/niki-ken-parker-chapel-weston-centre-wedding-film",
+    "title": "Niki & Ken | Parker Chapel & Weston Centre Wedding Film",
+    "description": "Watch Niki and Ken’s San Antonio wedding film from Parker Chapel at Trinity University and the Weston Centre, filmed by Mark Thomas Films.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
+    "player": "https://player.vimeo.com/video/1225512558",
+    "lastmod": "2026-12-22",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-09-10T02:11:09",
+    "duration": 1309
+  },
   "https://www.markthomasfilms.com/films/wycoda-vince-panna-maria-yorktown-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/wycoda-vince-panna-maria-yorktown-wedding-film",
     "title": "Wycoda & Vince | Panna Maria & Yorktown Wedding Film",
@@ -1161,9 +1249,9 @@
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1226011310",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-11T12:55:44",
-    "duration": 750
+    "duration": 750,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/victoria-kyle-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/victoria-kyle-kendall-point-wedding-film",
@@ -1172,9 +1260,9 @@
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1226002331",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-11T12:24:04",
-    "duration": 477
+    "duration": 477,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/marianne-arturo-stonehaven-new-braunfels-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/marianne-arturo-stonehaven-new-braunfels-wedding-film",
@@ -1183,9 +1271,9 @@
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225889061",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-11T05:30:02",
-    "duration": 612
+    "duration": 612,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/megan-john-st-jerome-san-antonio-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/megan-john-st-jerome-san-antonio-wedding-film",
@@ -1194,9 +1282,9 @@
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225481537",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-09T22:48:28",
-    "duration": 699
+    "duration": 699,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/mari-dan-outdoor-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/mari-dan-outdoor-wedding-film",
@@ -1205,8 +1293,8 @@
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225889064",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-11T05:30:02",
-    "duration": 409
+    "duration": 409,
+    "oembed_player_checked": true
   }
 }

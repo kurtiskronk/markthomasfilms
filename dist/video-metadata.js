@@ -1152,9 +1152,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225916916",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-11T07:26:08",
-    "duration": 468
+    "duration": 468,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/mark-irma-westin-riverwalk-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/mark-irma-westin-riverwalk-wedding-film",
@@ -1163,9 +1163,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225906340",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-11T06:39:37",
-    "duration": 206
+    "duration": 206,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/michael-jamie-japanese-tea-garden-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/michael-jamie-japanese-tea-garden-wedding-film",
@@ -1174,9 +1174,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225499304",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-10T00:47:14",
-    "duration": 264
+    "duration": 264,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/megan-paulo-sacred-heart-chapel-alzafar-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/megan-paulo-sacred-heart-chapel-alzafar-wedding-film",
@@ -1185,9 +1185,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225482367",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-09T22:53:58",
-    "duration": 448
+    "duration": 448,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/michelle-calvin-chateau-cocomar-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/michelle-calvin-chateau-cocomar-wedding-film",
@@ -1196,9 +1196,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225501833",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-10T01:04:25",
-    "duration": 838
+    "duration": 838,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/vanessa-roger-park-31-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/vanessa-roger-park-31-wedding-film",
@@ -1207,9 +1207,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6b2ad4da0ea5de243e61db7a/1797979030821/Vanessa-and-Roger-Park-31-Cover.jpg?format=1500w",
     "player": "https://player.vimeo.com/video/1225999230",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-11T12:13:43",
-    "duration": 711
+    "duration": 711,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/michaela-kyle-st-hedwig-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/michaela-kyle-st-hedwig-wedding-film",
@@ -1218,9 +1218,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225500304",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-10T00:54:36",
-    "duration": 602
+    "duration": 602,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/lauren-chris-chandelier-of-gruene-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/lauren-chris-chandelier-of-gruene-wedding-film",
@@ -1240,9 +1240,9 @@ window.MTF.videoMetadata = {
     "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6ad2122c861a322e84cc0589/1792152108448/exec-9f32a1fe-687d-4982-86c5-e28cbe089ce6.png?format=1500w",
     "player": "https://player.vimeo.com/video/1225512558",
     "lastmod": "2026-12-22",
-    "oembed_player_checked": true,
     "uploadDate": "2026-09-10T02:11:09",
-    "duration": 1309
+    "duration": 1309,
+    "oembed_player_checked": true
   },
   "https://www.markthomasfilms.com/films/wycoda-vince-panna-maria-yorktown-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/wycoda-vince-panna-maria-yorktown-wedding-film",

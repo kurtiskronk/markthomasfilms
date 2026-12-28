@@ -76,7 +76,6 @@
 		'Catalina & Thomas',
 		'Rosalie & Jesus',
 		'Caitlin & Austin',
-		'Chasity & Cody',
 		'Eric & Darling',
 		'Fallon & Landry',
 		'Heidi & Clayton',

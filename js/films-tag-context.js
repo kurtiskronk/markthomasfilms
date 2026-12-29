@@ -2002,7 +2002,8 @@ window.MTF.filmTagContext = {
 		eyebrow: 'REGION',
 		title: 'Texas Hill Country Wedding Videographer',
 		subtitle: 'Wedding Films & Photography Across the Texas Hill Country',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1258580931',
+		heroWhitePlayhead: true,
 		paragraph: 'Mark Thomas Films has documented weddings throughout the Texas Hill Country, from riverside and lakeside celebrations to churches, ranches, private properties, and dedicated wedding venues. We plan around the changing light, audio, travel, and landscape of each location while keeping the people, voices, and relationships at the center of the story.',
 		galleryTitle: 'Texas Hill Country Wedding Films'
 	},

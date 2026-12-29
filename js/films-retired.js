@@ -54,7 +54,6 @@
 		'Madeline and Greg',
 		'Madeline & Greg',
 		'Ricky & Emily',
-		'Anne & Ryan',
 		'Bailey & Landon',
 		'Courtney & Jeffrey',
 		'Craig & Amanda',
@@ -76,16 +75,6 @@
 		'Catalina & Thomas',
 		'Rosalie & Jesus',
 		'Caitlin & Austin',
-		'Chasity & Cody',
-		'Eric & Darling',
-		'Fallon & Landry',
-		'Heidi & Clayton',
-		'Holly & Cade',
-		'Jason & Camille',
-		'Jennifer & Randy',
-		'Jessica & Michael',
-		'Jessie & James',
-		'Latha & Ryan',
 		'Sara & Austin'
 	];
 

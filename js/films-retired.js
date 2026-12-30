@@ -15,7 +15,6 @@
 
 	const retiredTitles = [
 		'Addison & Austin',
-		'Alexa & Matthew',
 		'Ashley & Stephen',
 		'Amanda and Bazan',
 		'Amanda & Bazan',
@@ -29,18 +28,15 @@
 		'Ashley & Neil',
 		'Aly & Nathan',
 		'Grace & Daniel',
-		'Janice & Colin',
 		'Jeff & Courtney',
 		'Jennifer & Gerardo',
 		'Jonahlyn & Joe',
-		'Katie & David',
 		'Katie & Owen',
 		'Katie & Trevor',
 		'Katy & Colby',
 		'Kelli & Stephen',
 		'Kimberly & Justin',
 		'Korey & Katie',
-		'Kryzta & Fabio',
 		'Lauren & Ryan',
 		'Madeline and Greg',
 		'Madeline & Greg',
@@ -61,12 +57,10 @@
 		'Brianne & Matthew',
 		'Brittany & Jacoby',
 		'Calley & Scott',
-		'Candace & Adam',
 		'Casey & Ashley',
 		'Catalina & Thomas',
 		'Rosalie & Jesus',
 		'Caitlin & Austin',
-		'Sara & Austin'
 	];
 
 	function normalize(value) {

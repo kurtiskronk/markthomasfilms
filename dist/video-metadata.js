@@ -1298,5 +1298,82 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-09-11T05:30:02",
     "duration": 409,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/aly-nathan-geronimo-oaks-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/aly-nathan-geronimo-oaks-wedding-film",
+    "title": "Aly & Nathan | Geronimo Oaks Wedding Film",
+    "description": "Aly and Nathan’s Geronimo Oaks wedding in Seguin, Texas, filmed by Mark Thomas Films, a San Antonio wedding videographer serving Central Texas.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6a9c86abdba5d1597a42f334/1788655663765/New+Braunfels+Videographer+Mark+Thomas.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1258610114",
+    "lastmod": "2026-12-29",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-29T14:06:30",
+    "duration": 259
+  },
+  "https://www.markthomasfilms.com/films/amanda-scott-la-cantera-resort-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/amanda-scott-la-cantera-resort-wedding-film",
+    "title": "Amanda & Scott | La Cantera Resort Wedding Film | San Antonio",
+    "description": "Amanda and Scott celebrated their wedding at La Cantera Resort & Spa in San Antonio, Texas, surrounded by the scenery and character of the Texas Hill Country.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6aa42597d283af45512dbc18/1789142423434/thumb-6.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1258627006",
+    "lastmod": "2026-12-29",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-29T15:36:45",
+    "duration": 265
+  },
+  "https://www.markthomasfilms.com/films/ashley-stephen-the-milestone-new-braunfels-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/ashley-stephen-the-milestone-new-braunfels-wedding-film",
+    "title": "Ashley & Stephen Wedding Film | The Milestone New Braunfels",
+    "description": "Ashley & Stephen’s wedding film at The Milestone New Braunfels, a Texas Hill Country wedding venue in New Braunfels, Texas.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6a9736a2bd34c0d29ae4a/1798594580944/thumb-9.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1258632993",
+    "lastmod": "2026-12-29",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-29T16:11:53",
+    "duration": 222
+  },
+  "https://www.markthomasfilms.com/films/jonahlyn-joe-western-sky-bulverde-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/jonahlyn-joe-western-sky-bulverde-wedding-film",
+    "title": "Jonahlyn & Joe Wedding Film | Western Sky | Bulverde, TX",
+    "description": "Jonahlyn & Joe celebrated their wedding at Western Sky Wedding & Event Venue in Bulverde, Texas, with both their ceremony and reception taking place at the venue.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa7f6f379c5a7386b8cf254/1798594670059/thumb-5.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1258635881",
+    "lastmod": "2026-12-29",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-29T16:32:08",
+    "duration": 229
+  },
+  "https://www.markthomasfilms.com/films/brianne-matthew-la-cantera-resort-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/brianne-matthew-la-cantera-resort-wedding-film",
+    "title": "Brianne & Matthew Wedding Film | La Cantera Resort & Spa | San Antonio, TX",
+    "description": "Brianne & Matthew celebrated their wedding at La Cantera Resort & Spa in San Antonio, with both their ceremony and reception taking place at the resort.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6d4dd596fd027ce1661c1/1798594742599/thumb-13.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1258638279",
+    "lastmod": "2026-12-29",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-29T16:48:37",
+    "duration": 203
+  },
+  "https://www.markthomasfilms.com/films/brittany-jacoby-milestone-georgetown-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/brittany-jacoby-milestone-georgetown-wedding-film",
+    "title": "Brittany & Jacoby Wedding Film | The Milestone Georgetown | Georgetown, TX",
+    "description": "Brittany & Jacoby celebrated their wedding at The Milestone Georgetown in Georgetown, Texas, with both their ceremony and reception taking place at the venue.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6dc08db06fe717244a7b1/1798594814902/thumb-14.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1258639574",
+    "lastmod": "2026-12-29",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-29T16:57:54",
+    "duration": 225
+  },
+  "https://www.markthomasfilms.com/films/kelly-jason-nativity-bvm-kosciusko-hall-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/kelly-jason-nativity-bvm-kosciusko-hall-wedding-film",
+    "title": "Kelly & Jason Wedding Film | Nativity BVM & Kosciusko Hall",
+    "description": "Kelly and Jason married at Nativity of the Blessed Virgin Mary Catholic Church in Cestohowa, Texas, and celebrated at Kosciusko Hall in Stockdale.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa886793fbc6144eaa1d504/1798594894926/thumb-3.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1258642549",
+    "lastmod": "2026-12-29",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-29T17:16:45",
+    "duration": 249
   }
 };

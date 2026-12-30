@@ -33,3 +33,22 @@ Vimeo's embedded player independently exposes a valid VideoObject, as confirmed 
 The site article module enriches the existing native Article author and matching BlogPosting microdata from the verified native author and article image. It does not replace article content, add another top-level Article, or alter unrelated authors. Business logo is filled only when the native image matches the previously verified publisher logo. Optional priceRange is left unset without authoritative pricing. Existing VideoObject and breadcrumbs are unchanged. Verify rendered rich results after deployment; optional warnings do not invalidate otherwise valid items.
 
 Confirmed starting price: $3,500+. Added to the consolidated LocalBusiness when no priceRange already exists. The Article and BlogPosting author reference the shared organization by ID where available, rather than duplicating its URL. No street address is supplied without confirmed public business address information. Google rendered-page validation remains necessary.
+
+
+## Route-specific native film restorations
+
+The retirement title list remains intact. For explicitly approved replacements,
+the generator reads the exact `approvedNativeReplacements` map from
+`js/films-retired.js` (the same map used by the visitor-facing guard).
+It includes only the approved Vimeo ID at the exact canonical route when
+the published native film content contains the identified original block
+and exactly one distinct replacement block with the matching approved ID.
+Missing, duplicate, wrong, malformed, ambiguous, same-title alias or
+cross-route approved-player data are excluded. No player is created or
+native Squarespace content changed by the generator.
+
+For those restored routes only, an explicit timezone-aware native page
+`dateModified` supplies the last-modified calendar date when present;
+otherwise the existing native sitemap value is used. The rest of the
+catalog retains the original extraction and retirement behavior. Verify
+actual rendered playback separately from metadata extraction and oEmbed.

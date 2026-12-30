@@ -86,48 +86,230 @@ class Metadata(HTMLParser):
         elif tag == "link" and "canonical" in (a.get("rel") or "").lower().split():
             self.canonical = a.get("href") or ""
 
-def extract(raw, url, retired):
+
+def approved_native_replacements(source):
+    """Use the same exact route/title/original/approved map as the visitor guard."""
+    block = re.search(r"\bconst\s+approvedNativeReplacements\s*=\s*new Map\((\[[\s\S]*?\])\);", source)
+    if not block:
+        raise ValueError("Cannot locate approvedNativeReplacements")
+    rows = json.loads(block.group(1))
+    approved = {}
+    approved_ids = set()
+    for row in rows:
+        if not isinstance(row, list) or len(row) != 2:
+            raise ValueError("Invalid approved replacement row")
+        path, values = row
+        if (not isinstance(path, str) or not film_url(BASE + path)
+                or not isinstance(values, list) or len(values) != 4
+                or not all(isinstance(v, str) and v for v in values)):
+            raise ValueError("Invalid approved replacement identity")
+        title, old_block, old_id, new_id = values
+        if (not old_block.startswith("block-") or not old_id.isdigit()
+                or not new_id.isdigit() or old_id == new_id
+                or path in approved or path.endswith("/") or new_id in approved_ids
+                or new_id in EXCLUDED_VIMEO_IDS):
+            raise ValueError("Duplicate or malformed approved replacement")
+        approved[path] = (title, old_block, old_id, new_id)
+        approved_ids.add(new_id)
+    if not approved:
+        raise ValueError("Approved replacement map unexpectedly empty")
+    return approved
+
+
+def player_url(src):
+    """Accept Vimeo HTTPS player URLs only, never generic links or lookalikes."""
+    try:
+        u = urlsplit(src or "")
+        if (u.scheme != "https" or u.netloc != "player.vimeo.com"
+                or not re.fullmatch(r"/video/\d+", u.path)):
+            return None
+        hashes = parse_qs(u.query).get("h", [])
+        if len(set(hashes)) > 1:
+            return None
+        h = hashes[0] if hashes else ""
+        if h and not re.fullmatch(r"[A-Za-z0-9_-]+", h):
+            return None
+        return urlunsplit(("https", u.netloc, u.path, urlencode({"h": h}) if h else "", ""))
+    except (ValueError, TypeError):
+        return None
+
+
+class NativeMarkup(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.iframes = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "iframe":
+            sources = [value for key, value in attrs if key == "src"]
+            self.iframes.append(sources[0] if len(sources) == 1 else None)
+
+    handle_startendtag = handle_starttag
+
+
+class NativeFilmBlocks(HTMLParser):
+    """Read Squarespace native lazy video wrappers in the actual film content."""
+    VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
+            "meta", "param", "source", "track", "wbr"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack = []
+        self.contents = 0
+        self.blocks = []
+        self.extra_players = False
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        classes = set((a.get("class") or "").split())
+        in_content = any(x[1] for x in self.stack)
+        block = next((x[2] for x in reversed(self.stack) if x[2] is not None), None)
+        if "blog-item-content" in classes:
+            self.contents += 1
+            in_content = True
+        if in_content and "sqs-block-video" in classes:
+            block = dict(id=a.get("id"), native=a.get("data-sqsp-block") == "video",
+                         wrappers=[], iframes=[])
+            self.blocks.append(block)
+        if in_content:
+            if "sqs-video-wrapper" in classes:
+                if block is None:
+                    self.extra_players = True
+                else:
+                    block["wrappers"].append((a.get("data-provider-name"), a.get("data-html")))
+            if tag == "iframe":
+                if block is not None:
+                    block["iframes"].append(a.get("src"))
+                elif re.search(r"(?:vimeo\.com|youtube\.com|youtu\.be)", a.get("src") or ""):
+                    self.extra_players = True
+            elif tag == "video" and block is None:
+                self.extra_players = True
+        if tag not in self.VOID:
+            self.stack.append((tag, in_content, block))
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in self.VOID:
+            self.handle_endtag(tag)
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                del self.stack[i:]
+                break
+
+
+def native_block_player(block):
+    if not block["native"] or not block["id"] or len(block["wrappers"]) != 1:
+        return None
+    provider, markup = block["wrappers"][0]
+    if provider != "Vimeo" or not markup:
+        return None
+    parsed = NativeMarkup()
+    parsed.feed(markup)
+    if len(parsed.iframes) != 1:
+        return None
+    player = player_url(parsed.iframes[0])
+    if not player or len(block["iframes"]) > 1:
+        return None
+    # A hydrated iframe, if present, must agree with the serialized identity.
+    if any(player_url(src) != player for src in block["iframes"]):
+        return None
+    return player
+
+
+def approved_native_player(raw, headline, expected):
+    title, old_block_id, old_video_id, approved_video_id = expected
+    if headline != title:
+        return None
+    parsed = NativeFilmBlocks()
+    parsed.feed(raw)
+    if parsed.contents != 1 or parsed.extra_players or len(parsed.blocks) != 2:
+        return None
+    original = []
+    approved = []
+    for block in parsed.blocks:
+        player = native_block_player(block)
+        if not player:
+            return None
+        video_id = urlsplit(player).path.rsplit("/", 1)[-1]
+        if block["id"] == old_block_id and video_id == old_video_id:
+            original.append(player)
+        elif block["id"] != old_block_id and video_id == approved_video_id:
+            approved.append(player)
+        else:
+            return None
+    if len(original) != 1 or len(approved) != 1:
+        return None
+    return approved[0]
+
+
+def extract(raw, url, retired, approved=None):
     p = Metadata()
     p.feed(raw)
     m = p.meta
     headline = text_metadata(m.get("headline", ""))
+    approved = approved or {}
+    expected = approved.get(urlsplit(url).path.rstrip("/"))
     if not headline:
+        if expected:
+            return "approved-native-mismatch", None
         raise ValueError("Missing headline; cannot check retirement list")
-    if clean(headline).lower() in retired:
+    if not expected and clean(headline).lower() in retired:
         return "retired", None
     if any(re.search(r"\b(?:noindex|none)\b", m.get(k, ""), re.I) for k in ("robots", "googlebot", "bingbot")):
         return "noindex", None
     canonical = p.canonical or m.get("og:url", "")
     if not film_url(canonical) or canonical.rstrip("/") != url.rstrip("/"):
+        if expected:
+            return "approved-native-mismatch", None
         raise ValueError(f"Unexpected canonical: {canonical}")
-    # Squarespace serializes iframe markup inside HTML attributes.
-    decoded = html.unescape(html.unescape(raw)).replace("\\/", "/").replace("\\u0026", "&")
-    found = re.findall(r'https://player\.vimeo\.com/video/\d+(?:\?[^\s"\'<>\\]+)?', decoded)
-    players = {}
-    for player in found:
-        u = urlsplit(player)
-        h = parse_qs(u.query).get("h", [""])[0]
-        hashes = players.setdefault(u.path, set())
-        if h:
-            hashes.add(h)
-    if not players:
-        return "no-vimeo-player", None
-    if len(players) != 1:
-        raise ValueError(f"Multiple Vimeo players: {list(players)}")
-    path, hashes = next(iter(players.items()))
-    if len(hashes) > 1:
-        raise ValueError("Conflicting Vimeo privacy hashes")
-    if path.rsplit("/", 1)[-1] in EXCLUDED_VIMEO_IDS:
-        return "removed-vimeo-upload", None
-    player = urlunsplit(("https", "player.vimeo.com", path, urlencode({"h": next(iter(hashes))}) if hashes else "", ""))
+    if expected:
+        player = approved_native_player(raw, headline, expected)
+        if not player:
+            return "approved-native-mismatch", None
+    else:
+        # Squarespace serializes iframe markup inside HTML attributes.
+        decoded = html.unescape(html.unescape(raw)).replace("\\/", "/").replace("\\u0026", "&")
+        found = re.findall(r'https://player\.vimeo\.com/video/\d+(?:\?[^\s"\'<>\\]+)?', decoded)
+        players = {}
+        for player in found:
+            u = urlsplit(player)
+            h = parse_qs(u.query).get("h", [""])[0]
+            hashes = players.setdefault(u.path, set())
+            if h:
+                hashes.add(h)
+        if not players:
+            return "no-vimeo-player", None
+        if any(path.rsplit("/", 1)[-1] in {row[3] for row in approved.values()} for path in players):
+            return "approved-player-wrong-route", None
+        if len(players) != 1:
+            raise ValueError(f"Multiple Vimeo players: {list(players)}")
+        path, hashes = next(iter(players.items()))
+        if len(hashes) > 1:
+            raise ValueError("Conflicting Vimeo privacy hashes")
+        if path.rsplit("/", 1)[-1] in EXCLUDED_VIMEO_IDS:
+            return "removed-vimeo-upload", None
+        player = urlunsplit(("https", "player.vimeo.com", path, urlencode({"h": next(iter(hashes))}) if hashes else "", ""))
     title = re.sub(r"\s*[—–|]\s*Mark Thomas Films\s*$", "", text_metadata(m.get("og:title")) or headline, flags=re.I)
     description = text_metadata(m.get("named-description") or m.get("description") or m.get("og:description", ""))
     thumb = urlsplit(m.get("og:image") or m.get("thumbnailurl", ""))
     if not title or not description or thumb.scheme not in ("http", "https") or not thumb.netloc:
         raise ValueError("Missing required video metadata")
-    return "candidate", dict(url=canonical, title=title, description=description[:2048],
-                             thumbnail=urlunsplit(("https", thumb.netloc, thumb.path, thumb.query, "")),
-                             player=player)
+    record = dict(url=canonical, title=title, description=description[:2048],
+                  thumbnail=urlunsplit(("https", thumb.netloc, thumb.path, thumb.query, "")),
+                  player=player)
+    # The restored native page has an authoritative local modification date;
+    # Squarespace sitemap entries can lag a newly saved film. Other records
+    # retain the existing sitemap lastmod behavior.
+    if expected and m.get("datemodified"):
+        try:
+            modified = datetime.fromisoformat(m["datemodified"].replace("Z", "+00:00"))
+            if modified.tzinfo is not None:
+                record["lastmod"] = modified.date().isoformat()
+        except ValueError:
+            pass
+    return "candidate", record
 
 def oembed_player(markup, original):
     u = urlsplit(original)
@@ -198,19 +380,23 @@ def main():
     ap.add_argument("--browser-metadata", type=Path, default=ROOT / "dist/video-metadata.js")
     ap.add_argument("--report", type=Path, default=Path("/tmp/mtf-video-sitemap.report.json"))
     args = ap.parse_args()
-    retired = retired_titles((ROOT / "js/films-retired.js").read_text(encoding="utf-8"))
+    retirement_source = (ROOT / "js/films-retired.js").read_text(encoding="utf-8")
+    retired = retired_titles(retirement_source)
+    approved = approved_native_replacements(retirement_source)
     source, _, _ = fetch(BASE + "/sitemap.xml")
     films = discover(source)
     def inspect(url):
         try:
             raw, final, robots = fetch(url)
             if final.rstrip("/") != url.rstrip("/"):
+                if urlsplit(url).path.rstrip("/") in approved:
+                    return "approved-native-mismatch", url, None
                 raise ValueError(f"Unexpected redirect to {final}")
             if re.search(r"\b(?:noindex|none)\b", robots, re.I):
                 return "noindex", url, None
-            status, data = extract(raw, url, retired)
+            status, data = extract(raw, url, retired, approved)
             if data:
-                data["lastmod"] = films[url]
+                data.setdefault("lastmod", films[url])
             return status, url, data
         except Exception as e:
             return "error", url, str(e)

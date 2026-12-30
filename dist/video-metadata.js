@@ -914,6 +914,17 @@ window.MTF.videoMetadata = {
     "duration": 729,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/aileen-ryan-st-peter-cana-ballroom-boerne-wedding": {
+    "url": "https://www.markthomasfilms.com/films/aileen-ryan-st-peter-cana-ballroom-boerne-wedding",
+    "title": "Aileen + Ryan Wedding Film | St. Peter the Apostle Catholic Church & Cana Ballroom | Boerne, TX",
+    "description": "Aileen + Ryan celebrated their wedding day in Boerne, Texas, with their ceremony at St. Peter the Apostle Catholic Church and their reception at Cana Ballroom.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4c18c0780ed182b081c99/1798653076684/thumb-2.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1258797871",
+    "lastmod": "2026-12-30",
+    "oembed_player_checked": true,
+    "uploadDate": "2026-12-30T11:47:50",
+    "duration": 232
+  },
   "https://www.markthomasfilms.com/films/ashley-clayton-panna-maria-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/ashley-clayton-panna-maria-wedding-film",
     "title": "Ashley & Clayton Wedding Film | Immaculate Conception Catholic Church | Panna Maria, TX",

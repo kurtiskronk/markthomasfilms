@@ -1,4 +1,4 @@
-/* Mark Thomas Films — related film index (174 records). */
+/* Mark Thomas Films — related film index (172 records). */
 (function () {
 	"use strict";
 	window.MTF = window.MTF || {};
@@ -140,7 +140,6 @@
 		["/films/kimberly-justin-marquardt-ranch-wedding-film","Kimberly & Justin","2025-02-06",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
 		["/films/amanda-scott-la-cantera-resort-wedding-film","Amanda & Scott","2025-02-06",["La Cantera Resort & Spa","San Antonio","TEXAS HILL COUNTRY"]],
 		["/films/katie-owen-biga-on-the-banks-san-antonio-wedding-film","Katie & Owen","2025-02-04",["Biga on the Banks","San Antonio","TX"]],
-		["/films/eva-ricardo-little-flower-basilica-westin-riverwalk-wedding-film","Eva & Ricardo","2025-01-24",["Basilica of the National Shrine of the Little Flower","The Westin Riverwalk","San Antonio","TX"]],
 		["/films/justin-stephanie-le-san-michele-buda-wedding-film","Justin & Stephanie","2025-01-08",["Le San Michele","Buda","TX","TEXAS HILL COUNTRY"]],
 		["/films/eva-joshua-bethany-lutheran-hyatt-regency-austin-wedding-film","Eva+Josh","2025-01-07",["Bethany Lutheran Church","Hyatt Regency Austin","Austin","TX"]],
 		["/films/brianne-matthew-la-cantera-resort-wedding-film","Brianne & Matthew","2024-12-25",["La Cantera Resort & Spa","San Antonio","TX","TEXAS HILL COUNTRY"]],
@@ -152,7 +151,6 @@
 		["/films/jessie-james-marquardt-ranch-wedding-film","Jessie & James","2024-10-10",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
 		["/films/katie-david-las-brisas-fayetteville-wedding-film","Katie & David","2024-10-02",["Las Brisas","Fayetteville","TX"]],
 		["/films/courtney-jeffrey-new-braunfels-bible-church-wedding-film","Courtney & Jeffrey","2024-09-26",["New Braunfels Bible Church","New Braunfels Civic & Convention Center","New Braunfels","TX","TEXAS HILL COUNTRY"]],
-		["/films/amanda-bazan-hofmann-ranch-wedding-film","Amanda & Bazan","2024-09-12",["St. Rose of Lima Catholic Church","Hofmann Ranch","San Antonio","Castroville","TX","TEXAS HILL COUNTRY"]],
 		["/films/ashley-stephen-boulder-springs-wedding-film","Ashley & Stephen","2024-09-05",["Boulder Springs","New Braunfels","TX"]],
 		["/films/amanda-jordan-marquardt-ranch-wedding-film","Amanda & Jordan","2024-08-18",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
 		["/films/clarissa-amp-seth","Clarissa & Seth","2024-08-15",["Ring Mountain","Comfort","TX","TEXAS HILL COUNTRY"]],

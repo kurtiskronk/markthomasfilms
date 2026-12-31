@@ -74,3 +74,18 @@ class ExtractionTests(unittest.TestCase):
             result = json.loads(report.read_text())
             self.assertEqual(result["included"], 1)
             self.assertIn({"url": second, "reason": "unverified-vimeo-player"}, result["excluded"])
+
+    def test_exact_duplicate_pair_uses_only_approved_player(self):
+        route = "/films/test-pair"
+        url = g.BASE + route
+        pairs = {route: {"title": "A & B", "oldBlock": "old-block", "oldId": "123", "newBlock": "new-block", "newId": "456"}}
+        source = "const supersededNativePlayers = " + json.dumps(pairs) + ";"
+        self.assertEqual(g.superseded_native_players(source), pairs)
+        raw = f'<meta itemprop="headline" content="A &amp; B"><meta property="og:url" content="{url}"><meta name="description" content="Description"><meta property="og:image" content="https://example.com/image.jpg"><div id="old-block"><iframe src="https://player.vimeo.com/video/123"></iframe></div><div id="new-block"><iframe src="https://player.vimeo.com/video/456?h=abcd"></iframe></div>'
+        self.assertEqual(g.extract(raw, url, set(), pairs)[1]["player"], "https://player.vimeo.com/video/456?h=abcd")
+        with self.assertRaises(ValueError):
+            g.extract(raw, url, set(), {})
+        with self.assertRaises(ValueError):
+            g.extract(raw.replace("old-block", "another-block"), url, set(), pairs)
+        with self.assertRaises(ValueError):
+            g.extract(raw.replace("/video/456", "/video/789"), url, set(), pairs)

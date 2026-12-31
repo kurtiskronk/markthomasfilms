@@ -73,6 +73,10 @@ def retired_titles(source):
         raise ValueError("Retired film list is malformed")
     return {clean(x.replace("\\'", "'")).lower() for x in titles}
 
+def superseded_native_players(source):
+    block = re.search(r"\bconst\s+supersededNativePlayers\s*=\s*(\{[\s\S]*?\});", source)
+    return json.loads(block.group(1)) if block else {}
+
 class Metadata(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -90,7 +94,7 @@ class Metadata(HTMLParser):
         elif tag == "link" and "canonical" in (a.get("rel") or "").lower().split():
             self.canonical = a.get("href") or ""
 
-def extract(raw, url, retired):
+def extract(raw, url, retired, replacements=None):
     p = Metadata()
     p.feed(raw)
     m = p.meta
@@ -117,7 +121,14 @@ def extract(raw, url, retired):
     if not players:
         return "no-vimeo-player", None
     if len(players) != 1:
-        raise ValueError(f"Multiple Vimeo players: {list(players)}")
+        # Source HTML preserves legacy blocks for these exact verified pairs.
+        expected = (replacements or {}).get(urlsplit(canonical).path.rstrip("/"))
+        if (not expected or headline != expected["title"]
+                or set(players) != {"/video/" + expected["oldId"], "/video/" + expected["newId"]}
+                or expected["oldBlock"] not in raw or expected["newBlock"] not in raw):
+            raise ValueError(f"Multiple Vimeo players: {list(players)}")
+        approved = "/video/" + expected["newId"]
+        players = {approved: players[approved]}
     path, hashes = next(iter(players.items()))
     if len(hashes) > 1:
         raise ValueError("Conflicting Vimeo privacy hashes")
@@ -202,7 +213,9 @@ def main():
     ap.add_argument("--browser-metadata", type=Path, default=ROOT / "dist/video-metadata.js")
     ap.add_argument("--report", type=Path, default=Path("/tmp/mtf-video-sitemap.report.json"))
     args = ap.parse_args()
-    retired = retired_titles((ROOT / "js/films-retired.js").read_text(encoding="utf-8"))
+    retirement_source = (ROOT / "js/films-retired.js").read_text(encoding="utf-8")
+    retired = retired_titles(retirement_source)
+    replacements = superseded_native_players(retirement_source)
     source, _, _ = fetch(BASE + "/sitemap.xml")
     films = discover(source)
     def inspect(url):
@@ -212,7 +225,7 @@ def main():
                 raise ValueError(f"Unexpected redirect to {final}")
             if re.search(r"\b(?:noindex|none)\b", robots, re.I):
                 return "noindex", url, None
-            status, data = extract(raw, url, retired)
+            status, data = extract(raw, url, retired, replacements)
             if data:
                 data["lastmod"] = films[url]
             return status, url, data

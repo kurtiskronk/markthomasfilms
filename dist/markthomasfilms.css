@@ -1465,14 +1465,7 @@ html.mtf-film-archive-page
   border: 0;
 }
 
-/* Decorative autoplay hero should not intercept clicks/taps. */
-.mtf-films-header__hero:not(.mtf-films-header__hero--reduced-motion)
-.mtf-films-header__hero-frame {
-  pointer-events: none;
-}
-
-/* Reduced-motion visitors get a normal, user-controlled Vimeo player. */
-.mtf-films-header__hero--reduced-motion
+/* Vimeo's sound and playback controls must accept pointer input. */
 .mtf-films-header__hero-frame {
   pointer-events: auto;
 }

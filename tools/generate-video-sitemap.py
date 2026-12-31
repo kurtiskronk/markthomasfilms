@@ -64,9 +64,13 @@ def retired_titles(source):
     block = re.search(r"\bconst\s+retiredTitles\s*=\s*\[([\s\S]*?)\];", source)
     if not block:
         raise ValueError("Cannot locate retiredTitles")
-    titles = re.findall(r"'((?:\\.|[^'\\])*)'", block.group(1))
+    body = block.group(1)
+    # An explicitly empty array is valid after the retirement list is cleared.
+    if not body.strip():
+        return set()
+    titles = re.findall(r"'((?:\\.|[^'\\])*)'", body)
     if not titles:
-        raise ValueError("Retired film list unexpectedly empty")
+        raise ValueError("Retired film list is malformed")
     return {clean(x.replace("\\'", "'")).lower() for x in titles}
 
 class Metadata(HTMLParser):
@@ -262,10 +266,21 @@ def main():
             if warning:
                 warnings.append({"url": record["url"], "reason": warning})
     report["vimeo_metadata_warnings"] = warnings
+    # Empty retirement lists expose unpublished/removed player references.
+    # Do not add a video to the sitemap without verified Vimeo metadata.
+    unverified = [r for r in records if not r.get("oembed_player_checked")]
+    records = [r for r in records if r.get("oembed_player_checked")]
+    exclusions.extend({"url": r["url"], "reason": "unverified-vimeo-player"} for r in unverified)
+    report["included"] = len(records)
+    report["excluded"] = exclusions
     report["with_upload_date"] = sum(bool(r.get("uploadDate")) for r in records)
     report["with_duration"] = sum(bool(r.get("duration")) for r in records)
     args.report.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(f'Vimeo metadata: {report["with_upload_date"]} upload dates; {report["with_duration"]} durations; {len(warnings)} warnings')
+    if not records:
+        raise SystemExit("No verified video players; previous sitemap preserved.")
+    if args.output.exists() and len(records) < previous * 0.9:
+        raise SystemExit("Verified entry count fell by more than 10%; review before replacing sitemap.")
     xml = render(records)
     ET.fromstring(xml)
     args.output.parent.mkdir(parents=True, exist_ok=True)

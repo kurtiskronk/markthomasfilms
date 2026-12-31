@@ -13,48 +13,7 @@
 
 	window.MTF = window.MTF || {};
 
-	const retiredTitles = [
-		'Addison & Austin',
-		'Ashley & Stephen',
-		'Amanda and Bazan',
-		'Amanda & Bazan',
-		'Amanda & Jordan',
-		'Amanda & Scott',
-		'Amy & John',
-		'Clarissa & Seth',
-		'Kelly & Alejandro',
-		'Kelly & Jason',
-		'Colleen & Brent',
-		'Ashley & Neil',
-		'Aly & Nathan',
-		'Grace & Daniel',
-		'Jeff & Courtney',
-		'Jennifer & Gerardo',
-		'Jonahlyn & Joe',
-		'Kelli & Stephen',
-		'Lauren & Ryan',
-		'Madeline and Greg',
-		'Madeline & Greg',
-		'Ricky & Emily',
-		'Bailey & Landon',
-		'Courtney & Jeffrey',
-		'Craig & Amanda',
-		'Desiree & Richie',
-		'Emily & John',
-		'Erin & John',
-		'Eva & Ricardo',
-		'Fallon & Carl',
-		'Gloria & Gabe',
-		'Hillary & Michael',
-		'Brent & Hillary',
-		'Brianne & Matthew',
-		'Brittany & Jacoby',
-		'Calley & Scott',
-		'Casey & Ashley',
-		'Catalina & Thomas',
-		'Rosalie & Jesus',
-		'Caitlin & Austin',
-	];
+	const retiredTitles = [];
 
 	function normalize(value) {
 		return String(value || '')

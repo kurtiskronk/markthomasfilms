@@ -1,6 +1,9 @@
 import importlib.util
 from pathlib import Path
 import unittest
+import json
+import tempfile
+from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
 spec = importlib.util.spec_from_file_location("generator", Path(__file__).with_name("generate-video-sitemap.py"))
@@ -36,3 +39,38 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(g.oembed_player(markup, original), {"player": original + "?h=abc"})
         self.assertEqual(g.oembed_player(markup.replace("/123?", "/124?"), original), {})
         self.assertEqual(g.oembed_player(markup, original + "?h=xyz"), {})
+
+    def test_explicit_empty_retirement_list(self):
+        self.assertEqual(g.retired_titles("const retiredTitles = [];"), set())
+        self.assertEqual(g.retired_titles("const retiredTitles = [\n ];"), set())
+        self.assertEqual(g.retired_titles("const retiredTitles = ['A & B'];"), {"a & b"})
+        with self.assertRaises(ValueError):
+            g.retired_titles("const retiredTitles = [unknown];")
+        with self.assertRaises(ValueError):
+            g.retired_titles("const differentList = [];")
+
+    def test_empty_list_sitemap_excludes_unverified_player(self):
+        first, second = [g.BASE + "/films/" + name for name in ("ready", "blank")]
+        sitemap = f'<urlset xmlns="{g.SM}"><url><loc>{first}</loc></url><url><loc>{second}</loc></url></urlset>'
+        def fake_fetch(url):
+            if url.endswith("/sitemap.xml"):
+                return sitemap, url, ""
+            video_id = "123" if url == first else "456"
+            raw = f'<meta itemprop="headline" content="Example"><meta property="og:url" content="{url}"><meta name="description" content="Description"><meta property="og:image" content="https://example.com/image.jpg"><iframe src="https://player.vimeo.com/video/{video_id}"></iframe>'
+            return raw, url, ""
+        def fake_vimeo(record):
+            if record["url"] == second:
+                raise ValueError("Vimeo player unavailable")
+            return {"oembed_player_checked": True, "uploadDate": "2026-12-31T00:00:00", "duration": 90}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "js").mkdir()
+            (root / "js/films-retired.js").write_text("const retiredTitles = [];")
+            out, metadata, browser, report = [root / name for name in ("sitemap.xml", "metadata.json", "metadata.js", "report.json")]
+            with patch.object(g, "ROOT", root), patch.object(g, "fetch", fake_fetch), patch.object(g, "vimeo_metadata", fake_vimeo), patch("sys.argv", ["generator", "--output", str(out), "--metadata", str(metadata), "--browser-metadata", str(browser), "--report", str(report)]):
+                g.main()
+            self.assertEqual(list(json.loads(metadata.read_text())), [first])
+            self.assertEqual(ET.parse(out).getroot().findall(f"{{{g.SM}}}url")[0].findtext(f"{{{g.SM}}}loc"), first)
+            result = json.loads(report.read_text())
+            self.assertEqual(result["included"], 1)
+            self.assertIn({"url": second, "reason": "unverified-vimeo-player"}, result["excluded"])

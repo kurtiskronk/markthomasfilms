@@ -1,4 +1,4 @@
-/* Mark Thomas Films — related film index (174 records). */
+/* Mark Thomas Films — related film index (186 records). */
 (function () {
 	"use strict";
 	window.MTF = window.MTF || {};
@@ -140,7 +140,6 @@
 		["/films/kimberly-justin-marquardt-ranch-wedding-film","Kimberly & Justin","2025-02-06",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
 		["/films/amanda-scott-la-cantera-resort-wedding-film","Amanda & Scott","2025-02-06",["La Cantera Resort & Spa","San Antonio","TEXAS HILL COUNTRY"]],
 		["/films/katie-owen-biga-on-the-banks-san-antonio-wedding-film","Katie & Owen","2025-02-04",["Biga on the Banks","San Antonio","TX"]],
-		["/films/eva-ricardo-little-flower-basilica-westin-riverwalk-wedding-film","Eva & Ricardo","2025-01-24",["Basilica of the National Shrine of the Little Flower","The Westin Riverwalk","San Antonio","TX"]],
 		["/films/justin-stephanie-le-san-michele-buda-wedding-film","Justin & Stephanie","2025-01-08",["Le San Michele","Buda","TX","TEXAS HILL COUNTRY"]],
 		["/films/eva-joshua-bethany-lutheran-hyatt-regency-austin-wedding-film","Eva+Josh","2025-01-07",["Bethany Lutheran Church","Hyatt Regency Austin","Austin","TX"]],
 		["/films/brianne-matthew-la-cantera-resort-wedding-film","Brianne & Matthew","2024-12-25",["La Cantera Resort & Spa","San Antonio","TX","TEXAS HILL COUNTRY"]],
@@ -152,13 +151,12 @@
 		["/films/jessie-james-marquardt-ranch-wedding-film","Jessie & James","2024-10-10",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
 		["/films/katie-david-las-brisas-fayetteville-wedding-film","Katie & David","2024-10-02",["Las Brisas","Fayetteville","TX"]],
 		["/films/courtney-jeffrey-new-braunfels-bible-church-wedding-film","Courtney & Jeffrey","2024-09-26",["New Braunfels Bible Church","New Braunfels Civic & Convention Center","New Braunfels","TX","TEXAS HILL COUNTRY"]],
-		["/films/amanda-bazan-hofmann-ranch-wedding-film","Amanda & Bazan","2024-09-12",["St. Rose of Lima Catholic Church","Hofmann Ranch","San Antonio","Castroville","TX","TEXAS HILL COUNTRY"]],
 		["/films/ashley-stephen-the-milestone-new-braunfels-wedding-film","Ashley & Stephen","2024-09-05",["The Milestone New Braunfels","New Braunfels","TX"]],
 		["/films/amanda-jordan-marquardt-ranch-wedding-film","Amanda & Jordan","2024-08-18",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
 		["/films/clarissa-amp-seth","Clarissa & Seth","2024-08-15",["Ring Mountain","Comfort","TX","TEXAS HILL COUNTRY"]],
 		["/films/heidi-clayton-nativity-bvm-cestohowa-wedding-film","Heidi & Clayton","2024-08-12",["Nativity of the Blessed Virgin Mary Catholic Church","Cestohowa","TX"]],
 		["/films/holly-cade-lodge-bridal-veil-falls-wedding-film","Holly & Cade","2024-08-02",["The Lodge at Bridal Veil Falls","Spring Branch","TX","TEXAS HILL COUNTRY"]],
-		["/films/brent-hillary-celebrated-their-wedding-at-marquardt-ranch-in-boerne-texas-with-both-their-ceremony-and-reception-taking-place-at-the-venue","Brent & Hillary","2024-08-01",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
+		["/films/brent-hillary-marquardt-ranch-wedding-film","Brent & Hillary","2024-08-01",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
 		["/films/hillary-michael-marquardt-ranch-wedding-film","Hillary & Michael","2024-07-31",["The Marquardt Ranch","Boerne","TX","TEXAS HILL COUNTRY"]],
 		["/films/fallon-carl-milestone-new-braunfels-wedding-film","Fallon & Carl","2024-07-31",["The Milestone New Braunfels","New Braunfels","TX","TEXAS HILL COUNTRY"]],
 		["/films/cj-keith-blessed-sacrament-poth-wedding-film","CJ & Keith","2024-07-31",["Blessed Sacrament Catholic Church","Kosciusko Hall","Poth","Stockdale","TX"]],
@@ -172,15 +170,29 @@
 		["/films/gloria-gabe-marquardt-ranch-wedding-film","Gloria & Gabe","2024-03-14",["Boerne","TX","TEXAS HILL COUNTRY","The Marquardt Ranch"]],
 		["/films/anna-bradley-chandelier-of-gruene-wedding-film","Anna & Bradley","2024-02-10",["Chandelier of Gruene","New Braunfels","TX","TEXAS HILL COUNTRY"]],
 		["/films/alexis-chase-rio-cibolo-ranch-wedding-film","Alexis & Chase","2024-01-13",["Rio Cibolo Ranch","Marion","TX"]],
+		["/films/mary-anne-stephen-bridal-veil-falls-wedding-film","Mary Anne & Stephen","2023-12-29",["Spring Branch","Lodge at Bridal Veil Falls","Wedding Film","Texas Hill Country"]],
+		["/films/mark-irma-westin-riverwalk-wedding-film","Mark & Irma","2023-12-28",["The Westin Riverwalk","San Antonio","Wedding Film"]],
+		["/films/michael-jamie-japanese-tea-garden-wedding-film","Michael & Jamie","2023-12-27",["Japanese Tea Garden","Boiler House","San Antonio","Wedding Film"]],
+		["/films/megan-paulo-sacred-heart-chapel-alzafar-wedding-film","Megan & Paulo","2023-12-26",["San Antonio","Sacred Heart Conventual Chapel","Alzafar Shrine Temple"]],
+		["/films/michelle-calvin-chateau-cocomar-wedding-film","Michelle & Calvin","2023-12-25",["Château Cocomar","Houston"]],
+		["/films/vanessa-roger-park-31-wedding-film","Vanessa & Roger","2023-12-24",["Park 31"]],
+		["/films/michaela-kyle-st-hedwig-wedding-film","Michaela & Kyle","2023-12-22",["St. Hedwig","American Legion Hall","Wedding Film"]],
 		["/films/craig-amanda-milestone-new-braunfels-wedding-film","Craig & Amanda","2023-11-04",["The Milestone New Braunfels","New Braunfels","TX","TEXAS HILL COUNTRY"]],
 		["/films/emily-robert-st-elizabeth-ann-seton-san-antonio-wedding-film","Emily & Robert","2023-10-02",["St. Elizabeth Ann Seton Catholic Church","Los Encinos","San Antonio","TX"]],
 		["/films/fallon-landry-marquardt-ranch-wedding-filmfallon-amp-landry","Fallon & Landry","2023-07-27",["Boerne","TX","TEXAS HILL COUNTRY","The Marquardt Ranch"]],
 		["/films/eric-darling-crossroads-baptist-church-wedding-film","Eric & Darling","2023-05-25",["Crossroads Baptist Church","San Antonio","TX"]],
-		["/films/grace-daniel-holy-spirit-catholic-church-wedding-film","Grace & Daniel","2023-04-27",["Holy Spirit Catholic Church","San Antonio","TX"]]
+		["/films/grace-daniel-holy-spirit-catholic-church-wedding-film","Grace & Daniel","2023-04-27",["Holy Spirit Catholic Church","San Antonio","TX"]],
+		["/films/lauren-chris-chandelier-of-gruene-wedding-film","Lauren & Chris","2022-12-22",["Chandelier of Gruene","New Braunfels"]],
+		["/films/niki-ken-parker-chapel-weston-centre-wedding-film","Niki & Ken","2018-11-17",["San Antonio","Parker Chapel","Trinity University","Weston Centre"]],
+		["/films/wycoda-vince-panna-maria-yorktown-wedding-film","Wycoda & Vince","2018-10-06",["Panna Maria","Panna Maria Catholic Church","Yorktown"]],
+		["/films/victoria-kyle-kendall-point-wedding-film","Victoria & Kyle","2018-06-09",["Kendall Point","Boerne"]],
+		["/films/marianne-arturo-stonehaven-new-braunfels-wedding-film","Marianne & Arturo","2018-01-15",["The Milestone New Braunfels","New Braunfels"]],
+		["/films/megan-john-st-jerome-san-antonio-wedding-film","Megan & John","2017-10-21",["St. Jerome Catholic Church","San Antonio"]],
+		["/films/mari-dan-outdoor-wedding-film","Mari & Dan","2017-09-01",["Outdoor Wedding"]]
 	];
 	window.MTF.filmIndex = {
 		schemaVersion: 1,
-		generatedAt: "2026-09-24T15:27:45.763Z",
+		generatedAt: "2026-12-31T22:25:00.000Z",
 		films: rows.map(function (r) {
 			return { url:r[0], title:r[1], published:r[2], thumbnail:null, tags:r[3] };
 		})

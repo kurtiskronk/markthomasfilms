@@ -836,7 +836,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'LOCATION',
 		title: 'Helotes Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in Helotes, Texas',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1258263420',
 		paragraph: 'Mark Thomas Films has filmed weddings in Helotes, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in Helotes'
 	},
@@ -1147,7 +1147,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'LOCATION',
 		title: 'La Vernia Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in La Vernia, Texas',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1258332588',
 		paragraph: 'Mark Thomas Films has filmed weddings in La Vernia, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in La Vernia'
 	}
@@ -1719,7 +1719,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'LOCATION',
 		title: 'Spring Branch Wedding Videographer',
 		subtitle: 'Wedding Films & Photography in Spring Branch, Texas',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1258332718',
 		paragraph: 'Mark Thomas Films has filmed weddings in Spring Branch, preserving the vows, voices, relationships, and unscripted moments that make each celebration personal. We plan coverage around the actual venues, timelines, light, and audio needs of the day so the location adds atmosphere without distracting from the people at the center of the story.',
 		galleryTitle: 'Wedding Films in Spring Branch'
 	},
@@ -2142,7 +2142,7 @@ window.MTF.filmTagContext = {
 		eyebrow: 'VENUE',
 		title: 'The Marquardt Ranch Wedding Videographer',
 		subtitle: 'Wedding Films & Photography at The Marquardt Ranch',
-		heroVideoUrl: '',
+		heroVideoUrl: 'https://vimeo.com/1258332818',
 		paragraph: 'Mark Thomas Films has filmed weddings at The Marquardt Ranch, using the ranch setting and surrounding landscape naturally while planning for ceremony audio, changing light, portraits, and the flow into the reception. Our approach keeps the people, relationships, vows, and spontaneous moments at the center of the story.',
 		galleryTitle: 'Wedding Films at The Marquardt Ranch'
 	}

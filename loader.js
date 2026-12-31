@@ -55,7 +55,8 @@
 				'js/forms.js',
 				'js/site.js',
 				'js/site-business-schema.js',
-				'js/site-article-schema.js'
+				'js/site-article-schema.js',
+				'js/site-audit-content.js'
 		];
 
 		// Vimeo supplies its own VideoObject inside the embedded player.
@@ -68,7 +69,7 @@
 						'/' +
 						filename +
 						'?v=' +
-						encodeURIComponent(assetVersion)
+						encodeURIComponent(assetVersion + (filename === 'js/films-related-index.js' || filename === 'js/site-audit-content.js' ? '-audit-20261231' : ''))
 				);
 		}
 

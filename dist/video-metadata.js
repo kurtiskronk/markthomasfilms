@@ -1178,6 +1178,17 @@ window.MTF.videoMetadata = {
     "duration": 793,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/rosalie-jesus-club-at-garden-ridge-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/rosalie-jesus-club-at-garden-ridge-wedding-film",
+    "title": "Rosalie & Jesus | The Club at Garden Ridge Wedding Film",
+    "description": "Rosalie and Jesus celebrated their wedding at The Club at Garden Ridge in Garden Ridge, Texas, just outside San Antonio.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4272fe3ec0a45495bcd8b/1798794176502/thumb-7.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259072830",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:32:05",
+    "duration": 213
+  },
   "https://www.markthomasfilms.com/films/lauren-alec-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/lauren-alec-kendall-point-wedding-film",
     "title": "Lauren & Alec | Kendall Point Wedding Film | Boerne, TX",
@@ -1188,6 +1199,17 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-09-10T06:41:25",
     "duration": 678,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/amy-john-kendall-point-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/amy-john-kendall-point-wedding-film",
+    "title": "Amy & John | Kendall Point Wedding Film | Boerne, TX",
+    "description": "Amy and John celebrated their wedding at Kendall Point in Boerne, Texas, surrounded by the scenery of the Texas Hill Country.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa43a48864c8746bf0a4b5f/1798793750492/thumb-3.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259072828",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:32:05",
+    "duration": 200
   },
   "https://www.markthomasfilms.com/films/kersten-jordan-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kersten-jordan-kendall-point-wedding-film",
@@ -1233,6 +1255,39 @@ window.MTF.videoMetadata = {
     "duration": 231,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/kelly-alejandro-eilan-hotel-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/kelly-alejandro-eilan-hotel-wedding-film",
+    "title": "Kelly & Alejandro Wedding Film | Éilan Hotel | San Antonio, TX",
+    "description": "Kelly and Alejandro celebrated their wedding at Éilan Hotel in San Antonio, Texas, with their ceremony and reception both taking place at the hotel.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa8858d94f5416d1e12cd4b/1798790207715/thumb-2.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259072829",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:32:05",
+    "duration": 197
+  },
+  "https://www.markthomasfilms.com/films/madeline-amp-greg": {
+    "url": "https://www.markthomasfilms.com/films/madeline-amp-greg",
+    "title": "Madeline & Greg | The Veranda Wedding | San Antonio, TX",
+    "description": "Madeline and Greg celebrated their wedding at The Veranda in San Antonio, Texas, a historic property tucked among mature oak trees in the heart of the city. With its stone estate house, open lawns and inviting outdoor spaces, The Veranda gives a wedding day a setting that feels distinctly San Antonio while still feeling removed from the middle of the city.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6aa312b3a60b5f204467df71/1789072051245/thumb.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259072827",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:32:05",
+    "duration": 208
+  },
+  "https://www.markthomasfilms.com/films/ashley-neil-marquardt-ranch-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/ashley-neil-marquardt-ranch-wedding-film",
+    "title": "Ashley & Neil Wedding Film | Marquardt Ranch | Boerne, TX",
+    "description": "Ashley & Neil celebrated their wedding at Marquardt Ranch in Boerne, Texas, with both their ceremony and reception taking place at the venue.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6a7110780ed182b2994fa/1798791526787/thumb-8.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259073039",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:36:17",
+    "duration": 255
+  },
   "https://www.markthomasfilms.com/films/candace-adam-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/candace-adam-kendall-point-wedding-film",
     "title": "Candace & Adam Wedding Film | Kendall Point | Boerne, TX",
@@ -1243,6 +1298,17 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-12-30T14:15:43",
     "duration": 205,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/colleen-brent-st-anthony-hotel-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/colleen-brent-st-anthony-hotel-wedding-film",
+    "title": "Colleen & Brent Wedding Film | The St. Anthony Hotel | San Antonio, TX",
+    "description": "Colleen & Brent celebrated their wedding at The St. Anthony Hotel in downtown San Antonio, with both their ceremony and reception taking place at the hotel.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6f6cabad2442c69a1ca56/1798794584519/thumb-27.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259073038",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:36:17",
+    "duration": 181
   },
   "https://www.markthomasfilms.com/films/deanna-therrion-kendall-point-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/deanna-therrion-kendall-point-wedding-film",
@@ -1288,6 +1354,17 @@ window.MTF.videoMetadata = {
     "duration": 204,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/calley-scott-holy-trinity-falls-city-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/calley-scott-holy-trinity-falls-city-wedding-film",
+    "title": "Calley & Scott Wedding Film | Holy Trinity Catholic Church | Falls City, TX",
+    "description": "Calley & Scott were married at Holy Trinity Catholic Church in Falls City, followed by a reception at Falls City Community Hall.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6e14f9129ac4f52e754d0/1798794856156/thumb-17.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259073277",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:40:55",
+    "duration": 211
+  },
   "https://www.markthomasfilms.com/films/briana-stephen-san-fernando-cathedral-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/briana-stephen-san-fernando-cathedral-wedding-film",
     "title": "Briana & Stephen Wedding Film | San Fernando Cathedral | San Antonio, TX",
@@ -1332,6 +1409,17 @@ window.MTF.videoMetadata = {
     "duration": 229,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/ricky-emily-gardens-old-town-helotes-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/ricky-emily-gardens-old-town-helotes-wedding-film",
+    "title": "Ricky & Emily | Gardens at Old Town Helotes Wedding Film",
+    "description": "Ricky and Emily celebrated their wedding in the San Antonio area, beginning with their Catholic ceremony at St. Anthony Mary Claret Catholic Church in San Antonio and continuing with their reception at The Gardens at Old Town Helotes.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/t/6aa4228ca60b5f204468a2eb/1789141644341/thumb-3.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259073278",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:40:55",
+    "duration": 204
+  },
   "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/hannah-clay-alamo-heights-st-anthony-wedding-film",
     "title": "Hannah & Clay Wedding Film | Alamo Heights United Methodist Church | San Antonio, TX",
@@ -1364,6 +1452,17 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-12-31T09:56:17",
     "duration": 233,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/jennifer-gerardo-st-joseph-honey-creek-kendall-point-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/jennifer-gerardo-st-joseph-honey-creek-kendall-point-wedding-film",
+    "title": "Jennifer & Gerardo Wedding Film | St. Joseph Catholic Church | Spring Branch, TX",
+    "description": "Jennifer & Gerardo were married at St. Joseph Catholic Church - Honey Creek in Spring Branch, followed by a reception at Kendall Point in Boerne.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa7f1336e73006cfeba2a9d/1798792873703/thumb.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259073547",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:46:09",
+    "duration": 192
   },
   "https://www.markthomasfilms.com/films/kimberly-justin-marquardt-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/kimberly-justin-marquardt-ranch-wedding-film",
@@ -1442,6 +1541,17 @@ window.MTF.videoMetadata = {
     "duration": 194,
     "oembed_player_checked": true
   },
+  "https://www.markthomasfilms.com/films/casey-ashley-marquardt-ranch-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/casey-ashley-marquardt-ranch-wedding-film",
+    "title": "Casey & Ashley Wedding Film | Marquardt Ranch | Boerne, TX",
+    "description": "Casey & Ashley celebrated their wedding at Marquardt Ranch in Boerne, Texas, with both their ceremony and reception taking place at the venue.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa6e4d30780ed182b2fb3cd/1798792995162/thumb-20.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259073546",
+    "lastmod": "2027-01-01",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T02:46:08",
+    "duration": 194
+  },
   "https://www.markthomasfilms.com/films/jennifer-randy-milestone-new-braunfels-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/jennifer-randy-milestone-new-braunfels-wedding-film",
     "title": "Jennifer & Randy Wedding Film | The Milestone New Braunfels | New Braunfels, TX",
@@ -1463,6 +1573,17 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-12-31T09:43:22",
     "duration": 258,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/erin-john-the-veranda-san-antonio-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/erin-john-the-veranda-san-antonio-wedding-film",
+    "title": "Erin & John Wedding Film | The Veranda | San Antonio, TX",
+    "description": "Erin & John celebrated their wedding at The Veranda in San Antonio, Texas, with both their ceremony and reception taking place at the venue.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa70561f8867c253349d13c/1798824127961/thumb-36.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259118661",
+    "lastmod": "2026-09-25",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T12:13:27",
+    "duration": 184
   },
   "https://www.markthomasfilms.com/films/jessie-james-marquardt-ranch-wedding-film": {
     "url": "https://www.markthomasfilms.com/films/jessie-james-marquardt-ranch-wedding-film",
@@ -1496,6 +1617,17 @@ window.MTF.videoMetadata = {
     "uploadDate": "2026-12-29T16:11:53",
     "duration": 222,
     "oembed_player_checked": true
+  },
+  "https://www.markthomasfilms.com/films/amanda-jordan-marquardt-ranch-wedding-film": {
+    "url": "https://www.markthomasfilms.com/films/amanda-jordan-marquardt-ranch-wedding-film",
+    "title": "Amanda & Jordan | Marquardt Ranch Wedding | Boerne, TX",
+    "description": "Amanda & Jordan celebrated their wedding at The Marquardt Ranch in Boerne, Texas, surrounded by the natural beauty of the Texas Hill Country.",
+    "thumbnail": "https://static1.squarespace.com/static/6a93177fab3bb776e4354e2b/6a959389b065aa69168e51cb/6aa4cb8af2bb7f5daf2093bc/1798827583573/thumb-6.jpg?format=1500w",
+    "player": "https://player.vimeo.com/video/1259118662",
+    "lastmod": "2026-09-25",
+    "oembed_player_checked": true,
+    "uploadDate": "2027-01-01T12:13:27",
+    "duration": 193
   },
   "https://www.markthomasfilms.com/films/clarissa-amp-seth": {
     "url": "https://www.markthomasfilms.com/films/clarissa-amp-seth",
